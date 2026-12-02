@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 12:12-0500\n"
+"POT-Creation-Date: 2026-12-02 13:05-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -59,9 +59,9 @@ msgstr ""
 # File: module/Application/src/Controller/InsurancesController.php, line: 409
 # File: module/Application/src/Controller/InsurancesController.php, line: 735
 # File: module/Application/src/Controller/MarketingController.php, line: 555
-# File: module/Application/src/Controller/ReservationsController.php, line: 1704
-# File: module/Application/src/Controller/ReservationsController.php, line: 2031
-# File: module/Application/src/Controller/ReservationsController.php, line: 2241
+# File: module/Application/src/Controller/ReservationsController.php, line: 1737
+# File: module/Application/src/Controller/ReservationsController.php, line: 2064
+# File: module/Application/src/Controller/ReservationsController.php, line: 2274
 # File: module/Application/src/Controller/SupportController.php, line: 426
 # File: module/Application/src/Controller/TransfersController.php, line: 780
 # File: module/Application/src/Controller/TransfersController.php, line: 1065
@@ -80,7 +80,7 @@ msgstr ""
 # File: module/Application/src/Controller/FlightsController.php, line: 4443
 # File: module/Application/src/Controller/HotelsController.php, line: 8423
 # File: module/Application/src/Controller/InsurancesController.php, line: 748
-# File: module/Application/src/Controller/ReservationsController.php, line: 2254
+# File: module/Application/src/Controller/ReservationsController.php, line: 2287
 # File: module/Application/src/Controller/TransfersController.php, line: 1078
 msgid "All Payment Status"
 msgstr ""
@@ -92,7 +92,7 @@ msgstr ""
 # File: module/Application/src/Controller/FlightsController.php, line: 4493
 # File: module/Application/src/Controller/HotelsController.php, line: 8473
 # File: module/Application/src/Controller/InsurancesController.php, line: 798
-# File: module/Application/src/Controller/ReservationsController.php, line: 2304
+# File: module/Application/src/Controller/ReservationsController.php, line: 2337
 # File: module/Application/src/Controller/TransfersController.php, line: 1128
 msgid "All Reservation Status"
 msgstr ""
@@ -265,8 +265,9 @@ msgstr ""
 # File: module/Application/view/application/quick-books/hotmart.phtml, line: 26
 # File: module/Application/view/application/reports/loyaltypoints.phtml, line: 150
 # File: module/Application/view/application/reports/loyaltypoints.phtml, line: 173
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 158
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 172
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 169
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 191
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 205
 # File: module/Application/view/application/section/people3.phtml, line: 70
 # File: module/Application/view/application/section/person3.phtml, line: 104
 # File: module/Application/view/application/support/edit.phtml, line: 32
@@ -367,7 +368,8 @@ msgstr ""
 # File: module/Application/view/application/index/whoarewe.old.phtml, line: 106
 # File: module/Application/view/application/index/whoarewe.phtml, line: 604
 # File: module/Application/view/application/messaging/inbox3.phtml, line: 31
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 162
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 173
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 195
 # File: module/Application/view/application/section/people3.phtml, line: 71
 # File: module/Application/view/application/section/person3.phtml, line: 105
 # File: module/Application/view/application/support/edit.phtml, line: 33
@@ -469,8 +471,8 @@ msgstr ""
 # File: module/Application/view/application/packages/searchpackages.phtml, line: 75
 # File: module/Application/view/application/quick-books/listcustomers.phtml, line: 27
 # File: module/Application/view/application/reports/hotelsales.phtml, line: 147
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 167
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 168
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 200
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 201
 # File: module/Application/view/application/sender/index.phtml, line: 149
 # File: module/Application/view/application/support/list.phtml, line: 31
 # File: module/Application/view/application/support/search.phtml, line: 77
@@ -872,7 +874,7 @@ msgstr ""
 # File: module/Application/src/Controller/CustomersController.php, line: 2099
 # File: module/Application/src/Controller/FlightsController.php, line: 1148
 # File: module/Application/src/Controller/PackagesController.php, line: 3530
-# File: module/Application/src/Controller/ReservationsController.php, line: 1335
+# File: module/Application/src/Controller/ReservationsController.php, line: 1368
 # File: module/Application/src/Controller/ViewReservationController.php, line: 4559
 # File: module/Application/src/Controller/ViewReservationController.php, line: 4620
 # File: module/Application/view/application/cms/editpage.phtml, line: 78
@@ -882,8 +884,8 @@ msgstr ""
 # File: module/Application/view/application/index/invoices.phtml, line: 104
 # File: module/Application/view/application/packages/edititinerary.phtml, line: 48
 # File: module/Application/view/application/portfolio/new.phtml, line: 39
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 252
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 260
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 286
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 294
 msgid "None"
 msgstr ""
 #
@@ -1168,8 +1170,8 @@ msgstr ""
 # File: module/Application/view/application/cms/bundlesedit.phtml, line: 97
 # File: module/Application/view/application/marketing/edit.phtml, line: 160
 # File: module/Application/view/application/reports/hotelsales.phtml, line: 208
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 247
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 254
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 281
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 288
 # File: module/Application/view/application/statistics/index.phtml, line: 313
 # File: module/Application/view/application/statistics/searches.phtml, line: 82
 # File: module/Application/view/application/trips/edit.phtml, line: 197
@@ -1301,7 +1303,7 @@ msgstr ""
 # File: module/Application/view/application/reservations/searchallbookings.phtml, line: 12
 # File: module/Application/view/application/reservations/searchreservations.phtml, line: 12
 # File: module/Application/view/application/view-reservation/index.phtml, line: 45
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 52
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 61
 # File: module/Application/view/layout/layout.phtml, line: 156
 # File: module/Application/view/layout/layout.phtml, line: 165
 # File: module/Application/view/layout/layout.phtml, line: 214
@@ -1513,8 +1515,8 @@ msgstr ""
 # File: module/Application/view/application/group-tours/bookings.phtml, line: 8
 # File: module/Application/view/application/group-tours/bookings.phtml, line: 32
 # File: module/Application/view/application/group-tours/bookings.phtml, line: 44
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 72
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 361
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 81
 msgid "Paid"
 msgstr ""
 #
@@ -2052,7 +2054,7 @@ msgid "15 Nights Charge"
 msgstr ""
 #
 # File: module/Application/src/Controller/HotelsController.php, line: 2644
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 267
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 301
 msgid "Room Only"
 msgstr ""
 #
@@ -3370,7 +3372,7 @@ msgstr ""
 # File: module/Application/view/application/reports/index.phtml, line: 81
 # File: module/Application/view/application/reports/searchactivityreport.phtml, line: 7
 # File: module/Application/view/application/reports/searchactivityreport.phtml, line: 21
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 217
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 251
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 10
 msgid "Air"
 msgstr ""
@@ -3424,45 +3426,45 @@ msgstr ""
 msgid "Complete Registration"
 msgstr ""
 #
-# File: module/Application/src/Controller/ReservationsController.php, line: 1127
+# File: module/Application/src/Controller/ReservationsController.php, line: 1160
 msgid "Action Required: New cruise settlement received – review required"
 msgstr ""
 #
-# File: module/Application/src/Controller/ReservationsController.php, line: 1355
+# File: module/Application/src/Controller/ReservationsController.php, line: 1388
 # File: module/Application/src/Controller/ViewReservationController.php, line: 4592
 # File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 652
 msgid "Credit Card"
 msgstr ""
 #
-# File: module/Application/src/Controller/ReservationsController.php, line: 1360
+# File: module/Application/src/Controller/ReservationsController.php, line: 1393
 msgid "Affirm"
 msgstr ""
 #
-# File: module/Application/src/Controller/ReservationsController.php, line: 1365
+# File: module/Application/src/Controller/ReservationsController.php, line: 1398
 msgid "PayPal"
 msgstr ""
 #
-# File: module/Application/src/Controller/ReservationsController.php, line: 1370
+# File: module/Application/src/Controller/ReservationsController.php, line: 1403
 msgid "Safety Pay"
 msgstr ""
 #
-# File: module/Application/src/Controller/ReservationsController.php, line: 1375
+# File: module/Application/src/Controller/ReservationsController.php, line: 1408
 msgid "PayU"
 msgstr ""
 #
-# File: module/Application/src/Controller/ReservationsController.php, line: 1380
+# File: module/Application/src/Controller/ReservationsController.php, line: 1413
 msgid "Book Now and Pay Later"
 msgstr ""
 #
-# File: module/Application/src/Controller/ReservationsController.php, line: 1385
+# File: module/Application/src/Controller/ReservationsController.php, line: 1418
 msgid "PayFort"
 msgstr ""
 #
-# File: module/Application/src/Controller/ReservationsController.php, line: 1390
+# File: module/Application/src/Controller/ReservationsController.php, line: 1423
 msgid "Sadad"
 msgstr ""
 #
-# File: module/Application/src/Controller/ReservationsController.php, line: 1395
+# File: module/Application/src/Controller/ReservationsController.php, line: 1428
 msgid "PayeeZy"
 msgstr ""
 #
@@ -3837,8 +3839,8 @@ msgstr ""
 # File: module/Application/view/application/index/search3.phtml, line: 220
 # File: module/Application/view/application/index/selltravel.strings.php, line: 347
 # File: module/Application/view/application/index/settings.phtml, line: 126
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 521
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 522
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 555
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 556
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 396
 msgid "Insurance"
 msgstr ""
@@ -4089,10 +4091,10 @@ msgstr ""
 # File: module/Application/view/application/portfolio/new.phtml, line: 89
 # File: module/Application/view/application/reports/globalware.phtml, line: 39
 # File: module/Application/view/application/reports/search.phtml, line: 75
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 136
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 256
 # File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 44
 # File: module/Application/view/application/view-reservation/vr-modals-a.phtml, line: 126
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 145
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 265
 msgid "Itinerary"
 msgstr ""
 #
@@ -4190,8 +4192,8 @@ msgstr ""
 # File: module/Application/src/Templates/reservation_v2.phtml, line: 1007
 # File: module/Application/src/Templates/reservation_v2.phtml, line: 2015
 # File: module/Application/src/Templates/reservation_v2.phtml, line: 2368
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 217
 # File: module/Application/view/application/view-reservation/vr-tabs.phtml, line: 14
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 226
 msgid "Passenger Information"
 msgstr ""
 #
@@ -4376,7 +4378,7 @@ msgstr ""
 # File: module/Application/src/Templates/reservation_v2.phtml, line: 635
 # File: module/Application/src/Templates/reservation_v2.phtml, line: 2720
 # File: module/Application/src/Templates/reservation_v2.phtml, line: 2944
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 116
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 125
 msgid "Item"
 msgstr ""
 #
@@ -4678,7 +4680,7 @@ msgstr ""
 # File: module/Application/view/application/packages/notes.phtml, line: 29
 # File: module/Application/view/application/quick-books/createcustomers.phtml, line: 78
 # File: module/Application/view/application/quick-books/editcustomers.phtml, line: 79
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 116
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 125
 msgid "Notes"
 msgstr ""
 #
@@ -4860,8 +4862,8 @@ msgstr ""
 # File: module/Application/view/application/insurances/searchreservations.phtml, line: 63
 # File: module/Application/view/application/packages/listreservations.phtml, line: 34
 # File: module/Application/view/application/packages/searchreservations.phtml, line: 63
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 302
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 401
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 336
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 435
 # File: module/Application/view/application/transfers/listreservations.phtml, line: 34
 # File: module/Application/view/application/transfers/searchreservations.phtml, line: 63
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 548
@@ -5093,7 +5095,7 @@ msgstr ""
 # File: module/Application/view/application/flights/newairblockavailability.phtml, line: 265
 # File: module/Application/view/application/hotels/editstopsale.phtml, line: 44
 # File: module/Application/view/application/hotels/newstopsale.phtml, line: 49
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 572
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 606
 msgid "Memo"
 msgstr ""
 #
@@ -5333,9 +5335,9 @@ msgstr ""
 #
 # File: module/Application/src/Templates/reservation_v2.phtml, line: 2732
 # File: module/Application/view/application/group-tours/edit.phtml, line: 181
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 481
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 509
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 510
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 515
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 543
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 544
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1379
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1385
 msgid "Deposit"
@@ -5359,8 +5361,8 @@ msgid "Fare"
 msgstr ""
 #
 # File: module/Application/src/Templates/reservation_v2.phtml, line: 2744
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 515
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 516
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 549
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 550
 msgid "Gratuities"
 msgstr ""
 #
@@ -5461,9 +5463,9 @@ msgstr ""
 # File: module/Application/view/application/reports/productivity.phtml, line: 317
 # File: module/Application/view/application/reports/productivity.phtml, line: 336
 # File: module/Application/view/application/reservations/list.phtml, line: 35
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 363
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 477
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 554
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 397
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 511
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 588
 # File: module/Application/view/application/reservations/searchallbookings.phtml, line: 52
 # File: module/Application/view/application/reservations/searchreservations.phtml, line: 64
 # File: module/Application/view/application/transfers/listreservations.phtml, line: 38
@@ -5471,13 +5473,13 @@ msgstr ""
 # File: module/Application/view/application/trips/edit.phtml, line: 458
 # File: module/Application/view/application/trips/quotes.phtml, line: 49
 # File: module/Application/view/application/view-reservation/index.phtml, line: 56
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 72
 # File: module/Application/view/application/view-reservation/paymenthistory.phtml, line: 18
 # File: module/Application/view/application/view-reservation/vr-invoiceitems.phtml, line: 45
 # File: module/Application/view/application/view-reservation/vr-invoiceitems.phtml, line: 109
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1384
 # File: module/Application/view/application/view-reservation/vr-modals-a.phtml, line: 166
 # File: module/Application/view/application/view-reservation/vr-services.phtml, line: 35
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 81
 # File: module/Application/view/partial/a3-resv-table.phtml, line: 49
 # File: module/Application/view/partial/a3-resv-table.phtml, line: 72
 msgid "Total"
@@ -5816,7 +5818,7 @@ msgstr ""
 # File: module/Application/view/application/trips/quotes.phtml, line: 28
 # File: module/Application/view/application/view-reservation/index.phtml, line: 45
 # File: module/Application/view/application/view-reservation/index.phtml, line: 70
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 52
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 61
 # File: module/Application/view/error/index.phtml, line: 39
 # File: module/Application/view/layout/layout.phtml, line: 9
 # File: module/Application/view/layout/layout.phtml, line: 143
@@ -6368,9 +6370,9 @@ msgstr ""
 # File: module/Application/view/application/quick-books/editfaq.phtml, line: 55
 # File: module/Application/view/application/quick-books/editrecurringbill.phtml, line: 116
 # File: module/Application/view/application/quick-books/edittutorial.phtml, line: 67
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 582
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 601
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 726
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 616
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 635
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 766
 # File: module/Application/view/application/support/edit.phtml, line: 42
 # File: module/Application/view/application/transfers/generalsettings.phtml, line: 78
 # File: module/Application/view/application/transfers/paymentsettings.phtml, line: 47
@@ -6558,8 +6560,8 @@ msgstr ""
 # File: module/Application/view/application/reports/incentives.phtml, line: 412
 # File: module/Application/view/application/reports/productivity.phtml, line: 394
 # File: module/Application/view/application/reports/search.phtml, line: 116
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 908
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 1273
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 955
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 1327
 # File: module/Application/view/application/statistics/index.phtml, line: 486
 # File: module/Application/view/application/support/edit.phtml, line: 83
 # File: module/Application/view/application/transfers/generalsettings.phtml, line: 102
@@ -7139,10 +7141,10 @@ msgstr ""
 # File: module/Application/view/application/transfers/listreservations.phtml, line: 35
 # File: module/Application/view/application/transfers/searchreservations.phtml, line: 34
 # File: module/Application/view/application/view-reservation/index.phtml, line: 108
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 291
 # File: module/Application/view/application/view-reservation/status.phtml, line: 13
 # File: module/Application/view/application/view-reservation/status.phtml, line: 16
 # File: module/Application/view/application/view-reservation/vr-tabs.phtml, line: 6
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 300
 # File: module/Application/view/partial/a3-resv-table.phtml, line: 47
 # File: module/Application/view/partial/a3-resv-table.phtml, line: 70
 msgid "Reservation Status"
@@ -7187,7 +7189,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/searchreservations.phtml, line: 58
 # File: module/Application/view/application/view-reservation/index.phtml, line: 57
 # File: module/Application/view/application/view-reservation/index.phtml, line: 164
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 74
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 83
 # File: module/Application/view/partial/a3-resv-table.phtml, line: 42
 # File: module/Application/view/partial/a3-resv-table.phtml, line: 65
 msgid "Reservation Date"
@@ -7215,9 +7217,9 @@ msgstr ""
 # File: module/Application/view/application/packages/listreservations.phtml, line: 30
 # File: module/Application/view/application/packages/searchreservations.phtml, line: 59
 # File: module/Application/view/application/reservations/list.phtml, line: 30
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 180
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 312
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 423
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 214
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 346
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 457
 # File: module/Application/view/application/reservations/searchallbookings.phtml, line: 47
 # File: module/Application/view/application/reservations/searchreservations.phtml, line: 59
 # File: module/Application/view/application/transfers/listreservations.phtml, line: 30
@@ -7240,8 +7242,8 @@ msgstr ""
 # File: module/Application/view/application/packages/listreservations.phtml, line: 36
 # File: module/Application/view/application/reports/globalware.phtml, line: 44
 # File: module/Application/view/application/reports/search.phtml, line: 80
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 470
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 471
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 504
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 505
 # File: module/Application/view/application/transfers/listreservations.phtml, line: 37
 # File: module/Application/view/application/view-reservation/vr-modals-a.phtml, line: 162
 # File: module/Application/view/application/view-reservation/vr-services.phtml, line: 34
@@ -8979,8 +8981,8 @@ msgstr ""
 # File: module/Application/view/application/index/index.phtml, line: 606
 # File: module/Application/view/application/index/index2.phtml, line: 318
 # File: module/Application/view/application/index/index3.phtml, line: 366
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 559
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 560
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 593
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 594
 msgid "Service Fee"
 msgstr ""
 #
@@ -11697,8 +11699,8 @@ msgstr ""
 # File: module/Application/view/application/tutorials/index.phtml, line: 828
 # File: module/Application/view/application/tutorials/tutorial.phtml, line: 524
 # File: module/Application/view/application/view/index.phtml, line: 1068
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 307
 # File: module/Application/view/application/view-reservation/vr-tabs.phtml, line: 25
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 316
 msgid "Terms & Conditions"
 msgstr ""
 #
@@ -13247,7 +13249,6 @@ msgstr ""
 #
 # File: module/Application/view/application/cms/bundles.phtml, line: 135
 # File: module/Application/view/application/hotels/index3.phtml, line: 135
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 250
 # File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 32
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 406
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 547
@@ -13257,6 +13258,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1116
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1237
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1358
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 259
 msgid "Voucher"
 msgstr ""
 #
@@ -13508,7 +13510,7 @@ msgstr ""
 #
 # File: module/Application/view/application/cms/bundlesedit.phtml, line: 127
 # File: module/Application/view/application/group-tours/departures.phtml, line: 87
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 280
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 289
 # File: module/Application/view/partial/loginpromos.phtml, line: 133
 msgid "Copy"
 msgstr ""
@@ -13887,13 +13889,15 @@ msgstr ""
 # File: module/Application/view/application/hotels/newhotel.phtml, line: 61
 # File: module/Application/view/application/hotels/newhotel.phtml, line: 62
 # File: module/Application/view/application/packages/newpackage.phtml, line: 134
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 290
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 324
 # File: module/Application/view/application/trips/edit.phtml, line: 216
 # File: module/Application/view/application/trips/edit.phtml, line: 306
 msgid "Supplier"
 msgstr ""
 #
 # File: module/Application/view/application/cms/content.phtml, line: 133
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 169
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 173
 # File: module/Application/view/application/view-reservation/vr-invoiceitems.phtml, line: 130
 # File: module/Application/view/application/view-reservation/vr-invoiceitems.phtml, line: 135
 # File: module/Application/view/application/view-reservation/vr-invoiceitems.phtml, line: 164
@@ -15180,7 +15184,7 @@ msgid "Reads"
 msgstr ""
 #
 # File: module/Application/view/application/communications/manage.phtml, line: 128
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 235
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 244
 msgid "Actions"
 msgstr ""
 #
@@ -15308,20 +15312,20 @@ msgstr ""
 # File: module/Application/view/application/cruises/addpopularrivercruises.phtml, line: 25
 # File: module/Application/view/application/cruises/listconfirmedcruises.phtml, line: 35
 # File: module/Application/view/application/cruises/newconfirmedcruise.phtml, line: 35
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 382
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 416
 msgid "Cruise Line"
 msgstr ""
 #
 # File: module/Application/view/application/cruises/addpopularcruises.phtml, line: 26
 # File: module/Application/view/application/cruises/addpopularrivercruises.phtml, line: 26
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 826
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 873
 msgid "Please select cruise line"
 msgstr ""
 #
 # File: module/Application/view/application/cruises/addpopularcruises.phtml, line: 33
 # File: module/Application/view/application/cruises/addpopulardestinations.phtml, line: 33
 # File: module/Application/view/application/cruises/addpopularrivercruises.phtml, line: 33
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 389
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 423
 msgid "Cruise Ship"
 msgstr ""
 #
@@ -15496,7 +15500,7 @@ msgstr ""
 # File: module/Application/view/application/portfolio/new.phtml, line: 25
 # File: module/Application/view/application/portfolio/newcategory.phtml, line: 25
 # File: module/Application/view/application/quick-books/hotmart.phtml, line: 25
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 154
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 187
 # File: module/Application/view/application/trips/edit.phtml, line: 104
 # File: module/Application/view/application/view-reservation/termsandconditions.phtml, line: 40
 # File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 739
@@ -15613,7 +15617,7 @@ msgstr ""
 # File: module/Application/view/application/marketing/flyer.phtml, line: 372
 # File: module/Application/view/application/quick-books/charge.phtml, line: 29
 # File: module/Application/view/application/quick-books/editcharge.phtml, line: 27
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 567
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 601
 # File: module/Application/view/application/trips/edit.phtml, line: 171
 msgid "Currency"
 msgstr ""
@@ -15787,8 +15791,8 @@ msgstr ""
 #
 # File: module/Application/view/application/customers/partials/emaillog.phtml, line: 58
 # File: module/Application/view/application/customers/emails.phtml, line: 144
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 227
 # File: module/Application/view/application/view-reservation/vr-audit.phtml, line: 49
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 236
 msgid "Reviewed"
 msgstr ""
 #
@@ -15896,7 +15900,6 @@ msgstr ""
 # File: module/Application/view/application/portfolio/index3.phtml, line: 174
 # File: module/Application/view/application/portfolio/index3.phtml, line: 192
 # File: module/Application/view/application/support/index.phtml, line: 167
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 190
 # File: module/Application/view/application/view-reservation/vr-invoiceitems.phtml, line: 99
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1625
 # File: module/Application/view/application/view-reservation/vr-modals-a.phtml, line: 96
@@ -15913,6 +15916,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 970
 # File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 992
 # File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 1041
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 199
 # File: module/Application/view/layout/layout2.phtml, line: 159
 # File: module/Application/view/layout/layout3.phtml, line: 172
 # File: module/Application/view/partial/communications.phtml, line: 633
@@ -16358,7 +16362,7 @@ msgstr ""
 # File: module/Application/view/application/trips/quotes.phtml, line: 51
 # File: module/Application/view/application/view-reservation/index.phtml, line: 46
 # File: module/Application/view/application/view-reservation/index.phtml, line: 259
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 53
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 62
 msgid "Reservation"
 msgstr ""
 #
@@ -16399,11 +16403,11 @@ msgstr ""
 # File: module/Application/view/application/quick-books/editrecurringbill.phtml, line: 66
 # File: module/Application/view/application/quick-books/listcharges.phtml, line: 26
 # File: module/Application/view/application/quick-books/listrecurringbills.phtml, line: 43
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 116
 # File: module/Application/view/application/view-reservation/rewards.phtml, line: 11
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1396
 # File: module/Application/view/application/view-reservation/vr-services.phtml, line: 193
 # File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 691
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 125
 msgid "Amount"
 msgstr ""
 #
@@ -17548,8 +17552,8 @@ msgstr ""
 # File: module/Application/view/application/reports/search.phtml, line: 73
 # File: module/Application/view/application/view-reservation/index.phtml, line: 58
 # File: module/Application/view/application/view-reservation/index.phtml, line: 185
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 75
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 156
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 84
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 165
 # File: translate-dummy.php, line: 44
 msgid "Invoice"
 msgstr ""
@@ -18079,7 +18083,7 @@ msgstr ""
 #
 # File: module/Application/view/application/flights/blockavailability.phtml, line: 100
 # File: module/Application/view/application/flights/newairblockavailability.phtml, line: 97
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 401
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 435
 msgid "Supplier Code"
 msgstr ""
 #
@@ -18361,9 +18365,9 @@ msgstr ""
 # File: module/Application/view/application/flights/issueticket.phtml, line: 7
 # File: module/Application/view/application/flights/issueticket.phtml, line: 12
 # File: module/Application/view/application/flights/issueticket.phtml, line: 18
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 248
 # File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 15
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 98
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 257
 msgid "Issue Ticket"
 msgstr ""
 #
@@ -18684,10 +18688,10 @@ msgstr ""
 # File: module/Application/view/application/index/twofactor.phtml, line: 150
 # File: module/Application/view/application/index/userinfo.phtml, line: 45
 # File: module/Application/view/application/index/viewsecuritylog.phtml, line: 43
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 526
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 277
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 560
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1378
 # File: module/Application/view/application/view-reservation/vr-paylink.phtml, line: 21
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 286
 msgid "Payment"
 msgstr ""
 #
@@ -19232,7 +19236,7 @@ msgstr ""
 #
 # File: module/Application/view/application/flights/ticketapprovals.phtml, line: 62
 # File: module/Application/view/application/flights/ticketapprovals.phtml, line: 88
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 73
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 82
 # File: module/Application/view/partial/a3-resv-table.phtml, line: 72
 msgid "Sub-agent"
 msgstr ""
@@ -19680,7 +19684,7 @@ msgid "Resume re-runs the same search with today's prices."
 msgstr ""
 #
 # File: module/Application/view/application/funnel/journey.phtml, line: 85
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 222
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 231
 msgid "Timeline"
 msgstr ""
 #
@@ -20980,25 +20984,25 @@ msgstr ""
 #
 # File: module/Application/view/application/hotels/edit.phtml, line: 125
 # File: module/Application/view/application/hotels/newhotel.phtml, line: 105
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 268
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 302
 msgid "Bed & Breakfast"
 msgstr ""
 #
 # File: module/Application/view/application/hotels/edit.phtml, line: 129
 # File: module/Application/view/application/hotels/newhotel.phtml, line: 109
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 269
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 303
 msgid "Half Board"
 msgstr ""
 #
 # File: module/Application/view/application/hotels/edit.phtml, line: 133
 # File: module/Application/view/application/hotels/newhotel.phtml, line: 113
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 270
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 304
 msgid "Full Board"
 msgstr ""
 #
 # File: module/Application/view/application/hotels/edit.phtml, line: 137
 # File: module/Application/view/application/hotels/newhotel.phtml, line: 117
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 271
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 305
 msgid "All Inclusive"
 msgstr ""
 #
@@ -21126,7 +21130,7 @@ msgstr ""
 # File: module/Application/view/application/hotels/newcontractrate.phtml, line: 43
 # File: module/Application/view/application/hotels/newstopsale.phtml, line: 45
 # File: module/Application/view/application/hotels/newstopsale.phtml, line: 46
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 261
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 295
 msgid "Room Type"
 msgstr ""
 #
@@ -21146,7 +21150,7 @@ msgstr ""
 #
 # File: module/Application/view/application/hotels/editcontractrate.phtml, line: 45
 # File: module/Application/view/application/hotels/newcontractrate.phtml, line: 46
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 272
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 306
 msgid "Meal Plan"
 msgstr ""
 #
@@ -24461,8 +24465,8 @@ msgstr ""
 # File: module/Application/view/application/index/order.old.phtml, line: 416
 # File: module/Application/view/application/index/order.phtml, line: 424
 # File: module/Application/view/application/index/updatecreditcard.phtml, line: 70
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 301
 # File: module/Application/view/application/view-reservation/vr-tabs.phtml, line: 11
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 310
 msgid "Billing Information"
 msgstr ""
 #
@@ -26502,7 +26506,7 @@ msgstr ""
 # File: module/Application/view/application/index/search.old.phtml, line: 871
 # File: module/Application/view/application/index/search.phtml, line: 627
 # File: module/Application/view/application/index/search3.phtml, line: 279
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 235
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 269
 msgid "GDS"
 msgstr ""
 #
@@ -27254,7 +27258,8 @@ msgid "Add room"
 msgstr ""
 #
 # File: module/Application/view/application/index/search3.phtml, line: 157
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 344
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 156
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 378
 # File: module/Application/view/application/view-reservation/vr-services.phtml, line: 27
 msgid "Traveler"
 msgstr ""
@@ -30832,10 +30837,12 @@ msgid "No image available"
 msgstr ""
 #
 # File: module/Application/view/application/index/userinfo.phtml, line: 127
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 161
 msgid "First name"
 msgstr ""
 #
 # File: module/Application/view/application/index/userinfo.phtml, line: 128
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 165
 msgid "Last name"
 msgstr ""
 #
@@ -31648,8 +31655,8 @@ msgid "Refresh"
 msgstr ""
 #
 # File: module/Application/view/application/marketing/flyer.phtml, line: 639
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 153
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 187
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 162
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 196
 msgid "Open in a new tab"
 msgstr ""
 #
@@ -33387,8 +33394,8 @@ msgstr ""
 # File: module/Application/view/application/portfolio/index.phtml, line: 341
 # File: module/Application/view/application/portfolio/index.phtml, line: 352
 # File: module/Application/view/application/portfolio/index3.phtml, line: 179
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 258
 # File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 46
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 267
 msgid "View Itinerary"
 msgstr ""
 #
@@ -34420,8 +34427,8 @@ msgstr ""
 #
 # File: module/Application/view/application/reports/globalware.phtml, line: 43
 # File: module/Application/view/application/reports/search.phtml, line: 79
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 464
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 465
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 498
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 499
 msgid "Taxes"
 msgstr ""
 #
@@ -34770,7 +34777,7 @@ msgid "Commissions"
 msgstr ""
 #
 # File: module/Application/view/application/reports/index.phtml, line: 61
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 130
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 139
 msgid "Costamar"
 msgstr ""
 #
@@ -35113,347 +35120,352 @@ msgstr ""
 msgid "Leave blank if the booking is for yourself"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 150
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 183
 msgid "Contact Details"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 150
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 183
 msgid "Pax Details"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 150
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 183
 msgid "Insert customer details here"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 173
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 206
 msgid "Emails will NOT be sent to this customer"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 183
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 314
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 425
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 217
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 348
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 459
 msgid "Travel Date from"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 183
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 314
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 425
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 217
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 348
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 459
 msgid "CHECK IN"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 186
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 317
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 428
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 220
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 351
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 462
 msgid "Travel Date to"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 186
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 317
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 428
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 220
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 351
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 462
 msgid "CHECK OUT"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 196
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 327
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 438
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 230
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 361
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 472
 msgid "ADULTS"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 208
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 339
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 450
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 242
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 373
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 484
 msgid "CHILDREN"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 222
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 256
 msgid "Air Provider"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 227
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 228
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 261
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 262
 msgid "PNR/Record Locator"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 232
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 266
 msgid "Import PNR from GDS"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 283
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 317
 msgid "Tour Details"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 288
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 322
 msgid "Please select Supplier"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 295
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 329
 msgid "Please input tour name"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 296
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 330
 msgid "Tour name"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 301
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 400
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 836
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 878
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 335
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 434
 # File: module/Application/view/application/reservations/newreservation.phtml, line: 883
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 925
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 930
 msgid "Please input confirmation number"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 307
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 418
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 341
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 452
 msgid "Please input destination"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 308
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 419
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 342
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 453
 msgid "Destination IATA Code"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 347
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 381
 msgid "Pax Name"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 348
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 382
 msgid "Traveler Name"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 353
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 455
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 549
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 387
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 489
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 583
 msgid "Totals"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 356
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 357
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 390
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 391
 msgid "Net Price"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 362
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 476
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 553
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 396
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 510
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 587
 msgid "Reservation Total"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 375
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 409
 msgid "Cruise Details"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 380
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 414
 msgid "Please select Cruise Line"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 388
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 422
 msgid "Please select Cruise Ship"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 394
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 428
 msgid "Please input itinerary name"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 395
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 429
 msgid "Itinerary name"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 406
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 440
 msgid "Please input cabin code"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 407
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 441
 msgid "Cabin Code"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 412
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 446
 msgid "Please input cabin number"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 413
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 447
 msgid "Cabin Number"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 458
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 459
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 492
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 493
 msgid "Base Price"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 482
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 516
 msgid "This payment is a deposit for the cruise reservation and does not represent payment of the full booking amount. The outstanding balance remains payable in accordance with the cruise line's payment terms."
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 485
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 519
 msgid "Gratuities Included"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 486
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 520
 msgid "This reservation includes prepaid gratuities. No additional gratuity charges are due as part of this booking."
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 490
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 143
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 524
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 152
 msgid "Group Booking"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 490
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 524
 msgid "This cruise reservation is part of a group booking."
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 493
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 527
 msgid "Cruise voucher (optional)"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 500
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 534
 msgid "The voucher is too big. Maximum"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 501
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 535
 msgid "PDF, image or document. When the invoice is issued it is sent to Finance with the invoice number."
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 504
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 538
 msgid "Travel Insurance Included"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 505
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 539
 msgid "This reservation includes travel insurance."
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 527
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 561
 msgid "The customer’s credit card was charged directly by the cruise line. No payment was processed by the agent/agency."
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 536
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 570
 msgid "Other Service"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 540
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 574
 msgid "Describe the service: what it is, route / places, dates, provider, confirmation..."
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 541
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 575
 msgid "ITINERARY / SERVICE DESCRIPTION"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 543
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 577
 msgid "Saved as an additional service line on the reservation (with the total, form of payment and travel dates above)."
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 573
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 607
 msgid "DETAILS"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 589
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 590
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 623
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 624
 msgid "Manual Full-Card Charge (FOP Override)"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 590
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 624
 msgid "Indicates that the internal system is taking full control of payment processing prior to vendor execution."
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 595
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 629
 msgid "Add Other"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 596
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 630
 msgid "Add Air"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 597
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 631
 msgid "Add Tour"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 598
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 632
 msgid "Add Cruise"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 668
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 708
 msgid "Select the reservation status: Confirmed or Pending."
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 669
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 709
 msgid "Select the form of payment: Cash, Credit Card (Merchant) or Credit Card (Direct)."
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 670
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 710
 msgid "Select the payment status."
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 676
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 716
 msgid "Describe the service (itinerary) before submitting."
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 770
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 1173
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 810
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 1220
 msgid "Please note that selecting a booking date is required to complete your reservation. Kindly choose a date before proceeding."
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 778
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 787
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 796
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 1181
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 1190
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 1199
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 819
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 1229
+msgid "Please enter the traveler's first and last name."
+msgstr ""
+#
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 825
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 834
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 843
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 1235
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 1244
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 1253
 msgid "Please note that contact details is required to complete your reservation. Kindly input contact details before proceeding."
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 805
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 814
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 1208
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 1217
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 852
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 861
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 1262
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 1271
 msgid "Please note that selecting travel date is required to complete your reservation. Kindly choose a date before proceeding."
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 831
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 878
 msgid "Please select ship"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 841
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 846
 # File: module/Application/view/application/reservations/newreservation.phtml, line: 888
 # File: module/Application/view/application/reservations/newreservation.phtml, line: 893
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 935
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 940
 msgid "Please input travel dates"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 851
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 898
 msgid "Please input base price"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 856
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 903
 msgid "Please input taxes"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 861
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 908
 msgid "Please input commission"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 866
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 903
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 913
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 950
 msgid "Please input total"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 873
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 920
 msgid "Please select tour supplier"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 898
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 945
 msgid "Please input net price"
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 1226
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 1280
 msgid "Please note that reservation total is required to complete your reservation. Kindly input reservation total before proceeding."
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 1241
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 1295
 msgid "Room type not selected. Please choose a room type to proceed with the reservation. This selection is required."
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 1261
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 1315
 msgid "Selection is required to proceed with closing the reservation, please select either a hotel or an airline PNR. This step is mandatory."
 msgstr ""
 #
-# File: module/Application/view/application/reservations/newreservation.phtml, line: 1262
+# File: module/Application/view/application/reservations/newreservation.phtml, line: 1316
 msgid "Please provide the required booking details. To continue, you must either enter the airline information, enter the hotel information, or type your notes in the memo field so we can complete the booking."
 msgstr ""
 #
@@ -36727,7 +36739,7 @@ msgstr ""
 #
 # File: module/Application/view/application/view-reservation/index.phtml, line: 59
 # File: module/Application/view/application/view-reservation/index.phtml, line: 192
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 76
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 85
 msgid "IP Address:"
 msgstr ""
 #
@@ -36755,212 +36767,6 @@ msgstr ""
 #
 # File: module/Application/view/application/view-reservation/index.phtml, line: 200
 msgid "ISP:"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 54
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 91
-msgid "View customer"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 65
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 73
-msgid "Your Commission"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 65
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 73
-msgid "Agent Commission"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 66
-msgid "To pay sub-agent"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 73
-# File: module/Application/view/application/view-reservation/vr-modals-a.phtml, line: 154
-# File: module/Application/view/application/view-reservation/vr-services.phtml, line: 32
-msgid "Net"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 113
-msgid "Commission breakdown"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 118
-msgid "Net (supplier cost)"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 118
-msgid "Commissionable line - not in the pool"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 119
-msgid "Costamar markup and fees"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 120
-msgid "Agent markups and service fees"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 121
-msgid "Full charge"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 121
-msgid "What the customer pays (insurance excluded)"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 122
-msgid "Pool (full charge - net)"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 123
-msgid "Card fee"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 123
-msgid "On the full charge"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 124
-msgid "To split"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 125
-msgid "Agent commission"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 125
-msgid "paid by Costamar"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 127
-msgid "Sub-agent commission"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 127
-msgid "of the agent's"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 127
-msgid "paid by"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 128
-msgid "Agent keeps"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 136
-msgid "What is booked"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 141
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 149
-msgid "Cruise voucher"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 145
-msgid "View cruise voucher"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 156
-msgid "Sent to Finance"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 158
-msgid "Sent to Finance when the invoice is issued"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 222
-# File: module/Application/view/application/view-reservation/vr-audit.phtml, line: 3
-msgid "Auditing Details"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 225
-# File: module/Application/view/application/view-reservation/vr-audit.phtml, line: 20
-msgid "Reservation Created"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 225
-# File: module/Application/view/application/view-reservation/vr-audit.phtml, line: 22
-msgid "Reservation successfully received"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 249
-# File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 18
-# File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 587
-msgid "Add Payment / Settlement"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 252
-# File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 34
-msgid "View Voucher"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 253
-# File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 35
-msgid "Send Voucher by Email"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 254
-# File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 39
-msgid "Download Voucher (PDF)"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 259
-# File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 47
-msgid "Send Itinerary by Email"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 260
-# File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 51
-msgid "Download Itinerary (PDF)"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 262
-# File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 58
-# File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 729
-msgid "Send Payment Link"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 263
-# File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 68
-# File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 771
-msgid "Send Terms & Conditions"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 264
-# File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 10
-# File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 859
-msgid "Cancel Reservation"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 278
-msgid "Secure payment link"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 279
-# File: module/Application/view/application/view-reservation/vr-paylink.phtml, line: 23
-msgid "Use the secure payment link below to settle your booking. Once payment is completed, your reservation will be settled."
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 282
-# File: module/Application/view/application/view-reservation/vr-paylink.phtml, line: 30
-msgid "Pay Now"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 295
-# File: module/Application/view/application/view-reservation/vr-tabs.phtml, line: 17
-msgid "Payment History"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 298
-# File: module/Application/view/application/view-reservation/vr-tabs.phtml, line: 8
-msgid "Credit Card Information"
-msgstr ""
-#
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 304
-msgid "Rewards"
 msgstr ""
 #
 # File: module/Application/view/application/view-reservation/paymenthistory.phtml, line: 14
@@ -37030,6 +36836,12 @@ msgid "Last Updated"
 msgstr ""
 #
 # File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 10
+# File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 859
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 273
+msgid "Cancel Reservation"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 10
 msgid "Cancellation Window Expired"
 msgstr ""
 #
@@ -37039,6 +36851,12 @@ msgstr ""
 #
 # File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 10
 msgid "If you need help or believe this situation requires special handling, please contact your Account Executive."
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 18
+# File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 587
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 258
+msgid "Add Payment / Settlement"
 msgstr ""
 #
 # File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 23
@@ -37057,6 +36875,58 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 62
 # File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 72
 msgid "By Whatsapp"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 34
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 261
+msgid "View Voucher"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 35
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 262
+msgid "Send Voucher by Email"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 39
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 263
+msgid "Download Voucher (PDF)"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 47
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 268
+msgid "Send Itinerary by Email"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 51
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 269
+msgid "Download Itinerary (PDF)"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 58
+# File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 729
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 271
+msgid "Send Payment Link"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 68
+# File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 771
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 272
+msgid "Send Terms & Conditions"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/vr-audit.phtml, line: 3
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 231
+msgid "Auditing Details"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/vr-audit.phtml, line: 20
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 234
+msgid "Reservation Created"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/vr-audit.phtml, line: 22
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 234
+msgid "Reservation successfully received"
 msgstr ""
 #
 # File: module/Application/view/application/view-reservation/vr-audit.phtml, line: 73
@@ -37554,6 +37424,12 @@ msgstr ""
 msgid "Confirmation number"
 msgstr ""
 #
+# File: module/Application/view/application/view-reservation/vr-modals-a.phtml, line: 154
+# File: module/Application/view/application/view-reservation/vr-services.phtml, line: 32
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 82
+msgid "Net"
+msgstr ""
+#
 # File: module/Application/view/application/view-reservation/vr-modals-a.phtml, line: 158
 # File: module/Application/view/application/view-reservation/vr-services.phtml, line: 33
 msgid "Base"
@@ -37625,6 +37501,16 @@ msgstr ""
 #
 # File: module/Application/view/application/view-reservation/vr-modals-a.phtml, line: 217
 msgid "Stored encrypted; only the last 4 digits are shown."
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/vr-paylink.phtml, line: 23
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 288
+msgid "Use the secure payment link below to settle your booking. Once payment is completed, your reservation will be settled."
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/vr-paylink.phtml, line: 30
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 291
+msgid "Pay Now"
 msgstr ""
 #
 # File: module/Application/view/application/view-reservation/vr-services.phtml, line: 21
@@ -37752,6 +37638,16 @@ msgstr ""
 #
 # File: module/Application/view/application/view-reservation/vr-services.phtml, line: 280
 msgid "Invoice was created on a computer and is valid without the signature and seal."
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/vr-tabs.phtml, line: 8
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 307
+msgid "Credit Card Information"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/vr-tabs.phtml, line: 17
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 304
+msgid "Payment History"
 msgstr ""
 #
 # File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 176
@@ -37919,6 +37815,122 @@ msgstr ""
 #
 # File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 1019
 msgid "Complete the information below to send itinerary"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 63
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 100
+msgid "View customer"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 74
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 82
+msgid "Your Commission"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 74
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 82
+msgid "Agent Commission"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 75
+msgid "To pay sub-agent"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 122
+msgid "Commission breakdown"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 127
+msgid "Net (supplier cost)"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 127
+msgid "Commissionable line - not in the pool"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 128
+msgid "Costamar markup and fees"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 129
+msgid "Agent markups and service fees"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 130
+msgid "Full charge"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 130
+msgid "What the customer pays (insurance excluded)"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 131
+msgid "Pool (full charge - net)"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 132
+msgid "Card fee"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 132
+msgid "On the full charge"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 133
+msgid "To split"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 134
+msgid "Agent commission"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 134
+msgid "paid by Costamar"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 136
+msgid "Sub-agent commission"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 136
+msgid "of the agent's"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 136
+msgid "paid by"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 137
+msgid "Agent keeps"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 145
+msgid "What is booked"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 150
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 158
+msgid "Cruise voucher"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 154
+msgid "View cruise voucher"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 165
+msgid "Sent to Finance"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 167
+msgid "Sent to Finance when the invoice is issued"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 287
+msgid "Secure payment link"
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 313
+msgid "Rewards"
 msgstr ""
 #
 # File: module/Application/view/error/404.phtml, line: 52
