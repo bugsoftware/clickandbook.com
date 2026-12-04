@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-03 16:22-0500\n"
+"POT-Creation-Date: 2026-12-04 02:28-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -53,9 +53,6 @@ msgstr ""
 # File: module/Application/src/Controller/InsurancesController.php, line: 409
 # File: module/Application/src/Controller/InsurancesController.php, line: 735
 # File: module/Application/src/Controller/MarketingController.php, line: 555
-# File: module/Application/src/Controller/ReservationsController.php, line: 1768
-# File: module/Application/src/Controller/ReservationsController.php, line: 2099
-# File: module/Application/src/Controller/ReservationsController.php, line: 2313
 # File: module/Application/src/Controller/SupportController.php, line: 426
 # File: module/Application/src/Controller/TransfersController.php, line: 780
 # File: module/Application/src/Controller/TransfersController.php, line: 1065
@@ -65,6 +62,9 @@ msgstr ""
 # File: module/Application/src/Controller/FlightsController.php, line: 3670
 # File: module/Application/src/Controller/FlightsController.php, line: 4111
 # File: module/Application/src/Controller/FlightsController.php, line: 4430
+# File: module/Application/src/Controller/ReservationsController.php, line: 1805
+# File: module/Application/src/Controller/ReservationsController.php, line: 2136
+# File: module/Application/src/Controller/ReservationsController.php, line: 2350
 # File: module/Application/view/application/index/index2.phtml, line: 265
 # File: module/Application/view/application/index/index3.phtml, line: 311
 # File: module/Application/view/application/product/index3.phtml, line: 128
@@ -79,9 +79,9 @@ msgstr ""
 # File: module/Application/src/Controller/EscortedtoursController.php, line: 3122
 # File: module/Application/src/Controller/HotelsController.php, line: 8423
 # File: module/Application/src/Controller/InsurancesController.php, line: 748
-# File: module/Application/src/Controller/ReservationsController.php, line: 2327
 # File: module/Application/src/Controller/TransfersController.php, line: 1078
 # File: module/Application/src/Controller/FlightsController.php, line: 4443
+# File: module/Application/src/Controller/ReservationsController.php, line: 2364
 msgid "All Payment Status"
 msgstr ""
 #
@@ -91,9 +91,9 @@ msgstr ""
 # File: module/Application/src/Controller/EscortedtoursController.php, line: 3172
 # File: module/Application/src/Controller/HotelsController.php, line: 8473
 # File: module/Application/src/Controller/InsurancesController.php, line: 798
-# File: module/Application/src/Controller/ReservationsController.php, line: 2377
 # File: module/Application/src/Controller/TransfersController.php, line: 1128
 # File: module/Application/src/Controller/FlightsController.php, line: 4493
+# File: module/Application/src/Controller/ReservationsController.php, line: 2414
 msgid "All Reservation Status"
 msgstr ""
 #
@@ -128,7 +128,7 @@ msgstr ""
 # File: module/Application/view/application/cms/airlinepage.phtml, line: 316
 # File: module/Application/view/application/customers/quotes2.phtml, line: 153
 # File: module/Application/view/application/customers/quotes2.phtml, line: 214
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 236
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 238
 # File: module/Application/view/application/giftcards/edit.phtml, line: 230
 # File: module/Application/view/application/marketing/flyers.phtml, line: 43
 # File: module/Application/view/application/section/person3.phtml, line: 108
@@ -328,8 +328,8 @@ msgstr ""
 # File: module/Application/view/application/customers/whitelist.phtml, line: 31
 # File: module/Application/view/application/escortedtours/specialtoursdoc.phtml, line: 158
 # File: module/Application/view/application/flights/listfarealerts.phtml, line: 29
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1294
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1456
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1296
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1458
 # File: module/Application/view/application/help/index.phtml, line: 48
 # File: module/Application/view/application/hotels/edit.phtml, line: 33
 # File: module/Application/view/application/hotels/newhotel.phtml, line: 33
@@ -422,7 +422,7 @@ msgstr ""
 # File: module/Application/view/application/escortedtours/addspecialoffers.phtml, line: 25
 # File: module/Application/view/application/flights/paymentsettings.phtml, line: 39
 # File: module/Application/view/application/flights/paymentsettings.phtml, line: 41
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1258
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1260
 # File: module/Application/view/application/hotels/edit.phtml, line: 24
 # File: module/Application/view/application/hotels/mappedhotels.phtml, line: 31
 # File: module/Application/view/application/hotels/newhotel.phtml, line: 24
@@ -874,10 +874,10 @@ msgstr ""
 # File: module/Application/src/Controller/CustomersController.php, line: 2080
 # File: module/Application/src/Controller/CustomersController.php, line: 2099
 # File: module/Application/src/Controller/PackagesController.php, line: 3530
-# File: module/Application/src/Controller/ReservationsController.php, line: 1395
 # File: module/Application/src/Controller/ViewReservationController.php, line: 4559
 # File: module/Application/src/Controller/ViewReservationController.php, line: 4620
 # File: module/Application/src/Controller/FlightsController.php, line: 1148
+# File: module/Application/src/Controller/ReservationsController.php, line: 1432
 # File: module/Application/view/application/cms/editpage.phtml, line: 78
 # File: module/Application/view/application/cms/editpage.phtml, line: 84
 # File: module/Application/view/application/cms/new.phtml, line: 64
@@ -905,7 +905,7 @@ msgstr ""
 # File: module/Application/view/application/cms/bundles.phtml, line: 159
 # File: module/Application/view/application/cms/bundlesedit.phtml, line: 128
 # File: module/Application/view/application/customers/editsupport.phtml, line: 35
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 267
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 269
 # File: module/Application/view/application/group-tours/departures.phtml, line: 25
 # File: module/Application/view/application/group-tours/departures.phtml, line: 88
 # File: module/Application/view/application/index/index3.phtml, line: 259
@@ -1132,7 +1132,7 @@ msgstr ""
 # File: module/Application/view/application/cms/bundles.phtml, line: 245
 # File: module/Application/view/application/cms/bundlesedit.phtml, line: 94
 # File: module/Application/view/application/escortedtours/specialtoursdoc.phtml, line: 147
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 541
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 543
 # File: module/Application/view/application/index/search.old.phtml, line: 1345
 # File: module/Application/view/application/index/search.phtml, line: 1216
 # File: module/Application/view/application/index/search3.phtml, line: 158
@@ -2160,8 +2160,8 @@ msgstr ""
 #
 # File: module/Application/src/Controller/IndexController.php, line: 3132
 # File: module/Application/src/Controller/IndexController.php, line: 3175
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1216
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1217
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1218
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1219
 # File: module/Application/view/application/index/billing.phtml, line: 111
 # File: module/Application/view/application/index/billing.phtml, line: 214
 # File: module/Application/view/application/index/billing.phtml, line: 249
@@ -2175,8 +2175,8 @@ msgid "Month"
 msgstr ""
 #
 # File: module/Application/src/Controller/IndexController.php, line: 3173
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1223
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1224
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1225
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1226
 # File: module/Application/view/application/reports/incentives.phtml, line: 63
 msgid "Year"
 msgstr ""
@@ -2684,8 +2684,8 @@ msgstr ""
 # File: module/Application/view/application/flights/ticketapprovals.phtml, line: 43
 # File: module/Application/view/application/flights/viewfarealert.phtml, line: 15
 # File: module/Application/view/application/flights/voidreservation.phtml, line: 11
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 171
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1613
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 173
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1615
 # File: module/Application/view/application/index/billing.phtml, line: 119
 # File: module/Application/view/application/index/billing.phtml, line: 222
 # File: module/Application/view/application/index/billing.phtml, line: 261
@@ -3142,48 +3142,6 @@ msgstr ""
 msgid "Complete Registration"
 msgstr ""
 #
-# File: module/Application/src/Controller/ReservationsController.php, line: 1187
-msgid "Action Required: New cruise settlement received – review required"
-msgstr ""
-#
-# File: module/Application/src/Controller/ReservationsController.php, line: 1415
-# File: module/Application/src/Controller/ViewReservationController.php, line: 4592
-# File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 652
-msgid "Credit Card"
-msgstr ""
-#
-# File: module/Application/src/Controller/ReservationsController.php, line: 1420
-msgid "Affirm"
-msgstr ""
-#
-# File: module/Application/src/Controller/ReservationsController.php, line: 1425
-msgid "PayPal"
-msgstr ""
-#
-# File: module/Application/src/Controller/ReservationsController.php, line: 1430
-msgid "Safety Pay"
-msgstr ""
-#
-# File: module/Application/src/Controller/ReservationsController.php, line: 1435
-msgid "PayU"
-msgstr ""
-#
-# File: module/Application/src/Controller/ReservationsController.php, line: 1440
-msgid "Book Now and Pay Later"
-msgstr ""
-#
-# File: module/Application/src/Controller/ReservationsController.php, line: 1445
-msgid "PayFort"
-msgstr ""
-#
-# File: module/Application/src/Controller/ReservationsController.php, line: 1450
-msgid "Sadad"
-msgstr ""
-#
-# File: module/Application/src/Controller/ReservationsController.php, line: 1455
-msgid "PayeeZy"
-msgstr ""
-#
 # File: module/Application/src/Controller/TripsController.php, line: 383
 msgid "Give the trip a name."
 msgstr ""
@@ -3309,7 +3267,7 @@ msgid "Unknown Status"
 msgstr ""
 #
 # File: module/Application/src/Controller/ViewReservationController.php, line: 4524
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 260
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 262
 # File: module/Application/view/application/index/index.phtml, line: 1298
 # File: module/Application/view/application/index/index2.phtml, line: 446
 # File: module/Application/view/application/index/index3.phtml, line: 496
@@ -3325,7 +3283,7 @@ msgid "Yes"
 msgstr ""
 #
 # File: module/Application/src/Controller/ViewReservationController.php, line: 4524
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 262
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 264
 # File: module/Application/view/application/index/index.phtml, line: 1297
 # File: module/Application/view/application/index/index2.phtml, line: 445
 # File: module/Application/view/application/index/index3.phtml, line: 495
@@ -3344,6 +3302,12 @@ msgstr ""
 # File: module/Application/view/application/reservations/newreservation.phtml, line: 118
 # File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 647
 msgid "Cash"
+msgstr ""
+#
+# File: module/Application/src/Controller/ViewReservationController.php, line: 4592
+# File: module/Application/src/Controller/ReservationsController.php, line: 1452
+# File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 652
+msgid "Credit Card"
 msgstr ""
 #
 # File: module/Application/src/Controller/ViewReservationController.php, line: 4595
@@ -3423,7 +3387,7 @@ msgstr ""
 #
 # File: module/Application/src/Controller/FlightsController.php, line: 1655
 # File: module/Application/src/Controller/FlightsController.php, line: 2167
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 627
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 629
 msgid "Issued"
 msgstr ""
 #
@@ -3433,7 +3397,7 @@ msgid "All Airlines"
 msgstr ""
 #
 # File: module/Application/src/Controller/FlightsController.php, line: 5430
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 521
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 523
 msgid "Not ticketed"
 msgstr ""
 #
@@ -3447,10 +3411,10 @@ msgstr ""
 #
 # File: module/Application/src/Controller/FlightsController.php, line: 5433
 # File: module/Application/src/Controller/FlightsController.php, line: 5434
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 242
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 311
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 510
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 521
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 244
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 313
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 512
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 523
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 196
 msgid "Ticketed"
 msgstr ""
@@ -3535,59 +3499,59 @@ msgid "Ticketing on the agency account (CASH) is not available for this booking 
 msgstr ""
 #
 # File: module/Application/src/Controller/FlightsController.php, line: 6248
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1723
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1725
 msgid "Enter the name as printed on the card."
 msgstr ""
 #
 # File: module/Application/src/Controller/FlightsController.php, line: 6250
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1739
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1741
 msgid "The name on the card cannot contain numbers."
 msgstr ""
 #
 # File: module/Application/src/Controller/FlightsController.php, line: 6253
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1724
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1726
 msgid "The card number must be between 13 and 19 digits."
 msgstr ""
 #
 # File: module/Application/src/Controller/FlightsController.php, line: 6255
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1725
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1727
 msgid "That card number is not valid - check for a typo."
 msgstr ""
 #
 # File: module/Application/src/Controller/FlightsController.php, line: 6258
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1726
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1728
 msgid "The expiry month must be between 01 and 12."
 msgstr ""
 #
 # File: module/Application/src/Controller/FlightsController.php, line: 6261
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1727
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1729
 msgid "Check the expiry year."
 msgstr ""
 #
 # File: module/Application/src/Controller/FlightsController.php, line: 6263
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1728
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1730
 msgid "That card has expired."
 msgstr ""
 #
 # File: module/Application/src/Controller/FlightsController.php, line: 6266
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1729
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1731
 msgid "The security code is 3 or 4 digits."
 msgstr ""
 #
 # File: module/Application/src/Controller/FlightsController.php, line: 6269
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1731
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1733
 # File: module/Application/view/application/index/changeplan.phtml, line: 185
 msgid "Enter the billing address."
 msgstr ""
 #
 # File: module/Application/src/Controller/FlightsController.php, line: 6272
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1732
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1734
 # File: module/Application/view/application/index/changeplan.phtml, line: 200
 msgid "Enter the billing city."
 msgstr ""
 #
 # File: module/Application/src/Controller/FlightsController.php, line: 6278
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1744
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1746
 msgid "Choose the billing country."
 msgstr ""
 #
@@ -3596,67 +3560,67 @@ msgid "Choose the billing country from the list."
 msgstr ""
 #
 # File: module/Application/src/Controller/FlightsController.php, line: 6286
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1745
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1747
 msgid "Choose the billing state."
 msgstr ""
 #
 # File: module/Application/src/Controller/FlightsController.php, line: 6286
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1746
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1748
 msgid "Choose the billing province."
 msgstr ""
 #
 # File: module/Application/src/Controller/FlightsController.php, line: 6290
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1733
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1735
 msgid "Enter the billing ZIP or postcode."
 msgstr ""
 #
 # File: module/Application/src/Controller/FlightsController.php, line: 6292
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1747
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1749
 msgid "A US ZIP code is 5 digits (or ZIP+4)."
 msgstr ""
 #
 # File: module/Application/src/Controller/FlightsController.php, line: 6292
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1748
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1750
 msgid "A Canadian postal code looks like A1A 1A1."
 msgstr ""
 #
 # File: module/Application/src/Controller/FlightsController.php, line: 6292
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1750
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1752
 msgid "Check the ZIP or postcode."
 msgstr ""
 #
 # File: module/Application/src/Controller/FlightsController.php, line: 6295
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1736
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1738
 msgid "Enter the billing e-mail."
 msgstr ""
 #
 # File: module/Application/src/Controller/FlightsController.php, line: 6297
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1735
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1737
 msgid "That e-mail address is not valid."
 msgstr ""
 #
 # File: module/Application/src/Controller/FlightsController.php, line: 6300
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1737
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1739
 msgid "Enter the billing phone."
 msgstr ""
 #
 # File: module/Application/src/Controller/FlightsController.php, line: 6302
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1738
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1740
 msgid "Enter a phone number with at least 7 digits."
 msgstr ""
 #
 # File: module/Application/src/Controller/FlightsController.php, line: 6316
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1743
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1745
 msgid "Only Visa, Mastercard, American Express and Discover cards are accepted."
 msgstr ""
 #
 # File: module/Application/src/Controller/FlightsController.php, line: 6321
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1730
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1732
 msgid "American Express cards have a 4-digit security code."
 msgstr ""
 #
 # File: module/Application/src/Controller/FlightsController.php, line: 6323
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1742
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1744
 msgid "The security code on this card is 3 digits."
 msgstr ""
 #
@@ -3686,6 +3650,42 @@ msgstr ""
 #
 # File: module/Application/src/Controller/FlightsController.php, line: 6636
 msgid "You can issue the ticket now."
+msgstr ""
+#
+# File: module/Application/src/Controller/ReservationsController.php, line: 1224
+msgid "Action Required: New cruise settlement received – review required"
+msgstr ""
+#
+# File: module/Application/src/Controller/ReservationsController.php, line: 1457
+msgid "Affirm"
+msgstr ""
+#
+# File: module/Application/src/Controller/ReservationsController.php, line: 1462
+msgid "PayPal"
+msgstr ""
+#
+# File: module/Application/src/Controller/ReservationsController.php, line: 1467
+msgid "Safety Pay"
+msgstr ""
+#
+# File: module/Application/src/Controller/ReservationsController.php, line: 1472
+msgid "PayU"
+msgstr ""
+#
+# File: module/Application/src/Controller/ReservationsController.php, line: 1477
+msgid "Book Now and Pay Later"
+msgstr ""
+#
+# File: module/Application/src/Controller/ReservationsController.php, line: 1482
+msgid "PayFort"
+msgstr ""
+#
+# File: module/Application/src/Controller/ReservationsController.php, line: 1487
+msgid "Sadad"
+msgstr ""
+#
+# File: module/Application/src/Controller/ReservationsController.php, line: 1492
+msgid "PayeeZy"
 msgstr ""
 #
 # File: module/Application/src/Shared/CustomerTransfer.php, line: 615
@@ -4051,9 +4051,9 @@ msgstr ""
 # File: module/Application/view/application/flights/listairblocks.phtml, line: 210
 # File: module/Application/view/application/flights/newairblock.phtml, line: 51
 # File: module/Application/view/application/flights/routemap.phtml, line: 51
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 239
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 801
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1552
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 241
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 803
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1554
 # File: module/Application/view/application/group-tours/departures.phtml, line: 48
 # File: module/Application/view/application/group-tours/edit.phtml, line: 116
 # File: module/Application/view/application/index/search.old.phtml, line: 842
@@ -4170,8 +4170,8 @@ msgstr ""
 # File: module/Application/src/Templates/reservation_v2.phtml, line: 207
 # File: module/Application/view/application/flights/blockavailability.phtml, line: 240
 # File: module/Application/view/application/flights/newairblockavailability.phtml, line: 237
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 541
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 803
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 543
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 805
 # File: module/Application/view/application/hotels/edit.phtml, line: 39
 # File: module/Application/view/application/hotels/newhotel.phtml, line: 39
 # File: module/Application/view/application/hotels/newhotel.phtml, line: 41
@@ -4264,7 +4264,7 @@ msgstr ""
 # File: module/Application/view/application/escortedtours/specialtours3.phtml, line: 159
 # File: module/Application/view/application/escortedtours/specialtours3.phtml, line: 160
 # File: module/Application/view/application/escortedtours/specialtoursdoc.phtml, line: 204
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 848
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 850
 msgid "Date of birth"
 msgstr ""
 #
@@ -4344,9 +4344,9 @@ msgstr ""
 # File: module/Application/view/application/escortedtours/specialtours3.phtml, line: 141
 # File: module/Application/view/application/flights/airblockavailability.phtml, line: 139
 # File: module/Application/view/application/flights/listfarealerts.phtml, line: 34
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 541
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 733
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 740
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 543
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 735
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 742
 # File: module/Application/view/application/group-tours/bookings.phtml, line: 32
 # File: module/Application/view/application/marketing/edit.phtml, line: 112
 # File: module/Application/view/application/trips/edit.phtml, line: 357
@@ -4358,8 +4358,8 @@ msgstr ""
 # File: module/Application/view/application/escortedtours/specialtours.phtml, line: 142
 # File: module/Application/view/application/escortedtours/specialtours3.phtml, line: 141
 # File: module/Application/view/application/flights/airblockavailability.phtml, line: 140
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 729
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 758
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 731
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 760
 msgid "Arrival"
 msgstr ""
 #
@@ -4373,19 +4373,19 @@ msgid "Ticketing Details"
 msgstr ""
 #
 # File: module/Application/src/Templates/reservation_v2.phtml, line: 558
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 627
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 629
 msgid "Ticket"
 msgstr ""
 #
 # File: module/Application/src/Templates/reservation_v2.phtml, line: 559
 # File: module/Application/src/Templates/reservation_v2.phtml, line: 712
 # File: module/Application/view/application/flights/airblocksreport.phtml, line: 100
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 434
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 559
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 627
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 925
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1371
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1625
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 436
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 561
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 629
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 927
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1373
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1627
 msgid "Passenger"
 msgstr ""
 #
@@ -4526,7 +4526,7 @@ msgstr ""
 # File: module/Application/view/application/customers/searchcustomers.phtml, line: 90
 # File: module/Application/view/application/customers/view.phtml, line: 132
 # File: module/Application/view/application/escortedtours/specialtoursdoc.phtml, line: 157
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1490
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1492
 # File: module/Application/view/application/hotels/mappedhotels.phtml, line: 79
 # File: module/Application/view/application/index/billing.phtml, line: 367
 # File: module/Application/view/application/index/changeplan.phtml, line: 183
@@ -4935,12 +4935,12 @@ msgstr ""
 # File: module/Application/view/application/flights/searchreservations.phtml, line: 61
 # File: module/Application/view/application/flights/selectseat.phtml, line: 49
 # File: module/Application/view/application/flights/voidreservation.phtml, line: 49
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 240
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 434
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 823
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1371
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1553
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1625
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 242
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 436
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 825
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1373
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1555
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1627
 # File: module/Application/view/application/funnel/journey.phtml, line: 31
 # File: module/Application/view/application/hotels/listreservations.phtml, line: 32
 # File: module/Application/view/application/hotels/searchreservations.phtml, line: 61
@@ -4962,7 +4962,7 @@ msgstr ""
 # File: module/Application/src/Templates/reservation_v2.phtml, line: 1934
 # File: module/Application/src/Templates/reservation_v2.phtml, line: 2348
 # File: module/Application/view/application/flights/airblockavailability.phtml, line: 174
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 880
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 882
 # File: module/Application/view/application/hotels/editmealsupplement.phtml, line: 36
 # File: module/Application/view/application/hotels/newmealsupplement.phtml, line: 38
 # File: module/Application/view/application/index/search.old.phtml, line: 823
@@ -5039,7 +5039,7 @@ msgstr ""
 # File: module/Application/src/Templates/reservation_v2.phtml, line: 1718
 # File: module/Application/src/Templates/reservation_v2.phtml, line: 1934
 # File: module/Application/src/Templates/reservation_v2.phtml, line: 2348
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 881
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 883
 # File: module/Application/view/application/hotels/editmealsupplement.phtml, line: 37
 # File: module/Application/view/application/hotels/newmealsupplement.phtml, line: 39
 # File: module/Application/view/application/index/search.old.phtml, line: 823
@@ -5485,8 +5485,8 @@ msgstr ""
 # File: module/Application/view/application/flights/selectseat.phtml, line: 52
 # File: module/Application/view/application/flights/ticketapprovals.phtml, line: 62
 # File: module/Application/view/application/flights/voidreservation.phtml, line: 52
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 241
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1055
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 243
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1057
 # File: module/Application/view/application/giftcards/edit.phtml, line: 200
 # File: module/Application/view/application/group-tours/bookings.phtml, line: 32
 # File: module/Application/view/application/hotels/listreservations.phtml, line: 38
@@ -5670,7 +5670,7 @@ msgstr ""
 # File: module/Application/view/application/flights/ticketapprovals.phtml, line: 43
 # File: module/Application/view/application/flights/viewfarealert.phtml, line: 13
 # File: module/Application/view/application/flights/voidreservation.phtml, line: 10
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 170
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 172
 # File: module/Application/view/application/funnel/index.phtml, line: 60
 # File: module/Application/view/application/funnel/index3.phtml, line: 91
 # File: module/Application/view/application/giftcards/index.phtml, line: 46
@@ -5893,7 +5893,7 @@ msgstr ""
 # File: module/Application/view/application/activities/blockedactivities.phtml, line: 58
 # File: module/Application/view/application/customers/blocklist.phtml, line: 55
 # File: module/Application/view/application/customers/blocklist.phtml, line: 70
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1519
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1521
 # File: module/Application/view/application/funnel/index.phtml, line: 243
 # File: module/Application/view/application/funnel/index3.phtml, line: 236
 # File: module/Application/view/application/giftcards/index.phtml, line: 80
@@ -5925,7 +5925,7 @@ msgstr ""
 # File: module/Application/view/application/escortedtours/specialtours.phtml, line: 171
 # File: module/Application/view/application/escortedtours/specialtours3.phtml, line: 159
 # File: module/Application/view/application/escortedtours/specialtours3.phtml, line: 160
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 559
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 561
 # File: module/Application/view/application/hotels/editroom.phtml, line: 38
 # File: module/Application/view/application/hotels/editroom.phtml, line: 40
 # File: module/Application/view/application/hotels/listrooms.phtml, line: 34
@@ -5976,7 +5976,7 @@ msgstr ""
 # File: module/Application/view/application/flights/searchreservations.phtml, line: 65
 # File: module/Application/view/application/flights/selectseat.phtml, line: 53
 # File: module/Application/view/application/flights/voidreservation.phtml, line: 53
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 243
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 245
 # File: module/Application/view/application/group-tours/list.phtml, line: 37
 # File: module/Application/view/application/hotels/listcancellationpolicies.phtml, line: 36
 # File: module/Application/view/application/hotels/listchildpolicies.phtml, line: 38
@@ -7271,9 +7271,9 @@ msgstr ""
 # File: module/Application/view/application/cruises/searchreservations.phtml, line: 64
 # File: module/Application/view/application/escortedtours/listreservations.phtml, line: 37
 # File: module/Application/view/application/flights/listreservations.phtml, line: 37
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1051
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1511
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1514
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1053
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1513
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1516
 # File: module/Application/view/application/hotels/listreservations.phtml, line: 37
 # File: module/Application/view/application/index/selltravel.strings.php, line: 245
 # File: module/Application/view/application/insurances/listreservations.phtml, line: 37
@@ -8763,8 +8763,8 @@ msgstr ""
 # File: module/Application/view/application/customers/search.phtml, line: 82
 # File: module/Application/view/application/customers/searchcustomers.phtml, line: 92
 # File: module/Application/view/application/escortedtours/specialtours.phtml, line: 193
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1272
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1491
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1274
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1493
 # File: module/Application/view/application/hotels/edit.phtml, line: 26
 # File: module/Application/view/application/hotels/listhotels.phtml, line: 28
 # File: module/Application/view/application/hotels/mappedhotels.phtml, line: 33
@@ -8818,7 +8818,7 @@ msgstr ""
 #
 # File: module/Application/view/application/agents/edit.phtml, line: 143
 # File: module/Application/view/application/customers/new.phtml, line: 54
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 854
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 856
 # File: module/Application/view/application/index/userinfo.phtml, line: 132
 # File: module/Application/view/application/messaging/inbox3.phtml, line: 31
 msgid "Mobile"
@@ -8862,8 +8862,8 @@ msgstr ""
 # File: module/Application/view/application/flights/newairblock.phtml, line: 80
 # File: module/Application/view/application/flights/newairblockavailability.phtml, line: 93
 # File: module/Application/view/application/flights/newairblockavailability.phtml, line: 94
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 541
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 559
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 543
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 561
 # File: module/Application/view/application/funnel/journey.phtml, line: 111
 # File: module/Application/view/application/funnel/list.phtml, line: 84
 # File: module/Application/view/application/giftcards/edit.phtml, line: 132
@@ -9018,7 +9018,7 @@ msgstr ""
 # File: module/Application/view/application/agents/edit.phtml, line: 224
 # File: module/Application/view/application/customers/quotes.phtml, line: 40
 # File: module/Application/view/application/flights/paymentsettings.phtml, line: 23
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1385
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1387
 # File: module/Application/view/application/index/index.phtml, line: 606
 # File: module/Application/view/application/index/index2.phtml, line: 318
 # File: module/Application/view/application/index/index3.phtml, line: 366
@@ -9349,8 +9349,8 @@ msgstr ""
 # File: module/Application/view/application/customers/rewards.phtml, line: 33
 # File: module/Application/view/application/customers/search.phtml, line: 83
 # File: module/Application/view/application/customers/searchcustomers.phtml, line: 93
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1492
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1771
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1494
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1773
 # File: module/Application/view/application/index/order.old.phtml, line: 438
 # File: module/Application/view/application/index/order.old.phtml, line: 483
 # File: module/Application/view/application/index/order.phtml, line: 446
@@ -12017,7 +12017,7 @@ msgstr ""
 # File: module/Application/view/application/customers/emails.phtml, line: 86
 # File: module/Application/view/application/escortedtours/specialtours.phtml, line: 193
 # File: module/Application/view/application/escortedtours/specialtoursdoc.phtml, line: 137
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1616
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1618
 # File: module/Application/view/application/group-tours/list.phtml, line: 37
 # File: module/Application/view/application/index/search.old.phtml, line: 1309
 # File: module/Application/view/application/index/search.phtml, line: 847
@@ -12045,7 +12045,7 @@ msgstr ""
 # File: module/Application/view/application/customers/emails.phtml, line: 121
 # File: module/Application/view/application/escortedtours/specialtours.phtml, line: 193
 # File: module/Application/view/application/escortedtours/specialtoursdoc.phtml, line: 138
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1618
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1620
 # File: module/Application/view/application/funnel/journey.phtml, line: 111
 # File: module/Application/view/application/index/search.old.phtml, line: 1310
 # File: module/Application/view/application/index/search.phtml, line: 851
@@ -12085,7 +12085,7 @@ msgid "Round trip"
 msgstr ""
 #
 # File: module/Application/view/application/cms/airlinepage.phtml, line: 51
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1624
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1626
 # File: module/Application/view/application/index/search.old.phtml, line: 766
 # File: module/Application/view/application/index/search.phtml, line: 560
 # File: module/Application/view/application/index/search.phtml, line: 843
@@ -12102,7 +12102,7 @@ msgstr ""
 # File: module/Application/view/application/cms/flightdealsform.phtml, line: 49
 # File: module/Application/view/application/flights/airblockavailability.phtml, line: 141
 # File: module/Application/view/application/flights/listfarealerts.phtml, line: 35
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 377
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 379
 # File: module/Application/view/application/index/search3.phtml, line: 406
 # File: module/Application/view/application/marketing/edit.phtml, line: 113
 msgid "Return"
@@ -12730,7 +12730,7 @@ msgstr ""
 # File: module/Application/view/application/cms/airlinepages.phtml, line: 135
 # File: module/Application/view/application/cms/flightdeals.phtml, line: 91
 # File: module/Application/view/application/cms/loginoffers.phtml, line: 37
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 507
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 509
 # File: module/Application/view/application/index/changeplan.phtml, line: 244
 # File: module/Application/view/partial/loginpromos.phtml, line: 127
 msgid "until"
@@ -13776,7 +13776,7 @@ msgid "Up to 4 logos."
 msgstr ""
 #
 # File: module/Application/view/application/cms/campaignoffers.phtml, line: 568
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1198
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1200
 msgid "default"
 msgstr ""
 #
@@ -14260,7 +14260,7 @@ msgid "Bookings"
 msgstr ""
 #
 # File: module/Application/view/application/cms/devices.phtml, line: 197
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 642
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 644
 msgid "Notifications"
 msgstr ""
 #
@@ -14546,7 +14546,7 @@ msgstr ""
 #
 # File: module/Application/view/application/cms/flightdeals.phtml, line: 79
 # File: module/Application/view/application/cms/flightdeals.phtml, line: 109
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 541
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 543
 # File: module/Application/view/application/funnel/index.phtml, line: 192
 # File: module/Application/view/application/funnel/index3.phtml, line: 185
 # File: module/Application/view/application/funnel/list.phtml, line: 27
@@ -14589,8 +14589,8 @@ msgid "Nonstop"
 msgstr ""
 #
 # File: module/Application/view/application/cms/flightdeals.phtml, line: 89
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 513
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1696
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 515
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1698
 # File: module/Application/view/application/funnel/journey.phtml, line: 20
 # File: module/Application/view/application/funnel/list.phtml, line: 19
 # File: module/Application/view/application/giftcards/index.phtml, line: 107
@@ -15504,7 +15504,7 @@ msgstr ""
 # File: module/Application/view/application/flights/airblock.phtml, line: 40
 # File: module/Application/view/application/flights/listairblocks.phtml, line: 209
 # File: module/Application/view/application/flights/newairblock.phtml, line: 39
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1489
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1491
 # File: module/Application/view/application/help/index.phtml, line: 40
 # File: module/Application/view/application/hotels/edit.phtml, line: 28
 # File: module/Application/view/application/hotels/editcontract.phtml, line: 31
@@ -15817,12 +15817,12 @@ msgstr ""
 #
 # File: module/Application/view/application/customers/partials/emaillog.phtml, line: 39
 # File: module/Application/view/application/customers/emails.phtml, line: 119
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 644
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 855
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 993
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1007
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1298
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1494
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 646
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 857
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 995
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1009
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1300
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1496
 # File: module/Application/view/application/index/index.phtml, line: 76
 # File: module/Application/view/application/index/index2.phtml, line: 155
 # File: module/Application/view/application/index/index3.phtml, line: 177
@@ -16229,7 +16229,7 @@ msgstr ""
 # File: module/Application/view/application/customers/managebounce.phtml, line: 76
 # File: module/Application/view/application/customers/new.phtml, line: 56
 # File: module/Application/view/application/customers/newtravelcompanion.phtml, line: 30
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 926
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 928
 msgid "Date of Birth"
 msgstr ""
 #
@@ -16405,7 +16405,7 @@ msgstr ""
 # File: module/Application/view/application/escortedtours/specialtoursdoc.phtml, line: 55
 # File: module/Application/view/application/flights/ticketapprovals.phtml, line: 62
 # File: module/Application/view/application/flights/ticketapprovals.phtml, line: 88
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1546
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1548
 # File: module/Application/view/application/funnel/journey.phtml, line: 76
 # File: module/Application/view/application/reports/productivity.phtml, line: 311
 # File: module/Application/view/application/support/inbox.phtml, line: 150
@@ -17217,8 +17217,8 @@ msgid "Reload"
 msgstr ""
 #
 # File: module/Application/view/application/escortedtours/index.phtml, line: 223
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1469
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1485
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1471
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1487
 # File: module/Application/view/application/giftcards/edit.phtml, line: 113
 # File: module/Application/view/application/giftcards/index.phtml, line: 46
 # File: module/Application/view/application/index/index.phtml, line: 318
@@ -17455,7 +17455,7 @@ msgid "Service"
 msgstr ""
 #
 # File: module/Application/view/application/escortedtours/specialtours.phtml, line: 193
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1040
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1042
 msgid "Fee"
 msgstr ""
 #
@@ -17565,7 +17565,7 @@ msgid "Payable by"
 msgstr ""
 #
 # File: module/Application/view/application/escortedtours/specialtoursdoc.phtml, line: 204
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 559
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 561
 # File: translate-dummy.php, line: 49
 msgid "Document"
 msgstr ""
@@ -17677,8 +17677,8 @@ msgstr ""
 # File: module/Application/view/application/flights/ticketapprovals.phtml, line: 62
 # File: module/Application/view/application/flights/voidreservation.phtml, line: 23
 # File: module/Application/view/application/flights/voidreservation.phtml, line: 51
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 237
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1547
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 239
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1549
 # File: module/Application/view/application/index/index.phtml, line: 602
 # File: module/Application/view/application/index/index2.phtml, line: 313
 # File: module/Application/view/application/index/index3.phtml, line: 361
@@ -18407,9 +18407,9 @@ msgid "List Fare Alerts"
 msgstr ""
 #
 # File: module/Application/view/application/flights/index.phtml, line: 127
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 167
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 172
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 430
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 169
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 174
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 432
 msgid "Issue Tickets"
 msgstr ""
 #
@@ -18599,7 +18599,7 @@ msgid "Sub-agent"
 msgstr ""
 #
 # File: module/Application/view/application/flights/ticketapprovals.phtml, line: 62
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1021
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1023
 # File: module/Application/view/application/funnel/journey.phtml, line: 32
 # File: module/Application/view/application/group-tours/bookings.phtml, line: 32
 # File: module/Application/view/application/group-tours/edit.phtml, line: 188
@@ -18624,7 +18624,7 @@ msgid "Payment"
 msgstr ""
 #
 # File: module/Application/view/application/flights/ticketapprovals.phtml, line: 71
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1409
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1411
 msgid "Agency account"
 msgstr ""
 #
@@ -18680,402 +18680,402 @@ msgstr ""
 msgid "Search Reservations-Void Reservation"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 188
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 190
 msgid "Booking id, PNR or record locator"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 193
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 195
 msgid "GDS, for a PNR not in Click & Book yet"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 195
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 197
 msgid "Automatic (Amadeus, then Sabre)"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 196
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 198
 # File: module/Application/view/application/index/search.old.phtml, line: 879
 # File: module/Application/view/application/index/search.phtml, line: 633
 msgid "Amadeus"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 197
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 199
 # File: module/Application/view/application/index/search.old.phtml, line: 877
 # File: module/Application/view/application/index/search.phtml, line: 631
 msgid "Sabre"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 202
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 204
 msgid "Searching, please wait..."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 202
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 204
 msgid "Find reservation"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 238
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1550
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 240
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1552
 msgid "Locator"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 258
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 260
 msgid "Voided"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 279
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 281
 msgid "This PNR was not imported."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 285
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 287
 msgid "What the GDS returned"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 291
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 293
 msgid "Nothing found for that reference."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 311
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 313
 msgid "Ticket voided"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 311
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 313
 msgid "Ready to issue"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 314
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 316
 msgid "Order cancelled at airline"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 377
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 379
 msgid "Outbound"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 377
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 379
 msgid "Onward"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 394
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 396
 msgid "Ticketing is disabled for your account - you can review the booking, but tickets cannot be issued from here. Please contact your agency."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 396
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 398
 msgid "Your agency approves your ticketing requests: fill in the form as usual - nothing is charged or issued until it is approved."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 432
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 434
 msgid "Booking Reference"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 435
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 437
 msgid "Flight Segments"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 461
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 463
 msgid "the fare is held by the airline"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 462
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 464
 msgid "EMD"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 462
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 464
 # File: module/BackOffice/src/Service/QuoteDocument.php, line: 276
 msgid "issued"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 463
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 465
 msgid "The flight ticket is not issued yet - issue it before the PriceLock time limit."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 488
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 490
 msgid "Airline order"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 488
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 490
 msgid "retrieved"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 491
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 493
 msgid "The order no longer exists at the airline / GDS (cancelled or purged)."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 491
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 493
 msgid "The order could not be retrieved right now."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 505
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 507
 msgid "Last ticketing date"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 506
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 508
 msgid "Not provided by the airline"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 514
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 516
 msgid "deadline passed"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 514
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 516
 msgid "left to ticket"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 520
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 522
 msgid "Airline status"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 522
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 524
 msgid "document(s) on the order"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 523
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 525
 msgid "Tickets recorded - the airline's order view has not caught up yet."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 526
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 528
 msgid "Airline price"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 528
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 530
 msgid "fare"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 531
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 533
 msgid "Records"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 535
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 537
 msgid "office"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 588
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 590
 msgid "Ticketing status"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 592
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 594
 msgid "The ticket was voided at the airline."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 593
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 595
 #, php-format
 msgid "Ticket %s was issued from this reservation and is no longer in the airline's booking. No invoice is requested for it."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 596
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 598
 msgid "The tickets have been issued."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 600
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 602
 msgid "The airline is being asked for the tickets right now. This page refreshes itself - do not issue again."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 600
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 602
 msgid "The payment was accepted and the booking is queued: the reservations robot will issue it on its next run (a few minutes). This page refreshes itself."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 604
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 606
 msgid "The last attempt failed and the robot will try again automatically."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 605
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 607
 msgid "Next attempt"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 610
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 612
 msgid "The airline refused the payment: issue again below with another card or the account balance."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 611
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 613
 msgid "The airline cancelled the order: the booking has to be made again."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 612
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 614
 msgid "Automatic ticketing stopped for this booking. Check the message below, fix the cause and retry, or contact support."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 620
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 622
 msgid "What the airline / middleware said"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 644
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 646
 # File: module/Application/view/application/messaging/inbox3.phtml, line: 258
 msgid "App push"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 657
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 659
 msgid "Attempt history"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 675
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 677
 msgid "Retry automatically (queue for the robot)"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 676
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 678
 msgid "or issue now with a new payment using the form below."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 691
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 693
 msgid "Your itinerary"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 692
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 694
 msgid "All times local"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 694
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 696
 msgid "Review your flights and baggage allowance by segment."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 698
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 700
 msgid "View full details"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 703
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 705
 msgid "No segments stored for this reservation."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 710
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 712
 msgid "Segment"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 759
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 761
 msgid "day"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 770
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 772
 msgid "Connection"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 783
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 785
 msgid "Carry-on"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 784
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 786
 msgid "Checked"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 792
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 794
 msgid "per passenger"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 808
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 810
 msgid "Fare Basis"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 824
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 826
 msgid "Check the names and dates of birth against the travel documents - they cannot be changed after issue."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 838
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 840
 msgid "The airline needs this passenger data before the ticket can be issued"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 839
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 841
 msgid "It is added to the booking (contact and Secure Flight information). Complete what is missing and save - then issue the ticket."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 843
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 882
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 845
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 884
 # File: module/Application/view/application/index/search.old.phtml, line: 1338
 # File: module/Application/view/application/index/search.old.phtml, line: 1339
 # File: module/Application/view/application/index/search.phtml, line: 1215
 msgid "Infant"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 845
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 847
 msgid "This passenger is in the airline booking but not in the reservation - please contact support."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 851
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 853
 msgid "Gender"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 851
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 853
 msgid "Male"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 851
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 853
 msgid "Female"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 860
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 862
 msgid "Save passenger data"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 861
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 863
 msgid "A mobile number or an e-mail is enough for the contact."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 865
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 867
 msgid "When the ticket is issued, the contact and Secure Flight information the airline asks for is added to the booking from this reservation."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 903
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 905
 msgid "To exempt the UK tax (Tourism Tax / Non-Immigrant Fee - DNI - on international flights to Mexico), tick the passengers who do not pay it. They are priced with /R,ET-UK (FXP/P1/R,ET-UK) before the ticket is issued; if the exemption cannot be applied nothing is issued."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 904
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 906
 msgid "The Mexican passport or national ID number is required for every ticked passenger: it is sent to the airline (OS DL MEXICAN PAX ID NUMBER 123456789/P1). Without it the airline charges the UK tax afterwards (debit memo)."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 927
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 929
 msgid "Ticket number"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 929
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 954
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 931
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 956
 msgid "Exempt UK"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 932
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1032
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1371
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 934
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1034
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1373
 # File: module/Application/view/application/reports/globalware.phtml, line: 42
 # File: module/Application/view/application/reports/search.phtml, line: 78
 msgid "Base Fare"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 933
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1036
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1375
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 935
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1038
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1377
 msgid "Taxes &amp; Fees"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 934
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 936
 msgid "Ticket Total"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 957
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 959
 msgid "Mexican passport / ID"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 986
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 988
 msgid "Contact information"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 987
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 989
 msgid "Sent to the airline with the booking when it has no passenger contact."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 997
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 999
 msgid "Mobile phone"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 998
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1000
 msgid "Country code + number, digits only"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1002
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1004
 msgid "E-mails to notify"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1003
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1005
 msgid "They receive the ticket confirmation as well (optional)."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1022
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1024
 msgid "Choose your preferred payment method."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1044
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1046
 # File: module/Application/view/application/funnel/index.phtml, line: 103
 # File: module/Application/view/application/funnel/index3.phtml, line: 110
 # File: module/Application/view/application/funnel/index3.phtml, line: 317
@@ -19092,322 +19092,322 @@ msgstr ""
 msgid "Apply"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1059
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1061
 #, php-format
 msgid "The total includes the service fee of %s."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1097
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1099
 msgid "Credit / Debit Card"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1098
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1100
 msgid "Pay securely with your card."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1112
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1120
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1138
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1114
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1122
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1140
 msgid "Agent Account (Cash)"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1112
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1115
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1114
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1117
 msgid "Unavailable"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1113
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1115
 msgid "The credit-limit service did not answer, so the ticket cannot be issued on the agent account right now. Use a credit card or reload this page later."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1115
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1127
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1141
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1117
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1129
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1143
 msgid "Agency Account (Cash)"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1116
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1118
 msgid "The credit-limit service did not answer, so the ticket cannot be issued on the agency account right now. Use a credit card or reload this page later."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1121
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1123
 msgid "The ticket is issued as a CASH sale on your agent account - no card is charged. The amount is added to your account statement and is due under your credit terms."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1123
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1130
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1125
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1132
 msgid "Credit Limit"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1128
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1130
 msgid "The ticket is issued as a CASH sale on your agency account - no card is charged. The amount is added to your account statement and is due under your credit terms."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1134
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1136
 msgid "Total Due"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1135
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1137
 msgid "The credit limit does not cover this ticket."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1139
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1141
 msgid "The ticket is issued as a CASH sale on your agent account - no card is charged. The agent is responsible for the payment."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1142
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1144
 msgid "The ticket is issued as a CASH sale on your agency account - no card is charged. The agency is responsible for the payment."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1145
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1147
 msgid "ClickandBook Account Balance"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1146
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1148
 msgid "Use your available account credit."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1150
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1152
 msgid "Available Credit"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1154
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1156
 msgid "This account is not enabled for credit payments."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1163
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1165
 msgid "Insufficient balance."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1164
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1166
 msgid "Additional payment of"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1164
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1166
 msgid "will be required."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1189
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1191
 # File: module/Application/view/application/index/billing.phtml, line: 325
 # File: module/Application/view/application/index/changeplan.phtml, line: 106
 msgid "Card details"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1195
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1197
 msgid "Use a saved card"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1196
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1198
 msgid "Use a saved card..."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1198
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1200
 msgid "expired"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1206
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1208
 # File: module/Application/view/application/index/billing.phtml, line: 328
 # File: module/Application/view/application/index/changeplan.phtml, line: 114
 # File: module/Application/view/application/index/changeplan.phtml, line: 137
 msgid "Card number"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1210
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1212
 # File: module/Application/view/application/index/billing.phtml, line: 334
 # File: module/Application/view/application/index/changeplan.phtml, line: 119
 # File: module/Application/view/application/index/changeplan.phtml, line: 145
 msgid "Name on card"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1211
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1213
 msgid "As printed on the card"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1214
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1216
 # File: module/Application/view/application/index/changeplan.phtml, line: 124
 msgid "Expiry date"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1233
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1235
 msgid "Security code"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1235
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1870
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1237
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1872
 msgid "3 digits on the back"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1238
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1240
 msgid "Card type"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1244
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1246
 msgid "Detected from the card number."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1251
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1253
 msgid "Save this card for next time"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1251
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1253
 msgid "stored encrypted in your saved cards - the security code is never saved"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1255
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1257
 # File: module/Application/view/application/index/billing.phtml, line: 364
 # File: module/Application/view/application/index/changeplan.phtml, line: 180
 msgid "Billing address"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1255
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1257
 msgid "as registered with the card issuer"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1260
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1262
 msgid "Choose a country"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1268
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1270
 msgid "Street address"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1276
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1771
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1278
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1773
 msgid "State / Region"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1280
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1282
 msgid "Choose a province"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1280
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1282
 msgid "Choose a state"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1290
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1774
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1292
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1776
 msgid "ZIP / Postcode"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1311
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1313
 msgid "The ticket of this reservation was voided at the airline. It cannot be issued again from this screen - please contact support."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1313
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1315
 msgid "This reservation is already ticketed - there is nothing left to issue."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1315
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1317
 msgid "Ticketing is disabled: the order no longer exists at the airline / GDS (cancelled or purged). The booking has to be made again."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1317
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1319
 msgid "The airline reports this booking as already ticketed. Reload the page - the ticket numbers are recorded automatically; do not issue again."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1319
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1321
 msgid "Ticketing is in progress for this booking - wait for it to finish before issuing again."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1322
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1324
 msgid "This booking is already queued for the robot. Issuing here sends it to the airline now instead of waiting."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1326
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1328
 msgid "I have reviewed the passenger names, dates of birth, itinerary, baggage allowance and ticket amounts."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1329
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1331
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1334
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1333
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1336
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1338
 msgid "Issue tickets"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1329
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1331
 msgid "Issue on agent account (CASH)"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1334
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1336
 msgid "Issue on agency account (CASH)"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1339
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1341
 msgid "This calls the airline through the middleware and cannot be undone from this screen."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1340
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1342
 msgid "No card will be charged: the airline issues this ticket as a CASH sale and the amount goes on the agency account. Issuing cannot be undone from this screen."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1354
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1356
 msgid "Agency account unavailable"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1356
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1358
 msgid "It was not possible to connect to the web service that verifies the credit limit."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1357
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1359
 msgid "Ticketing on the agency account (CASH) is disabled until the service answers again. You can still issue with a credit card, or check again in a few minutes."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1359
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1361
 msgid "Check again"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1368
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1370
 # File: module/Application/view/application/index/changeplan.phtml, line: 231
 msgid "Order summary"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1380
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1382
 msgid "Air Total"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1390
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1392
 msgid "TOTAL TO PAY"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1397
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1399
 msgid "Your Commission (est.)"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1414
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1425
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1416
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1427
 msgid "Available credit"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1417
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1458
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1419
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1460
 msgid "Credit limit"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1418
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1420
 msgid "Total due"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1419
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1421
 msgid "This ticket"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1422
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1424
 msgid "This ticket can be issued on the agency account as a CASH sale - no card is charged, the amount is added to the account statement."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1422
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1424
 msgid "The credit limit does not cover this ticket - pay by card or contact accounting."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1427
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1429
 msgid "Not verified - the account service is not answering. Cash ticketing is disabled."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1429
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1431
 msgid "No agency credit account is linked to this login, or the account service did not answer."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1453
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1455
 # File: module/Application/view/application/index/index3.phtml, line: 387
 # File: module/Application/view/application/section/account3.phtml, line: 58
 # File: module/Application/view/application/section/account3.phtml, line: 60
@@ -19429,43 +19429,43 @@ msgstr ""
 msgid "Account"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1455
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1457
 msgid "ID"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1457
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1459
 msgid "Debt"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1459
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1461
 msgid "Sell agent"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1463
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1465
 msgid "References"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1463
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1465
 msgid "Electronic"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1463
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1465
 msgid "Radio"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1463
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1465
 msgid "Television"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1463
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1465
 msgid "Written press"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1463
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1465
 msgid "Post card"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1463
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1465
 # File: module/Application/view/application/hotels/promotions2.phtml, line: 123
 # File: module/Application/view/application/hotels/promotions2.phtml, line: 157
 # File: module/Application/view/application/index/index.phtml, line: 366
@@ -19485,56 +19485,56 @@ msgstr ""
 msgid "Flyers"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1463
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1465
 msgid "Frequent customer"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1463
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1465
 msgid "Club Costamar member"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1463
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1465
 # File: module/Application/view/application/messaging/inbox3.phtml, line: 211
 msgid "Others"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1477
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1486
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1479
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1488
 msgid "Type of sale"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1493
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1495
 # File: module/Application/view/application/sender/index.phtml, line: 147
 msgid "Zip code"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1502
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1517
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1504
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1519
 # File: module/Application/view/application/hotels/editcontractrate.phtml, line: 30
 # File: module/Application/view/application/hotels/listcontractrates.phtml, line: 33
 # File: module/Application/view/application/hotels/newcontractrate.phtml, line: 31
 msgid "Contract"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1504
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1506
 # File: module/Application/view/application/marketing/flyer.phtml, line: 638
 msgid "Refresh"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1518
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1520
 msgid "Tour code"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1518
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1520
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1522
 msgid "none"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1520
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1522
 msgid "Ticket designator"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1524
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1526
 # File: module/Application/view/application/packages/availability.phtml, line: 67
 # File: module/Application/view/application/packages/edit.phtml, line: 65
 # File: module/Application/view/application/packages/editavailability.phtml, line: 76
@@ -19544,44 +19544,44 @@ msgstr ""
 msgid "Available"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1527
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1529
 msgid "Over"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1530
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1532
 msgid "Agency commission"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1533
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1535
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1537
 msgid "Endorsement"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1545
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1547
 msgid "Booking recap"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1554
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1556
 msgid "Flight segments"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1560
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1562
 msgid "Beta"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1561
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1563
 msgid "This screen is new. It reads the reservation from the database and issues the tickets through the middleware."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1569
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1571
 msgid "Find another reservation"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1614
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1616
 msgid "Issuing your tickets"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1624
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1626
 # File: module/Application/view/application/index/search.old.phtml, line: 765
 # File: module/Application/view/application/index/search.phtml, line: 559
 # File: module/Application/view/application/index/search.phtml, line: 842
@@ -19590,82 +19590,82 @@ msgstr ""
 msgid "Roundtrip"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1629
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1631
 msgid "Confirming the booking with the airline"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1630
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1632
 msgid "Issuing the tickets"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1631
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1633
 msgid "Preparing your e-tickets"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1632
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1634
 msgid "Almost there..."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1635
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1637
 msgid "Please wait - do not close this window."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1649
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1651
 msgid "Complete the passenger data first."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1686
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1688
 msgid "Please fill in the missing data."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1734
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1736
 msgid "Enter the billing country."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1740
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1742
 msgid "Choose the expiry month."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1741
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1743
 msgid "Choose the expiry year."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1749
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1751
 msgid "A Mexican postal code is 5 digits."
-msgstr ""
-#
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1754
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1755
-msgid "ZIP code"
 msgstr ""
 #
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1756
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1757
+msgid "ZIP code"
+msgstr ""
+#
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1758
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1759
 msgid "Postal code"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1771
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1773
 msgid "Province"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1870
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1872
 msgid "4 digits on the front of the card"
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1886
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1888
 msgid "Loading the card..."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1889
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1914
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1891
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1916
 msgid "This card could not be loaded. Please enter it again."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1911
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1913
 msgid "Card filled in. Please enter the security code."
 msgstr ""
 #
-# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1941
+# File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1943
 msgid "Issuing..."
 msgstr ""
 #
