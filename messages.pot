@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 14:02-0500\n"
+"POT-Creation-Date: 2026-12-05 02:51-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -12596,7 +12596,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-payoptions.phtml, line: 41
 # File: module/Application/view/application/catalogs/edit.phtml, line: 100
 # File: module/Application/view/application/catalogs/edit.phtml, line: 214
-# File: module/Application/view/application/catalogs/edit.phtml, line: 272
+# File: module/Application/view/application/catalogs/edit.phtml, line: 278
 # File: module/Application/view/partial/communications.phtml, line: 539
 # File: module/Application/view/partial/communications.phtml, line: 557
 # File: module/Application/view/partial/communications.phtml, line: 670
@@ -12857,7 +12857,7 @@ msgstr ""
 # File: module/Application/view/application/promos/index.phtml, line: 88
 # File: module/Application/view/application/section/records3.phtml, line: 124
 # File: module/Application/view/application/view-reservation/vr-invoiceitems.phtml, line: 70
-# File: module/Application/view/application/catalogs/edit.phtml, line: 293
+# File: module/Application/view/application/catalogs/edit.phtml, line: 309
 msgid "Preview"
 msgstr ""
 #
@@ -13275,7 +13275,7 @@ msgstr ""
 # File: module/Application/view/application/portfolio/new.phtml, line: 61
 # File: module/Application/view/application/statistics/index.phtml, line: 313
 # File: module/Application/view/application/catalogs/index.phtml, line: 48
-# File: module/Application/view/application/catalogs/edit.phtml, line: 316
+# File: module/Application/view/application/catalogs/edit.phtml, line: 332
 msgid "Views"
 msgstr ""
 #
@@ -13461,7 +13461,7 @@ msgstr ""
 # File: module/Application/view/application/support/inbox.phtml, line: 177
 # File: module/Application/view/application/catalogs/edit.phtml, line: 101
 # File: module/Application/view/application/catalogs/edit.phtml, line: 215
-# File: module/Application/view/application/catalogs/edit.phtml, line: 273
+# File: module/Application/view/application/catalogs/edit.phtml, line: 279
 # File: module/Application/view/partial/abpager.phtml, line: 36
 msgid "Next"
 msgstr ""
@@ -13813,7 +13813,7 @@ msgstr ""
 # File: module/Application/view/application/cms/bundlesedit.phtml, line: 127
 # File: module/Application/view/application/group-tours/departures.phtml, line: 87
 # File: module/Application/view/application/view-reservation/index3.phtml, line: 291
-# File: module/Application/view/application/catalogs/edit.phtml, line: 302
+# File: module/Application/view/application/catalogs/edit.phtml, line: 318
 # File: module/Application/view/partial/loginpromos.phtml, line: 133
 msgid "Copy"
 msgstr ""
@@ -14204,6 +14204,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-invoiceitems.phtml, line: 130
 # File: module/Application/view/application/view-reservation/vr-invoiceitems.phtml, line: 135
 # File: module/Application/view/application/view-reservation/vr-invoiceitems.phtml, line: 164
+# File: module/Application/view/application/catalogs/edit.phtml, line: 258
 # File: module/Application/view/partial/loginpromos.phtml, line: 148
 msgid "optional"
 msgstr ""
@@ -15447,7 +15448,7 @@ msgstr ""
 # File: module/Application/view/application/promos/flyer.phtml, line: 104
 # File: module/Application/view/application/section/formwrap3.phtml, line: 35
 # File: module/Application/view/application/catalogs/edit.phtml, line: 212
-# File: module/Application/view/application/catalogs/edit.phtml, line: 270
+# File: module/Application/view/application/catalogs/edit.phtml, line: 276
 msgid "Back"
 msgstr ""
 #
@@ -16891,7 +16892,7 @@ msgid "Open the customer's page"
 msgstr ""
 #
 # File: module/Application/view/application/customers/quote.phtml, line: 245
-# File: module/Application/view/application/catalogs/edit.phtml, line: 305
+# File: module/Application/view/application/catalogs/edit.phtml, line: 321
 msgid "Download PDF"
 msgstr ""
 #
@@ -16947,7 +16948,7 @@ msgid "The customer books it through you: the Book button opens WhatsApp / e-mai
 msgstr ""
 #
 # File: module/Application/view/application/customers/quote.phtml, line: 311
-# File: module/Application/view/application/catalogs/edit.phtml, line: 327
+# File: module/Application/view/application/catalogs/edit.phtml, line: 343
 msgid "Copied"
 msgstr ""
 #
@@ -33878,7 +33879,7 @@ msgstr ""
 # File: module/Application/view/application/portfolio/index.phtml, line: 339
 # File: module/Application/view/application/portfolio/index.phtml, line: 350
 # File: module/Application/view/application/portfolio/index3.phtml, line: 180
-# File: module/Application/view/application/catalogs/edit.phtml, line: 308
+# File: module/Application/view/application/catalogs/edit.phtml, line: 324
 msgid "Send by email"
 msgstr ""
 #
@@ -38446,7 +38447,7 @@ msgid "Build your first catalog"
 msgstr ""
 #
 # File: module/Application/view/application/catalogs/index.phtml, line: 46
-# File: module/Application/view/application/catalogs/edit.phtml, line: 315
+# File: module/Application/view/application/catalogs/edit.phtml, line: 331
 msgid "Tours"
 msgstr ""
 #
@@ -38586,47 +38587,59 @@ msgstr ""
 msgid "The \"See dates & book\" buttons link to the tours on your website."
 msgstr ""
 #
-# File: module/Application/view/application/catalogs/edit.phtml, line: 257
+# File: module/Application/view/application/catalogs/edit.phtml, line: 258
 msgid "Logo address"
 msgstr ""
 #
-# File: module/Application/view/application/catalogs/edit.phtml, line: 264
+# File: module/Application/view/application/catalogs/edit.phtml, line: 259
+msgid "Leave empty to use your agency logo"
+msgstr ""
+#
+# File: module/Application/view/application/catalogs/edit.phtml, line: 260
+msgid "Leave it empty to use the logo of your agency profile."
+msgstr ""
+#
+# File: module/Application/view/application/catalogs/edit.phtml, line: 263
+msgid "Don't show a logo in this catalog"
+msgstr ""
+#
+# File: module/Application/view/application/catalogs/edit.phtml, line: 270
 msgid "Closing note"
 msgstr ""
 #
-# File: module/Application/view/application/catalogs/edit.phtml, line: 265
+# File: module/Application/view/application/catalogs/edit.phtml, line: 271
 msgid "e.g. Ask us about flights, insurance and pre/post nights"
 msgstr ""
 #
-# File: module/Application/view/application/catalogs/edit.phtml, line: 291
+# File: module/Application/view/application/catalogs/edit.phtml, line: 307
 msgid "The catalog has no tours yet."
 msgstr ""
 #
-# File: module/Application/view/application/catalogs/edit.phtml, line: 291
+# File: module/Application/view/application/catalogs/edit.phtml, line: 307
 msgid "Add tours"
 msgstr ""
 #
-# File: module/Application/view/application/catalogs/edit.phtml, line: 298
+# File: module/Application/view/application/catalogs/edit.phtml, line: 314
 msgid "Share with your clients"
 msgstr ""
 #
-# File: module/Application/view/application/catalogs/edit.phtml, line: 299
+# File: module/Application/view/application/catalogs/edit.phtml, line: 315
 msgid "Link to the catalog"
 msgstr ""
 #
-# File: module/Application/view/application/catalogs/edit.phtml, line: 306
+# File: module/Application/view/application/catalogs/edit.phtml, line: 322
 msgid "Open the client page"
 msgstr ""
 #
-# File: module/Application/view/application/catalogs/edit.phtml, line: 307
+# File: module/Application/view/application/catalogs/edit.phtml, line: 323
 msgid "Send by WhatsApp"
 msgstr ""
 #
-# File: module/Application/view/application/catalogs/edit.phtml, line: 310
+# File: module/Application/view/application/catalogs/edit.phtml, line: 326
 msgid "Prices and departures are read live: the page always shows today's data; a PDF shows the data of the day it was made."
 msgstr ""
 #
-# File: module/Application/view/application/catalogs/edit.phtml, line: 317
+# File: module/Application/view/application/catalogs/edit.phtml, line: 333
 msgid "PDF downloads by clients"
 msgstr ""
 #
