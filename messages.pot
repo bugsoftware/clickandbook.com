@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 11:51-0500\n"
+"POT-Creation-Date: 2026-12-09 12:07-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -63,8 +63,8 @@ msgstr ""
 # File: module/Application/src/Controller/FlightsController.php, line: 4111
 # File: module/Application/src/Controller/FlightsController.php, line: 4430
 # File: module/Application/src/Controller/ReservationsController.php, line: 1914
-# File: module/Application/src/Controller/ReservationsController.php, line: 2245
-# File: module/Application/src/Controller/ReservationsController.php, line: 2459
+# File: module/Application/src/Controller/ReservationsController.php, line: 2290
+# File: module/Application/src/Controller/ReservationsController.php, line: 2504
 # File: module/Application/view/application/index/index2.phtml, line: 265
 # File: module/Application/view/application/index/index3.phtml, line: 311
 # File: module/Application/view/application/product/index3.phtml, line: 128
@@ -81,7 +81,7 @@ msgstr ""
 # File: module/Application/src/Controller/InsurancesController.php, line: 748
 # File: module/Application/src/Controller/TransfersController.php, line: 1078
 # File: module/Application/src/Controller/FlightsController.php, line: 4443
-# File: module/Application/src/Controller/ReservationsController.php, line: 2473
+# File: module/Application/src/Controller/ReservationsController.php, line: 2518
 msgid "All Payment Status"
 msgstr ""
 #
@@ -93,7 +93,7 @@ msgstr ""
 # File: module/Application/src/Controller/InsurancesController.php, line: 798
 # File: module/Application/src/Controller/TransfersController.php, line: 1128
 # File: module/Application/src/Controller/FlightsController.php, line: 4493
-# File: module/Application/src/Controller/ReservationsController.php, line: 2523
+# File: module/Application/src/Controller/ReservationsController.php, line: 2568
 msgid "All Reservation Status"
 msgstr ""
 #
@@ -1117,6 +1117,8 @@ msgstr ""
 # File: module/Application/view/application/group-tours/bookings.phtml, line: 32
 # File: module/Application/view/application/group-tours/departures.phtml, line: 75
 # File: module/Application/view/application/reports/productivity.phtml, line: 312
+# File: module/Application/view/application/reservations/approvals.phtml, line: 72
+# File: module/Application/view/application/reservations/approvals.phtml, line: 98
 # File: module/Application/view/application/trips/quotes.phtml, line: 15
 msgid "Booked"
 msgstr ""
@@ -1261,6 +1263,7 @@ msgstr ""
 # File: module/Application/view/application/reservations/list.phtml, line: 31
 # File: module/Application/view/application/reservations/searchallbookings.phtml, line: 48
 # File: module/Application/view/application/reservations/searchreservations.phtml, line: 60
+# File: module/Application/view/application/reservations/approvals.phtml, line: 72
 # File: module/Application/view/application/section/person3.phtml, line: 102
 # File: module/Application/view/application/support/list.phtml, line: 28
 # File: module/Application/view/application/support/search.phtml, line: 74
@@ -1310,6 +1313,7 @@ msgstr ""
 # File: module/Application/view/application/reservations/searchallbookings.phtml, line: 12
 # File: module/Application/view/application/reservations/searchreservations.phtml, line: 12
 # File: module/Application/view/application/reservations/newreservation.phtml, line: 58
+# File: module/Application/view/application/reservations/approvals.phtml, line: 47
 # File: module/Application/view/application/view-reservation/index3.phtml, line: 61
 # File: module/Application/view/application/view-reservation/index.phtml, line: 45
 # File: module/Application/view/layout/layout.phtml, line: 156
@@ -3232,6 +3236,7 @@ msgstr ""
 # File: module/Application/view/application/group-tours/bookings.phtml, line: 8
 # File: module/Application/view/application/group-tours/bookings.phtml, line: 32
 # File: module/Application/view/application/group-tours/bookings.phtml, line: 44
+# File: module/Application/view/application/reservations/approvals.phtml, line: 81
 # File: module/Application/view/application/view-reservation/index3.phtml, line: 81
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 361
 msgid "Paid"
@@ -5782,6 +5787,8 @@ msgstr ""
 # File: module/Application/view/application/reservations/newreservation.phtml, line: 450
 # File: module/Application/view/application/reservations/newreservation.phtml, line: 564
 # File: module/Application/view/application/reservations/newreservation.phtml, line: 641
+# File: module/Application/view/application/reservations/approvals.phtml, line: 72
+# File: module/Application/view/application/reservations/approvals.phtml, line: 98
 # File: module/Application/view/application/transfers/listreservations.phtml, line: 38
 # File: module/Application/view/application/transfers/searchreservations.phtml, line: 64
 # File: module/Application/view/application/trips/edit.phtml, line: 458
@@ -6110,6 +6117,7 @@ msgstr ""
 # File: module/Application/view/application/reservations/searchallbookings.phtml, line: 11
 # File: module/Application/view/application/reservations/searchreservations.phtml, line: 11
 # File: module/Application/view/application/reservations/newreservation.phtml, line: 57
+# File: module/Application/view/application/reservations/approvals.phtml, line: 47
 # File: module/Application/view/application/section/account3.phtml, line: 58
 # File: module/Application/view/application/section/account3.phtml, line: 61
 # File: module/Application/view/application/section/formwrap3.phtml, line: 32
@@ -6426,6 +6434,7 @@ msgstr ""
 # File: module/Application/view/application/packages/index.phtml, line: 91
 # File: module/Application/view/application/packages/settings.phtml, line: 7
 # File: module/Application/view/application/packages/settings.phtml, line: 12
+# File: module/Application/view/application/reservations/approvals.phtml, line: 62
 # File: module/Application/view/application/transfers/generalsettings.phtml, line: 7
 # File: module/Application/view/application/transfers/generalsettings.phtml, line: 12
 # File: module/Application/view/application/transfers/index.phtml, line: 62
@@ -6811,7 +6820,7 @@ msgstr ""
 # File: module/Application/view/application/index/search.phtml, line: 339
 # File: module/Application/view/application/index/selltravel.phtml, line: 1304
 # File: module/Application/view/application/index/selltravel.strings.php, line: 417
-# File: module/Application/view/application/index/settings.phtml, line: 489
+# File: module/Application/view/application/index/settings.phtml, line: 507
 # File: module/Application/view/application/index/setup.phtml, line: 231
 # File: module/Application/view/application/index/setup.phtml, line: 245
 # File: module/Application/view/application/index/setup.phtml, line: 256
@@ -9789,6 +9798,7 @@ msgid "Unblock"
 msgstr ""
 #
 # File: module/Application/view/application/agents/view.phtml, line: 62
+# File: module/Application/view/application/reservations/approvals.phtml, line: 83
 # File: module/Application/view/application/section/person3.phtml, line: 79
 # File: module/Application/view/application/view-reservation/vr-invoiceitems.phtml, line: 78
 msgid "Approve"
@@ -10717,7 +10727,7 @@ msgstr ""
 # File: module/Application/view/application/index/selltravel.phtml, line: 1067
 # File: module/Application/view/application/index/selltravel.phtml, line: 1125
 # File: module/Application/view/application/index/selltravel.strings.php, line: 289
-# File: module/Application/view/application/index/settings.phtml, line: 390
+# File: module/Application/view/application/index/settings.phtml, line: 408
 # File: module/Application/view/application/index/termsandconditions.phtml, line: 285
 # File: module/Application/view/application/index/trial.phtml, line: 450
 # File: module/Application/view/application/index/whoarewe.phtml, line: 366
@@ -16301,6 +16311,7 @@ msgstr ""
 # File: module/Application/view/application/group-tours/departures.phtml, line: 60
 # File: module/Application/view/application/group-tours/departures.phtml, line: 61
 # File: module/Application/view/application/packages/newnote.phtml, line: 37
+# File: module/Application/view/application/reservations/approvals.phtml, line: 98
 msgid "Note"
 msgstr ""
 #
@@ -16699,6 +16710,8 @@ msgstr ""
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1557
 # File: module/Application/view/application/funnel/journey.phtml, line: 76
 # File: module/Application/view/application/reports/productivity.phtml, line: 311
+# File: module/Application/view/application/reservations/approvals.phtml, line: 72
+# File: module/Application/view/application/reservations/approvals.phtml, line: 98
 # File: module/Application/view/application/support/inbox.phtml, line: 150
 # File: module/Application/view/application/trips/quotes.phtml, line: 51
 # File: module/Application/view/application/view-reservation/index3.phtml, line: 62
@@ -18868,11 +18881,13 @@ msgid "Sub-agents whose ticketing needs your approval send their requests here -
 msgstr ""
 #
 # File: module/Application/view/application/flights/ticketapprovals.phtml, line: 48
+# File: module/Application/view/application/reservations/approvals.phtml, line: 52
 # File: module/Application/view/application/sender/index.phtml, line: 178
 msgid "Waiting"
 msgstr ""
 #
 # File: module/Application/view/application/flights/ticketapprovals.phtml, line: 56
+# File: module/Application/view/application/reservations/approvals.phtml, line: 66
 msgid "Waiting for you"
 msgstr ""
 #
@@ -18881,6 +18896,7 @@ msgid "Approving issues the tickets now and charges the payment the sub-agent en
 msgstr ""
 #
 # File: module/Application/view/application/flights/ticketapprovals.phtml, line: 59
+# File: module/Application/view/application/reservations/approvals.phtml, line: 69
 msgid "Nothing waiting."
 msgstr ""
 #
@@ -18946,11 +18962,13 @@ msgid "Reject this request? Nothing will be charged or issued."
 msgstr ""
 #
 # File: module/Application/view/application/flights/ticketapprovals.phtml, line: 75
+# File: module/Application/view/application/reservations/approvals.phtml, line: 84
 # File: module/Application/view/application/view-reservation/vr-invoiceitems.phtml, line: 79
 msgid "Reject"
 msgstr ""
 #
 # File: module/Application/view/application/flights/ticketapprovals.phtml, line: 85
+# File: module/Application/view/application/reservations/approvals.phtml, line: 95
 msgid "Recent decisions"
 msgstr ""
 #
@@ -18959,6 +18977,7 @@ msgid "The last 60 days. A failed request can be sent again by the sub-agent fro
 msgstr ""
 #
 # File: module/Application/view/application/flights/ticketapprovals.phtml, line: 88
+# File: module/Application/view/application/reservations/approvals.phtml, line: 98
 # File: module/Application/view/application/view-reservation/vr-services.phtml, line: 191
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1396
 msgid "Result"
@@ -20357,6 +20376,7 @@ msgid "Booking by"
 msgstr ""
 #
 # File: module/Application/view/application/funnel/journey.phtml, line: 74
+# File: module/Application/view/application/reservations/approvals.phtml, line: 72
 msgid "Travel date"
 msgstr ""
 #
@@ -23174,7 +23194,7 @@ msgstr ""
 # File: module/Application/view/application/index/seo.phtml, line: 364
 # File: module/Application/view/application/index/seo.phtml, line: 397
 # File: module/Application/view/application/index/seo.phtml, line: 429
-# File: module/Application/view/application/index/settings.phtml, line: 467
+# File: module/Application/view/application/index/settings.phtml, line: 485
 # File: module/Application/view/application/index/setup.phtml, line: 188
 # File: module/Application/view/application/index/setup.phtml, line: 209
 # File: module/Application/view/application/index/socialmedia.phtml, line: 86
@@ -30834,59 +30854,71 @@ msgstr ""
 msgid "Your website will be closed to the public: visitors cannot browse or book. You can still sign in and make bookings as usual."
 msgstr ""
 #
-# File: module/Application/view/application/index/settings.phtml, line: 386
-msgid "Email Source Modification"
-msgstr ""
-#
-# File: module/Application/view/application/index/settings.phtml, line: 392
-msgid "Please enter the email address you wish to use for reservation correspondence"
-msgstr ""
-#
-# File: module/Application/view/application/index/settings.phtml, line: 395
-msgid "Display Name for Email"
+# File: module/Application/view/application/index/settings.phtml, line: 393
+msgid "Bookings from my website need my approval"
 msgstr ""
 #
 # File: module/Application/view/application/index/settings.phtml, line: 397
-msgid "Please provide the name that will appear alongside your email address (e.g., Will Smith)"
+msgid "Your agency approves every booking made on your website when you are not signed in, before it is confirmed."
+msgstr ""
+#
+# File: module/Application/view/application/index/settings.phtml, line: 399
+msgid "Bookings made on your website - and on your sub-agents' websites - when no agent is signed in are not confirmed with the supplier until you approve them in Reservations > Pending approval."
 msgstr ""
 #
 # File: module/Application/view/application/index/settings.phtml, line: 404
+msgid "Email Source Modification"
+msgstr ""
+#
+# File: module/Application/view/application/index/settings.phtml, line: 410
+msgid "Please enter the email address you wish to use for reservation correspondence"
+msgstr ""
+#
+# File: module/Application/view/application/index/settings.phtml, line: 413
+msgid "Display Name for Email"
+msgstr ""
+#
+# File: module/Application/view/application/index/settings.phtml, line: 415
+msgid "Please provide the name that will appear alongside your email address (e.g., Will Smith)"
+msgstr ""
+#
+# File: module/Application/view/application/index/settings.phtml, line: 422
 msgid "Select Default Currency"
 msgstr ""
 #
-# File: module/Application/view/application/index/settings.phtml, line: 406
+# File: module/Application/view/application/index/settings.phtml, line: 424
 msgid "Select Currency"
 msgstr ""
 #
-# File: module/Application/view/application/index/settings.phtml, line: 421
+# File: module/Application/view/application/index/settings.phtml, line: 439
 msgid "Disable All Currencies"
 msgstr ""
 #
-# File: module/Application/view/application/index/settings.phtml, line: 427
+# File: module/Application/view/application/index/settings.phtml, line: 445
 msgid "Disable U.S. Dollar"
 msgstr ""
 #
-# File: module/Application/view/application/index/settings.phtml, line: 433
+# File: module/Application/view/application/index/settings.phtml, line: 451
 msgid "Disable Argentine Peso"
 msgstr ""
 #
-# File: module/Application/view/application/index/settings.phtml, line: 439
+# File: module/Application/view/application/index/settings.phtml, line: 457
 msgid "Disable Pound Sterling"
 msgstr ""
 #
-# File: module/Application/view/application/index/settings.phtml, line: 445
+# File: module/Application/view/application/index/settings.phtml, line: 463
 msgid "Disable Euros"
 msgstr ""
 #
-# File: module/Application/view/application/index/settings.phtml, line: 451
+# File: module/Application/view/application/index/settings.phtml, line: 469
 msgid "Disable Australian Dollar"
 msgstr ""
 #
-# File: module/Application/view/application/index/settings.phtml, line: 457
+# File: module/Application/view/application/index/settings.phtml, line: 475
 msgid "Disable South African Rand"
 msgstr ""
 #
-# File: module/Application/view/application/index/settings.phtml, line: 463
+# File: module/Application/view/application/index/settings.phtml, line: 481
 msgid "Disable Algerian Dinar"
 msgstr ""
 #
@@ -31073,6 +31105,8 @@ msgstr ""
 # File: module/Application/view/application/index/socialmedia.phtml, line: 67
 # File: module/Application/view/application/index/userinfo.phtml, line: 83
 # File: module/Application/view/application/index/userinfo.phtml, line: 87
+# File: module/Application/view/application/reservations/approvals.phtml, line: 72
+# File: module/Application/view/application/reservations/approvals.phtml, line: 98
 # File: module/Application/view/application/catalogs/edit.phtml, line: 252
 msgid "Website"
 msgstr ""
@@ -36113,6 +36147,51 @@ msgstr ""
 #
 # File: module/Application/view/application/reservations/newreservation.phtml, line: 1561
 msgid "Enter the fare (base and taxes per passenger)."
+msgstr ""
+#
+# File: module/Application/view/application/reservations/approvals.phtml, line: 47
+# File: module/Application/view/application/reservations/approvals.phtml, line: 48
+msgid "Pending approval"
+msgstr ""
+#
+# File: module/Application/view/application/reservations/approvals.phtml, line: 49
+msgid "Bookings made on your website - and on your sub-agents' websites - when no agent was signed in. They are not confirmed with the supplier until you approve them."
+msgstr ""
+#
+# File: module/Application/view/application/reservations/approvals.phtml, line: 60
+msgid "Your agency approves the bookings made on your website when you are not signed in."
+msgstr ""
+#
+# File: module/Application/view/application/reservations/approvals.phtml, line: 62
+msgid "Approval is off: bookings made on your website are confirmed right away. Turn on \"Bookings from my website need my approval\" in Settings > Your Website to review them here first."
+msgstr ""
+#
+# File: module/Application/view/application/reservations/approvals.phtml, line: 67
+msgid "Approve and the booking is confirmed with the supplier within a few minutes, at the price it was booked if still available. Reject and it is cancelled; nothing is booked."
+msgstr ""
+#
+# File: module/Application/view/application/reservations/approvals.phtml, line: 83
+msgid "Approve and confirm this booking with the supplier?"
+msgstr ""
+#
+# File: module/Application/view/application/reservations/approvals.phtml, line: 84
+msgid "Reject and cancel this booking? A payment was already received - you will need to refund it."
+msgstr ""
+#
+# File: module/Application/view/application/reservations/approvals.phtml, line: 84
+msgid "Reject and cancel this booking? Nothing will be booked."
+msgstr ""
+#
+# File: module/Application/view/application/reservations/approvals.phtml, line: 84
+msgid "Reason (optional)"
+msgstr ""
+#
+# File: module/Application/view/application/reservations/approvals.phtml, line: 96
+msgid "The last 60 days."
+msgstr ""
+#
+# File: module/Application/view/application/reservations/approvals.phtml, line: 98
+msgid "Decided"
 msgstr ""
 #
 # File: module/Application/view/application/section/index3.phtml, line: 91
