@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 09:03-0500\n"
+"POT-Creation-Date: 2026-12-15 02:31-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -36372,7 +36372,7 @@ msgid "Approval is off: bookings made on your website are confirmed right away. 
 msgstr ""
 #
 # File: module/Application/view/application/reservations/approvals.phtml, line: 67
-msgid "Approve and the booking is confirmed with the supplier within a few minutes, at the price it was booked if still available. Reject and it is cancelled; nothing is booked."
+msgid "Flights are already reserved with the airline (PNR, not ticketed). Approve and the booking is confirmed and the tickets issued within a few minutes, at the price it was booked if still available. Reject and it is cancelled, including the airline reservation; nothing is ticketed."
 msgstr ""
 #
 # File: module/Application/view/application/reservations/approvals.phtml, line: 83
@@ -36384,7 +36384,7 @@ msgid "Reject and cancel this booking? A payment was already received - you will
 msgstr ""
 #
 # File: module/Application/view/application/reservations/approvals.phtml, line: 84
-msgid "Reject and cancel this booking? Nothing will be booked."
+msgid "Reject and cancel this booking? Nothing will be ticketed."
 msgstr ""
 #
 # File: module/Application/view/application/reservations/approvals.phtml, line: 84
