@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 12:21-0500\n"
+"POT-Creation-Date: 2026-12-16 04:58-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -62,9 +62,9 @@ msgstr ""
 # File: module/Application/src/Controller/FlightsController.php, line: 3670
 # File: module/Application/src/Controller/FlightsController.php, line: 4111
 # File: module/Application/src/Controller/FlightsController.php, line: 4430
-# File: module/Application/src/Controller/ReservationsController.php, line: 1914
-# File: module/Application/src/Controller/ReservationsController.php, line: 2290
-# File: module/Application/src/Controller/ReservationsController.php, line: 2504
+# File: module/Application/src/Controller/ReservationsController.php, line: 1917
+# File: module/Application/src/Controller/ReservationsController.php, line: 2293
+# File: module/Application/src/Controller/ReservationsController.php, line: 2507
 # File: module/Application/view/application/index/index2.phtml, line: 265
 # File: module/Application/view/application/index/index3.phtml, line: 311
 # File: module/Application/view/application/product/index3.phtml, line: 128
@@ -81,7 +81,7 @@ msgstr ""
 # File: module/Application/src/Controller/InsurancesController.php, line: 748
 # File: module/Application/src/Controller/TransfersController.php, line: 1078
 # File: module/Application/src/Controller/FlightsController.php, line: 4443
-# File: module/Application/src/Controller/ReservationsController.php, line: 2518
+# File: module/Application/src/Controller/ReservationsController.php, line: 2521
 msgid "All Payment Status"
 msgstr ""
 #
@@ -93,7 +93,7 @@ msgstr ""
 # File: module/Application/src/Controller/InsurancesController.php, line: 798
 # File: module/Application/src/Controller/TransfersController.php, line: 1128
 # File: module/Application/src/Controller/FlightsController.php, line: 4493
-# File: module/Application/src/Controller/ReservationsController.php, line: 2568
+# File: module/Application/src/Controller/ReservationsController.php, line: 2571
 msgid "All Reservation Status"
 msgstr ""
 #
@@ -908,7 +908,7 @@ msgstr ""
 # File: module/Application/src/Controller/CustomersController.php, line: 2105
 # File: module/Application/src/Controller/PackagesController.php, line: 3590
 # File: module/Application/src/Controller/FlightsController.php, line: 1148
-# File: module/Application/src/Controller/ReservationsController.php, line: 1541
+# File: module/Application/src/Controller/ReservationsController.php, line: 1544
 # File: module/Application/src/Controller/ViewReservationController.php, line: 4631
 # File: module/Application/src/Controller/ViewReservationController.php, line: 4692
 # File: module/Application/view/application/cms/editpage.phtml, line: 78
@@ -3565,77 +3565,77 @@ msgstr ""
 msgid "Add at least one tour to continue."
 msgstr ""
 #
-# File: module/Application/src/Controller/ReservationsController.php, line: 1252
+# File: module/Application/src/Controller/ReservationsController.php, line: 1255
 msgid "Action Required: New cruise settlement received – review required"
 msgstr ""
 #
-# File: module/Application/src/Controller/ReservationsController.php, line: 1362
+# File: module/Application/src/Controller/ReservationsController.php, line: 1365
 #, php-format
 msgid "The airline PNR %s was not saved: %s The reservation was created without the flight."
 msgstr ""
 #
-# File: module/Application/src/Controller/ReservationsController.php, line: 1384
+# File: module/Application/src/Controller/ReservationsController.php, line: 1387
 #, php-format
 msgid "The PNR %s was not imported: a record locator has 5 to 8 letters or digits."
 msgstr ""
 #
-# File: module/Application/src/Controller/ReservationsController.php, line: 1386
+# File: module/Application/src/Controller/ReservationsController.php, line: 1389
 msgid "The PNR was not imported: the GDS import is not available on this server."
 msgstr ""
 #
-# File: module/Application/src/Controller/ReservationsController.php, line: 1403
+# File: module/Application/src/Controller/ReservationsController.php, line: 1406
 #, php-format
 msgid "The PNR %s was not imported: it is already in reservation %s."
 msgstr ""
 #
-# File: module/Application/src/Controller/ReservationsController.php, line: 1418
+# File: module/Application/src/Controller/ReservationsController.php, line: 1421
 msgid "the GDS did not answer in time."
 msgstr ""
 #
-# File: module/Application/src/Controller/ReservationsController.php, line: 1418
+# File: module/Application/src/Controller/ReservationsController.php, line: 1421
 msgid "the GDS gave no answer."
 msgstr ""
 #
-# File: module/Application/src/Controller/ReservationsController.php, line: 1419
+# File: module/Application/src/Controller/ReservationsController.php, line: 1422
 #, php-format
 msgid "The PNR %s was not imported from %s: %s The reservation was created without the flight."
 msgstr ""
 #
-# File: module/Application/src/Controller/ReservationsController.php, line: 1561
+# File: module/Application/src/Controller/ReservationsController.php, line: 1564
 # File: module/Application/src/Controller/ViewReservationController.php, line: 4664
 # File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 652
 msgid "Credit Card"
 msgstr ""
 #
-# File: module/Application/src/Controller/ReservationsController.php, line: 1566
+# File: module/Application/src/Controller/ReservationsController.php, line: 1569
 msgid "Affirm"
 msgstr ""
 #
-# File: module/Application/src/Controller/ReservationsController.php, line: 1571
+# File: module/Application/src/Controller/ReservationsController.php, line: 1574
 msgid "PayPal"
 msgstr ""
 #
-# File: module/Application/src/Controller/ReservationsController.php, line: 1576
+# File: module/Application/src/Controller/ReservationsController.php, line: 1579
 msgid "Safety Pay"
 msgstr ""
 #
-# File: module/Application/src/Controller/ReservationsController.php, line: 1581
+# File: module/Application/src/Controller/ReservationsController.php, line: 1584
 msgid "PayU"
 msgstr ""
 #
-# File: module/Application/src/Controller/ReservationsController.php, line: 1586
+# File: module/Application/src/Controller/ReservationsController.php, line: 1589
 msgid "Book Now and Pay Later"
 msgstr ""
 #
-# File: module/Application/src/Controller/ReservationsController.php, line: 1591
+# File: module/Application/src/Controller/ReservationsController.php, line: 1594
 msgid "PayFort"
 msgstr ""
 #
-# File: module/Application/src/Controller/ReservationsController.php, line: 1596
+# File: module/Application/src/Controller/ReservationsController.php, line: 1599
 msgid "Sadad"
 msgstr ""
 #
-# File: module/Application/src/Controller/ReservationsController.php, line: 1601
+# File: module/Application/src/Controller/ReservationsController.php, line: 1604
 msgid "PayeeZy"
 msgstr ""
 #
