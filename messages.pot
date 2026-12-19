@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 15:11-0500\n"
+"POT-Creation-Date: 2026-12-19 08:52-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -65,6 +65,8 @@ msgstr ""
 # File: module/Application/src/Controller/ReservationsController.php, line: 1917
 # File: module/Application/src/Controller/ReservationsController.php, line: 2335
 # File: module/Application/src/Controller/ReservationsController.php, line: 2549
+# File: module/Application/src/Controller/DaytripsController.php, line: 186
+# File: module/Application/src/Controller/DaytripsController.php, line: 477
 # File: module/Application/view/application/index/index2.phtml, line: 265
 # File: module/Application/view/application/index/index3.phtml, line: 311
 # File: module/Application/view/application/product/index3.phtml, line: 128
@@ -82,6 +84,7 @@ msgstr ""
 # File: module/Application/src/Controller/TransfersController.php, line: 1078
 # File: module/Application/src/Controller/FlightsController.php, line: 4443
 # File: module/Application/src/Controller/ReservationsController.php, line: 2563
+# File: module/Application/src/Controller/DaytripsController.php, line: 490
 msgid "All Payment Status"
 msgstr ""
 #
@@ -94,6 +97,7 @@ msgstr ""
 # File: module/Application/src/Controller/TransfersController.php, line: 1128
 # File: module/Application/src/Controller/FlightsController.php, line: 4493
 # File: module/Application/src/Controller/ReservationsController.php, line: 2613
+# File: module/Application/src/Controller/DaytripsController.php, line: 540
 msgid "All Reservation Status"
 msgstr ""
 #
@@ -117,8 +121,8 @@ msgstr ""
 # File: module/Application/view/application/section/person3.phtml, line: 25
 # File: module/Application/view/layout/layout.phtml, line: 158
 # File: module/Application/view/layout/layout.phtml, line: 216
-# File: module/Application/view/layout/layout2.phtml, line: 56
-# File: module/Application/view/layout/layout3.phtml, line: 60
+# File: module/Application/view/layout/layout2.phtml, line: 58
+# File: module/Application/view/layout/layout3.phtml, line: 62
 msgid "Agents"
 msgstr ""
 #
@@ -1014,12 +1018,12 @@ msgstr ""
 # File: module/Application/view/application/view/index.phtml, line: 122
 # File: module/Application/view/layout/layout.phtml, line: 161
 # File: module/Application/view/layout/layout.phtml, line: 323
-# File: module/Application/view/layout/layout2.phtml, line: 67
-# File: module/Application/view/layout/layout2.phtml, line: 226
-# File: module/Application/view/layout/layout2.phtml, line: 242
-# File: module/Application/view/layout/layout3.phtml, line: 79
-# File: module/Application/view/layout/layout3.phtml, line: 247
-# File: module/Application/view/layout/layout3.phtml, line: 264
+# File: module/Application/view/layout/layout2.phtml, line: 69
+# File: module/Application/view/layout/layout2.phtml, line: 228
+# File: module/Application/view/layout/layout2.phtml, line: 244
+# File: module/Application/view/layout/layout3.phtml, line: 81
+# File: module/Application/view/layout/layout3.phtml, line: 249
+# File: module/Application/view/layout/layout3.phtml, line: 266
 msgid "Support"
 msgstr ""
 #
@@ -1303,6 +1307,8 @@ msgstr ""
 # File: module/Application/view/application/support/search.phtml, line: 74
 # File: module/Application/view/application/transfers/listreservations.phtml, line: 31
 # File: module/Application/view/application/transfers/searchreservations.phtml, line: 60
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 31
+# File: module/Application/view/application/daytrips.searchreservations.phtml, line: 60
 # File: module/Application/view/partial/a3-people-table.phtml, line: 26
 # File: module/Application/view/partial/a3-people-table.phtml, line: 42
 # File: module/Application/view/partial/a3-resv-table.phtml, line: 44
@@ -1354,14 +1360,14 @@ msgstr ""
 # File: module/Application/view/layout/layout.phtml, line: 156
 # File: module/Application/view/layout/layout.phtml, line: 165
 # File: module/Application/view/layout/layout.phtml, line: 214
-# File: module/Application/view/layout/layout2.phtml, line: 54
-# File: module/Application/view/layout/layout2.phtml, line: 99
-# File: module/Application/view/layout/layout2.phtml, line: 100
-# File: module/Application/view/layout/layout2.phtml, line: 252
-# File: module/Application/view/layout/layout3.phtml, line: 54
-# File: module/Application/view/layout/layout3.phtml, line: 115
-# File: module/Application/view/layout/layout3.phtml, line: 116
-# File: module/Application/view/layout/layout3.phtml, line: 274
+# File: module/Application/view/layout/layout2.phtml, line: 56
+# File: module/Application/view/layout/layout2.phtml, line: 101
+# File: module/Application/view/layout/layout2.phtml, line: 102
+# File: module/Application/view/layout/layout2.phtml, line: 254
+# File: module/Application/view/layout/layout3.phtml, line: 56
+# File: module/Application/view/layout/layout3.phtml, line: 117
+# File: module/Application/view/layout/layout3.phtml, line: 118
+# File: module/Application/view/layout/layout3.phtml, line: 276
 msgid "Reservations"
 msgstr ""
 #
@@ -1421,14 +1427,14 @@ msgstr ""
 # File: module/Application/view/layout/layout.phtml, line: 157
 # File: module/Application/view/layout/layout.phtml, line: 173
 # File: module/Application/view/layout/layout.phtml, line: 215
-# File: module/Application/view/layout/layout2.phtml, line: 55
-# File: module/Application/view/layout/layout2.phtml, line: 101
-# File: module/Application/view/layout/layout2.phtml, line: 102
-# File: module/Application/view/layout/layout2.phtml, line: 252
-# File: module/Application/view/layout/layout3.phtml, line: 57
-# File: module/Application/view/layout/layout3.phtml, line: 117
-# File: module/Application/view/layout/layout3.phtml, line: 118
-# File: module/Application/view/layout/layout3.phtml, line: 274
+# File: module/Application/view/layout/layout2.phtml, line: 57
+# File: module/Application/view/layout/layout2.phtml, line: 103
+# File: module/Application/view/layout/layout2.phtml, line: 104
+# File: module/Application/view/layout/layout2.phtml, line: 254
+# File: module/Application/view/layout/layout3.phtml, line: 59
+# File: module/Application/view/layout/layout3.phtml, line: 119
+# File: module/Application/view/layout/layout3.phtml, line: 120
+# File: module/Application/view/layout/layout3.phtml, line: 276
 msgid "Customers"
 msgstr ""
 #
@@ -1871,6 +1877,8 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1309
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1444
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1478
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 87
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 106
 msgid "Pending Review"
 msgstr ""
 #
@@ -2068,9 +2076,9 @@ msgstr ""
 # File: module/Application/view/layout/layout.phtml, line: 146
 # File: module/Application/view/layout/layout.phtml, line: 206
 # File: module/Application/view/layout/layout2.phtml, line: 40
-# File: module/Application/view/layout/layout2.phtml, line: 252
+# File: module/Application/view/layout/layout2.phtml, line: 254
 # File: module/Application/view/layout/layout3.phtml, line: 41
-# File: module/Application/view/layout/layout3.phtml, line: 274
+# File: module/Application/view/layout/layout3.phtml, line: 276
 msgid "Hotels"
 msgstr ""
 #
@@ -2790,8 +2798,8 @@ msgstr ""
 # File: module/Application/view/application/packages/newpackage.phtml, line: 105
 # File: module/Application/view/layout/layout.phtml, line: 148
 # File: module/Application/view/layout/layout.phtml, line: 208
-# File: module/Application/view/layout/layout2.phtml, line: 43
-# File: module/Application/view/layout/layout3.phtml, line: 44
+# File: module/Application/view/layout/layout2.phtml, line: 45
+# File: module/Application/view/layout/layout3.phtml, line: 46
 msgid "Cars"
 msgstr ""
 #
@@ -2827,8 +2835,8 @@ msgstr ""
 # File: module/Application/view/application/packages/newpackage.phtml, line: 101
 # File: module/Application/view/layout/layout.phtml, line: 149
 # File: module/Application/view/layout/layout.phtml, line: 209
-# File: module/Application/view/layout/layout2.phtml, line: 44
-# File: module/Application/view/layout/layout3.phtml, line: 45
+# File: module/Application/view/layout/layout2.phtml, line: 46
+# File: module/Application/view/layout/layout3.phtml, line: 47
 msgid "Activities"
 msgstr ""
 #
@@ -2869,8 +2877,8 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 669
 # File: module/Application/view/layout/layout.phtml, line: 150
 # File: module/Application/view/layout/layout.phtml, line: 210
-# File: module/Application/view/layout/layout2.phtml, line: 45
-# File: module/Application/view/layout/layout3.phtml, line: 46
+# File: module/Application/view/layout/layout2.phtml, line: 47
+# File: module/Application/view/layout/layout3.phtml, line: 48
 msgid "Transfers"
 msgstr ""
 #
@@ -2917,8 +2925,8 @@ msgstr ""
 # File: module/Application/view/application/catalogs/edit.phtml, line: 42
 # File: module/Application/view/layout/layout.phtml, line: 151
 # File: module/Application/view/layout/layout.phtml, line: 211
-# File: module/Application/view/layout/layout2.phtml, line: 46
-# File: module/Application/view/layout/layout3.phtml, line: 47
+# File: module/Application/view/layout/layout2.phtml, line: 48
+# File: module/Application/view/layout/layout3.phtml, line: 49
 msgid "Escorted Tours"
 msgstr ""
 #
@@ -2982,8 +2990,8 @@ msgstr ""
 # File: module/Application/view/application/product/index3.phtml, line: 87
 # File: module/Application/view/layout/layout.phtml, line: 152
 # File: module/Application/view/layout/layout.phtml, line: 212
-# File: module/Application/view/layout/layout2.phtml, line: 47
-# File: module/Application/view/layout/layout3.phtml, line: 48
+# File: module/Application/view/layout/layout2.phtml, line: 49
+# File: module/Application/view/layout/layout3.phtml, line: 50
 msgid "Packages"
 msgstr ""
 #
@@ -3006,8 +3014,8 @@ msgstr ""
 # File: module/Application/view/application/knowledge-base/index.phtml, line: 262
 # File: module/Application/view/layout/layout.phtml, line: 155
 # File: module/Application/view/layout/layout.phtml, line: 213
-# File: module/Application/view/layout/layout2.phtml, line: 50
-# File: module/Application/view/layout/layout3.phtml, line: 49
+# File: module/Application/view/layout/layout2.phtml, line: 52
+# File: module/Application/view/layout/layout3.phtml, line: 51
 msgid "Insurances"
 msgstr ""
 #
@@ -3033,8 +3041,8 @@ msgstr ""
 # File: module/Application/view/application/statistics/searches.phtml, line: 46
 # File: module/Application/view/layout/layout.phtml, line: 160
 # File: module/Application/view/layout/layout.phtml, line: 218
-# File: module/Application/view/layout/layout2.phtml, line: 62
-# File: module/Application/view/layout/layout3.phtml, line: 72
+# File: module/Application/view/layout/layout2.phtml, line: 64
+# File: module/Application/view/layout/layout3.phtml, line: 74
 msgid "Reports"
 msgstr ""
 #
@@ -3709,6 +3717,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1153
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1277
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1446
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 89
 msgid "Unknown Status"
 msgstr ""
 #
@@ -3815,7 +3824,7 @@ msgstr ""
 # File: module/Application/src/Shared/CustomerTransfer.php, line: 668
 # File: module/Application/view/application/emailalerts/index3.phtml, line: 78
 # File: module/Application/view/application/emailalerts/index3.phtml, line: 79
-# File: module/Application/view/layout/layout3.phtml, line: 59
+# File: module/Application/view/layout/layout3.phtml, line: 61
 msgid "E-mails to fix"
 msgstr ""
 #
@@ -4513,6 +4522,7 @@ msgstr ""
 # File: module/Application/view/application/section/person3.phtml, line: 68
 # File: module/Application/view/application/transfers/searchreservations.phtml, line: 36
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1403
+# File: module/Application/view/application/daytrips.searchreservations.phtml, line: 36
 msgid "Pending"
 msgstr ""
 #
@@ -4956,6 +4966,8 @@ msgstr ""
 # File: module/Application/view/application/reservations/searchreservations.phtml, line: 62
 # File: module/Application/view/application/transfers/listreservations.phtml, line: 33
 # File: module/Application/view/application/transfers/searchreservations.phtml, line: 62
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 33
+# File: module/Application/view/application/daytrips.searchreservations.phtml, line: 62
 # File: module/Application/view/partial/a3-resv-table.phtml, line: 68
 msgid "Paxes"
 msgstr ""
@@ -4984,6 +4996,7 @@ msgstr ""
 # File: module/Application/view/application/reservations/searchallbookings.phtml, line: 28
 # File: module/Application/view/application/reservations/searchreservations.phtml, line: 41
 # File: module/Application/view/application/transfers/searchreservations.phtml, line: 41
+# File: module/Application/view/application/daytrips.searchreservations.phtml, line: 41
 msgid "Confirmation Number"
 msgstr ""
 #
@@ -5234,6 +5247,8 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1117
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1238
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1359
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 34
+# File: module/Application/view/application/daytrips.searchreservations.phtml, line: 63
 msgid "Confirmation"
 msgstr ""
 #
@@ -5281,6 +5296,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/listreservations.phtml, line: 32
 # File: module/Application/view/application/transfers/searchreservations.phtml, line: 61
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1603
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 32
+# File: module/Application/view/application/daytrips.searchreservations.phtml, line: 61
 # File: module/Application/view/partial/a3-resv-table.phtml, line: 45
 # File: module/Application/view/partial/a3-resv-table.phtml, line: 68
 msgid "Passengers"
@@ -5847,6 +5864,8 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/index3.phtml, line: 83
 # File: module/Application/view/application/view-reservation/index.phtml, line: 58
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1384
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 38
+# File: module/Application/view/application/daytrips.searchreservations.phtml, line: 64
 # File: module/Application/view/partial/a3-resv-table.phtml, line: 49
 # File: module/Application/view/partial/a3-resv-table.phtml, line: 72
 msgid "Total"
@@ -6192,17 +6211,20 @@ msgstr ""
 # File: module/Application/view/application/catalogs/index.phtml, line: 19
 # File: module/Application/view/application/catalogs/edit.phtml, line: 41
 # File: module/Application/view/application/api/index3.phtml, line: 91
+# File: module/Application/view/application/daytrips.index.phtml, line: 10
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 11
+# File: module/Application/view/application/daytrips.searchreservations.phtml, line: 11
 # File: module/Application/view/error/index.phtml, line: 39
 # File: module/Application/view/layout/layout.phtml, line: 9
 # File: module/Application/view/layout/layout.phtml, line: 143
 # File: module/Application/view/layout/layout2.phtml, line: 37
-# File: module/Application/view/layout/layout2.phtml, line: 121
-# File: module/Application/view/layout/layout2.phtml, line: 192
+# File: module/Application/view/layout/layout2.phtml, line: 123
 # File: module/Application/view/layout/layout2.phtml, line: 194
+# File: module/Application/view/layout/layout2.phtml, line: 196
 # File: module/Application/view/layout/layout3.phtml, line: 38
-# File: module/Application/view/layout/layout3.phtml, line: 137
-# File: module/Application/view/layout/layout3.phtml, line: 213
+# File: module/Application/view/layout/layout3.phtml, line: 139
 # File: module/Application/view/layout/layout3.phtml, line: 215
+# File: module/Application/view/layout/layout3.phtml, line: 217
 msgid "Dashboard"
 msgstr ""
 #
@@ -6365,6 +6387,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/searchreservations.phtml, line: 65
 # File: module/Application/view/application/trips/list.phtml, line: 77
 # File: module/Application/view/application/catalogs/index.phtml, line: 51
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 39
+# File: module/Application/view/application/daytrips.searchreservations.phtml, line: 65
 msgid "Action"
 msgstr ""
 #
@@ -6491,11 +6515,12 @@ msgstr ""
 # File: module/Application/view/application/transfers/paymentsettings.phtml, line: 12
 # File: module/Application/view/application/transfers/settings.phtml, line: 7
 # File: module/Application/view/application/transfers/settings.phtml, line: 12
+# File: module/Application/view/application/daytrips.index.phtml, line: 62
 # File: module/Application/view/layout/layout.phtml, line: 110
-# File: module/Application/view/layout/layout2.phtml, line: 105
-# File: module/Application/view/layout/layout2.phtml, line: 224
-# File: module/Application/view/layout/layout3.phtml, line: 121
-# File: module/Application/view/layout/layout3.phtml, line: 245
+# File: module/Application/view/layout/layout2.phtml, line: 107
+# File: module/Application/view/layout/layout2.phtml, line: 226
+# File: module/Application/view/layout/layout3.phtml, line: 123
+# File: module/Application/view/layout/layout3.phtml, line: 247
 msgid "Settings"
 msgstr ""
 #
@@ -7177,6 +7202,7 @@ msgstr ""
 # File: module/Application/view/application/view/index.phtml, line: 81
 # File: module/Application/view/application/view/index.phtml, line: 186
 # File: module/Application/view/application/view/index.phtml, line: 984
+# File: module/Application/view/application/daytrips.index.phtml, line: 9
 # File: module/Application/view/error/index.phtml, line: 39
 msgid "Home"
 msgstr ""
@@ -7246,6 +7272,7 @@ msgstr ""
 # File: module/Application/view/application/reports/search.phtml, line: 18
 # File: module/Application/view/application/reservations/index.phtml, line: 27
 # File: module/Application/view/application/transfers/index.phtml, line: 16
+# File: module/Application/view/application/daytrips.index.phtml, line: 16
 msgid "Take a Tour"
 msgstr ""
 #
@@ -7282,6 +7309,7 @@ msgstr ""
 # File: module/Application/view/application/reservations/index.phtml, line: 36
 # File: module/Application/view/application/transfers/index.phtml, line: 23
 # File: module/Application/view/application/trips/index.phtml, line: 30
+# File: module/Application/view/application/daytrips.index.phtml, line: 23
 msgid "Swipe to the left on the screen to view more items."
 msgstr ""
 #
@@ -7329,6 +7357,8 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1119
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1243
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1412
+# File: module/Application/view/application/daytrips.index.phtml, line: 33
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 55
 msgid "New Reservation"
 msgstr ""
 #
@@ -7378,9 +7408,13 @@ msgstr ""
 # File: module/Application/view/application/transfers/listreservations.phtml, line: 7
 # File: module/Application/view/application/transfers/listreservations.phtml, line: 13
 # File: module/Application/view/application/transfers/listreservations.phtml, line: 20
+# File: module/Application/view/application/daytrips.index.phtml, line: 42
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 7
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 13
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 20
 # File: module/Application/view/layout/layout.phtml, line: 167
-# File: module/Application/view/layout/layout2.phtml, line: 99
-# File: module/Application/view/layout/layout3.phtml, line: 115
+# File: module/Application/view/layout/layout2.phtml, line: 101
+# File: module/Application/view/layout/layout3.phtml, line: 117
 msgid "List Reservations"
 msgstr ""
 #
@@ -7435,9 +7469,13 @@ msgstr ""
 # File: module/Application/view/application/transfers/searchreservations.phtml, line: 7
 # File: module/Application/view/application/transfers/searchreservations.phtml, line: 13
 # File: module/Application/view/application/transfers/searchreservations.phtml, line: 51
+# File: module/Application/view/application/daytrips.index.phtml, line: 51
+# File: module/Application/view/application/daytrips.searchreservations.phtml, line: 7
+# File: module/Application/view/application/daytrips.searchreservations.phtml, line: 13
+# File: module/Application/view/application/daytrips.searchreservations.phtml, line: 51
 # File: module/Application/view/layout/layout.phtml, line: 168
-# File: module/Application/view/layout/layout2.phtml, line: 100
-# File: module/Application/view/layout/layout3.phtml, line: 116
+# File: module/Application/view/layout/layout2.phtml, line: 102
+# File: module/Application/view/layout/layout3.phtml, line: 118
 msgid "Search Reservations"
 msgstr ""
 #
@@ -7452,6 +7490,7 @@ msgstr ""
 # File: module/Application/view/application/packages/index.phtml, line: 115
 # File: module/Application/view/application/product/index3.phtml, line: 54
 # File: module/Application/view/application/transfers/index.phtml, line: 82
+# File: module/Application/view/application/daytrips.index.phtml, line: 82
 msgid "New Personal Reservation"
 msgstr ""
 #
@@ -7482,6 +7521,8 @@ msgstr ""
 # File: module/Application/view/application/transfers/listreservations.phtml, line: 36
 # File: module/Application/view/application/view-reservation/status.phtml, line: 4
 # File: module/Application/view/application/view-reservation/status.phtml, line: 7
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 23
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 36
 # File: module/Application/view/partial/a3-resv-table.phtml, line: 48
 # File: module/Application/view/partial/a3-resv-table.phtml, line: 71
 msgid "Payment Status"
@@ -7526,6 +7567,9 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-tabs.phtml, line: 6
 # File: module/Application/view/application/view-reservation/index3.phtml, line: 307
 # File: module/Application/view/application/view-reservation/index.phtml, line: 111
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 24
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 35
+# File: module/Application/view/application/daytrips.searchreservations.phtml, line: 34
 # File: module/Application/view/partial/a3-resv-table.phtml, line: 47
 # File: module/Application/view/partial/a3-resv-table.phtml, line: 70
 msgid "Reservation Status"
@@ -7571,6 +7615,9 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/index3.phtml, line: 85
 # File: module/Application/view/application/view-reservation/index.phtml, line: 59
 # File: module/Application/view/application/view-reservation/index.phtml, line: 167
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 29
+# File: module/Application/view/application/daytrips.searchreservations.phtml, line: 28
+# File: module/Application/view/application/daytrips.searchreservations.phtml, line: 58
 # File: module/Application/view/partial/a3-resv-table.phtml, line: 42
 # File: module/Application/view/partial/a3-resv-table.phtml, line: 65
 msgid "Reservation Date"
@@ -7605,6 +7652,8 @@ msgstr ""
 # File: module/Application/view/application/reservations/newreservation.phtml, line: 510
 # File: module/Application/view/application/transfers/listreservations.phtml, line: 30
 # File: module/Application/view/application/transfers/searchreservations.phtml, line: 59
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 30
+# File: module/Application/view/application/daytrips.searchreservations.phtml, line: 59
 # File: module/Application/view/partial/a3-resv-table.phtml, line: 43
 # File: module/Application/view/partial/a3-resv-table.phtml, line: 66
 msgid "Travel Dates"
@@ -7631,6 +7680,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/listreservations.phtml, line: 37
 # File: module/Application/view/application/view-reservation/vr-modals-a.phtml, line: 162
 # File: module/Application/view/application/view-reservation/vr-services.phtml, line: 34
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 37
 # File: module/Application/view/partial/a3-resv-table.phtml, line: 72
 msgid "Commission"
 msgstr ""
@@ -7661,6 +7711,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1121
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1245
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1414
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 57
 msgid "Reservation Pending"
 msgstr ""
 #
@@ -7689,6 +7740,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1123
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1247
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1416
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 59
 msgid "Reservation Confirmed"
 msgstr ""
 #
@@ -7717,6 +7769,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1125
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1249
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1418
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 61
 msgid "Reservation Cancelled"
 msgstr ""
 #
@@ -7734,6 +7787,7 @@ msgstr ""
 # File: module/Application/view/application/packages/listreservations.phtml, line: 61
 # File: module/Application/view/application/reservations/list.phtml, line: 81
 # File: module/Application/view/application/transfers/listreservations.phtml, line: 63
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 63
 msgid "Reservation Pending Confirmation"
 msgstr ""
 #
@@ -7762,6 +7816,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1129
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1253
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1422
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 65
 msgid "Checked In"
 msgstr ""
 #
@@ -7787,6 +7842,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1131
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1255
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1424
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 67
 msgid "Checked Out"
 msgstr ""
 #
@@ -7812,6 +7868,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1133
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1257
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1426
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 69
 msgid "Complete"
 msgstr ""
 #
@@ -7826,6 +7883,7 @@ msgstr ""
 # File: module/Application/view/application/packages/listreservations.phtml, line: 69
 # File: module/Application/view/application/reservations/list.phtml, line: 89
 # File: module/Application/view/application/transfers/listreservations.phtml, line: 71
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 71
 msgid "Reservation Failed, Technical Issue"
 msgstr ""
 #
@@ -7851,6 +7909,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1135
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1259
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1428
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 71
 msgid "Exception Error"
 msgstr ""
 #
@@ -7865,6 +7924,7 @@ msgstr ""
 # File: module/Application/view/application/packages/listreservations.phtml, line: 71
 # File: module/Application/view/application/reservations/list.phtml, line: 91
 # File: module/Application/view/application/transfers/listreservations.phtml, line: 73
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 73
 msgid "Pending Supervisor Review"
 msgstr ""
 #
@@ -7879,6 +7939,7 @@ msgstr ""
 # File: module/Application/view/application/packages/listreservations.phtml, line: 73
 # File: module/Application/view/application/reservations/list.phtml, line: 93
 # File: module/Application/view/application/transfers/listreservations.phtml, line: 75
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 75
 msgid "Queued for Processing"
 msgstr ""
 #
@@ -7904,6 +7965,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1139
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1263
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1432
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 75
 msgid "Queue Reservation for Processing"
 msgstr ""
 #
@@ -7918,6 +7980,7 @@ msgstr ""
 # File: module/Application/view/application/packages/listreservations.phtml, line: 75
 # File: module/Application/view/application/reservations/list.phtml, line: 95
 # File: module/Application/view/application/transfers/listreservations.phtml, line: 77
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 77
 msgid "Queued for Cancellation"
 msgstr ""
 #
@@ -7943,6 +8006,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1141
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1265
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1434
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 77
 msgid "Queue Reservation for Cancellation"
 msgstr ""
 #
@@ -7968,6 +8032,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1143
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1267
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1436
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 79
 msgid "Pending Review - Fraud"
 msgstr ""
 #
@@ -7984,6 +8049,7 @@ msgstr ""
 # File: module/Application/view/application/reservations/list.phtml, line: 99
 # File: module/Application/view/application/transfers/listreservations.phtml, line: 81
 # File: module/Application/view/application/view-reservation/index.phtml, line: 140
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 81
 msgid "Recovered Booking"
 msgstr ""
 #
@@ -8009,6 +8075,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1147
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1271
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1440
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 83
 msgid "Partially Confirmed"
 msgstr ""
 #
@@ -8023,6 +8090,7 @@ msgstr ""
 # File: module/Application/view/application/packages/listreservations.phtml, line: 83
 # File: module/Application/view/application/reservations/list.phtml, line: 103
 # File: module/Application/view/application/transfers/listreservations.phtml, line: 85
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 85
 msgid "Duplicate Booking Detected"
 msgstr ""
 #
@@ -8037,6 +8105,7 @@ msgstr ""
 # File: module/Application/view/application/packages/listreservations.phtml, line: 83
 # File: module/Application/view/application/reservations/list.phtml, line: 103
 # File: module/Application/view/application/transfers/listreservations.phtml, line: 85
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 85
 msgid "Dupplicated"
 msgstr ""
 #
@@ -8051,6 +8120,7 @@ msgstr ""
 # File: module/Application/view/application/packages/listreservations.phtml, line: 87
 # File: module/Application/view/application/reservations/list.phtml, line: 107
 # File: module/Application/view/application/transfers/listreservations.phtml, line: 89
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 89
 msgid "Status Unavailable"
 msgstr ""
 #
@@ -8072,6 +8142,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1157
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1281
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1450
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 92
 # File: translate-dummy.php, line: 3
 msgid "Awaiting Payment"
 msgstr ""
@@ -8095,6 +8166,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1159
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1283
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1452
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 93
 # File: translate-dummy.php, line: 12
 msgid "Payment Received"
 msgstr ""
@@ -8117,6 +8189,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1161
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1285
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1454
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 94
 # File: translate-dummy.php, line: 13
 msgid "Payment Refunded"
 msgstr ""
@@ -8139,6 +8212,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1163
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1287
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1456
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 95
 # File: translate-dummy.php, line: 5
 msgid "Chargeback"
 msgstr ""
@@ -8161,6 +8235,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1165
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1289
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1458
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 96
 # File: translate-dummy.php, line: 11
 msgid "Payment On Hold"
 msgstr ""
@@ -8183,6 +8258,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1167
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1291
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1460
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 97
 # File: translate-dummy.php, line: 8
 msgid "Partially Paid"
 msgstr ""
@@ -8205,6 +8281,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1169
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1293
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1462
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 98
 # File: translate-dummy.php, line: 4
 msgid "Awaiting Refund"
 msgstr ""
@@ -8227,6 +8304,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1171
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1295
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1464
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 99
 # File: translate-dummy.php, line: 2
 msgid "Awaiting Capture"
 msgstr ""
@@ -8249,6 +8327,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1173
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1297
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1466
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 100
 # File: translate-dummy.php, line: 9
 msgid "Payment Cancelled"
 msgstr ""
@@ -8262,6 +8341,7 @@ msgstr ""
 # File: module/Application/view/application/insurances/listreservations.phtml, line: 100
 # File: module/Application/view/application/reservations/list.phtml, line: 64
 # File: module/Application/view/application/transfers/listreservations.phtml, line: 101
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 101
 # File: translate-dummy.php, line: 6
 msgid "Exception"
 msgstr ""
@@ -8295,6 +8375,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1301
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1430
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1470
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 102
 msgid "Supervisor Action Required"
 msgstr ""
 #
@@ -8316,6 +8397,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1179
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1303
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1472
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 103
 # File: translate-dummy.php, line: 10
 msgid "Payment Failed"
 msgstr ""
@@ -8338,6 +8420,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1181
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1305
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1474
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 104
 # File: translate-dummy.php, line: 14
 msgid "Queue Payment for Processing"
 msgstr ""
@@ -8360,6 +8443,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1183
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1307
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1476
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 105
 # File: translate-dummy.php, line: 7
 msgid "GDS Payment"
 msgstr ""
@@ -8456,6 +8540,8 @@ msgstr ""
 # File: module/Application/view/application/support/search.phtml, line: 98
 # File: module/Application/view/application/transfers/listreservations.phtml, line: 110
 # File: module/Application/view/application/transfers/searchreservations.phtml, line: 79
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 110
+# File: module/Application/view/application/daytrips.searchreservations.phtml, line: 79
 # File: module/Application/view/partial/a3-people-table.phtml, line: 48
 # File: module/Application/view/partial/a3-resv-table.phtml, line: 73
 msgid "View"
@@ -8547,6 +8633,7 @@ msgstr ""
 # File: module/Application/view/application/reservations/searchallbookings.phtml, line: 20
 # File: module/Application/view/application/reservations/searchreservations.phtml, line: 20
 # File: module/Application/view/application/transfers/searchreservations.phtml, line: 20
+# File: module/Application/view/application/daytrips.searchreservations.phtml, line: 20
 msgid "Use the form below to search for reservations. Input your query and press the search button."
 msgstr ""
 #
@@ -8565,6 +8652,7 @@ msgstr ""
 # File: module/Application/view/application/product/searchreservations3.phtml, line: 59
 # File: module/Application/view/application/reservations/searchreservations.phtml, line: 31
 # File: module/Application/view/application/transfers/searchreservations.phtml, line: 31
+# File: module/Application/view/application/daytrips.searchreservations.phtml, line: 31
 msgid "Travel Date"
 msgstr ""
 #
@@ -8587,6 +8675,7 @@ msgstr ""
 # File: module/Application/view/application/section/people3.phtml, line: 73
 # File: module/Application/view/application/support/search.phtml, line: 50
 # File: module/Application/view/application/transfers/searchreservations.phtml, line: 35
+# File: module/Application/view/application/daytrips.searchreservations.phtml, line: 35
 msgid "Choose status"
 msgstr ""
 #
@@ -8611,6 +8700,7 @@ msgstr ""
 # File: module/Application/view/application/section/people3.phtml, line: 75
 # File: module/Application/view/application/sender/index.phtml, line: 177
 # File: module/Application/view/application/transfers/searchreservations.phtml, line: 37
+# File: module/Application/view/application/daytrips.searchreservations.phtml, line: 37
 msgid "Confirmed"
 msgstr ""
 #
@@ -8636,6 +8726,7 @@ msgstr ""
 # File: module/Application/view/application/transfers/searchreservations.phtml, line: 38
 # File: module/Application/view/application/view-reservation/vr-services.phtml, line: 45
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 360
+# File: module/Application/view/application/daytrips.searchreservations.phtml, line: 38
 msgid "Cancelled"
 msgstr ""
 #
@@ -8721,14 +8812,15 @@ msgstr ""
 # File: module/Application/view/application/tutorials/index.phtml, line: 267
 # File: module/Application/view/application/tutorials/kb.phtml, line: 31
 # File: module/Application/view/application/tutorials/kb.phtml, line: 37
-# File: module/Application/view/layout/layout2.phtml, line: 162
-# File: module/Application/view/layout/layout2.phtml, line: 163
-# File: module/Application/view/layout/layout2.phtml, line: 198
-# File: module/Application/view/layout/layout2.phtml, line: 248
-# File: module/Application/view/layout/layout3.phtml, line: 183
-# File: module/Application/view/layout/layout3.phtml, line: 184
-# File: module/Application/view/layout/layout3.phtml, line: 219
-# File: module/Application/view/layout/layout3.phtml, line: 270
+# File: module/Application/view/application/daytrips.searchreservations.phtml, line: 42
+# File: module/Application/view/layout/layout2.phtml, line: 164
+# File: module/Application/view/layout/layout2.phtml, line: 165
+# File: module/Application/view/layout/layout2.phtml, line: 200
+# File: module/Application/view/layout/layout2.phtml, line: 250
+# File: module/Application/view/layout/layout3.phtml, line: 185
+# File: module/Application/view/layout/layout3.phtml, line: 186
+# File: module/Application/view/layout/layout3.phtml, line: 221
+# File: module/Application/view/layout/layout3.phtml, line: 272
 msgid "Search"
 msgstr ""
 #
@@ -10323,8 +10415,8 @@ msgstr ""
 # File: module/Application/view/application/view/index.phtml, line: 85
 # File: module/Application/view/application/view/index.phtml, line: 988
 # File: module/Application/view/layout/layout.phtml, line: 202
-# File: module/Application/view/layout/layout2.phtml, line: 66
-# File: module/Application/view/layout/layout3.phtml, line: 76
+# File: module/Application/view/layout/layout2.phtml, line: 68
+# File: module/Application/view/layout/layout3.phtml, line: 78
 msgid "Tutorials"
 msgstr ""
 #
@@ -12235,8 +12327,8 @@ msgstr ""
 # File: module/Application/view/application/packages/edithotel.phtml, line: 43
 # File: module/Application/view/application/tutorials/tutorial.phtml, line: 591
 # File: module/Application/view/application/view-reservation/vr-modals-a.phtml, line: 203
-# File: module/Application/view/layout/layout2.phtml, line: 256
-# File: module/Application/view/layout/layout3.phtml, line: 278
+# File: module/Application/view/layout/layout2.phtml, line: 258
+# File: module/Application/view/layout/layout3.phtml, line: 280
 msgid "Select"
 msgstr ""
 #
@@ -12653,8 +12745,8 @@ msgstr ""
 # File: module/Application/view/application/index/index3.phtml, line: 88
 # File: module/Application/view/application/messaging/inbox3.phtml, line: 185
 # File: module/Application/view/application/quick-books/cms.phtml, line: 17
-# File: module/Application/view/layout/layout2.phtml, line: 61
-# File: module/Application/view/layout/layout3.phtml, line: 71
+# File: module/Application/view/layout/layout2.phtml, line: 63
+# File: module/Application/view/layout/layout3.phtml, line: 73
 msgid "CMS"
 msgstr ""
 #
@@ -13024,8 +13116,8 @@ msgstr ""
 # File: module/Application/view/application/index/index3.phtml, line: 376
 # File: module/Application/view/application/promos/index.phtml, line: 55
 # File: module/Application/view/layout/layout.phtml, line: 181
-# File: module/Application/view/layout/layout2.phtml, line: 58
-# File: module/Application/view/layout/layout3.phtml, line: 68
+# File: module/Application/view/layout/layout2.phtml, line: 60
+# File: module/Application/view/layout/layout3.phtml, line: 70
 # File: module/Application/view/partial/communications.phtml, line: 650
 # File: module/Application/view/partial/loginpromos.phtml, line: 110
 msgid "Promotions"
@@ -14242,10 +14334,10 @@ msgstr ""
 # File: module/Application/view/application/index/viewsecuritylog.phtml, line: 37
 # File: module/Application/view/application/packages/listpackages.phtml, line: 106
 # File: module/Application/view/layout/layout.phtml, line: 97
-# File: module/Application/view/layout/layout2.phtml, line: 107
-# File: module/Application/view/layout/layout2.phtml, line: 222
-# File: module/Application/view/layout/layout3.phtml, line: 123
-# File: module/Application/view/layout/layout3.phtml, line: 243
+# File: module/Application/view/layout/layout2.phtml, line: 109
+# File: module/Application/view/layout/layout2.phtml, line: 224
+# File: module/Application/view/layout/layout3.phtml, line: 125
+# File: module/Application/view/layout/layout3.phtml, line: 245
 msgid "Content"
 msgstr ""
 #
@@ -15817,8 +15909,8 @@ msgstr ""
 # File: module/Application/view/application/index/index3.phtml, line: 251
 # File: module/Application/view/application/packages/listpackages.phtml, line: 149
 # File: module/Application/view/application/packages/newpackageai.phtml, line: 215
-# File: module/Application/view/layout/layout2.phtml, line: 53
-# File: module/Application/view/layout/layout3.phtml, line: 53
+# File: module/Application/view/layout/layout2.phtml, line: 55
+# File: module/Application/view/layout/layout3.phtml, line: 55
 # File: module/Application/view/partial/communications.phtml, line: 479
 msgid "Manage"
 msgstr ""
@@ -16561,8 +16653,8 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 1041
 # File: module/Application/view/application/view-reservation/index3.phtml, line: 203
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1625
-# File: module/Application/view/layout/layout2.phtml, line: 159
-# File: module/Application/view/layout/layout3.phtml, line: 180
+# File: module/Application/view/layout/layout2.phtml, line: 161
+# File: module/Application/view/layout/layout3.phtml, line: 182
 # File: module/Application/view/partial/communications.phtml, line: 633
 # File: module/Application/view/partial/loginpromos.phtml, line: 118
 msgid "Close"
@@ -17421,8 +17513,8 @@ msgstr ""
 # File: module/Application/view/application/customers/searchcustomers.phtml, line: 26
 # File: module/Application/view/application/customers/searchcustomers.phtml, line: 80
 # File: module/Application/view/layout/layout.phtml, line: 176
-# File: module/Application/view/layout/layout2.phtml, line: 102
-# File: module/Application/view/layout/layout3.phtml, line: 118
+# File: module/Application/view/layout/layout2.phtml, line: 104
+# File: module/Application/view/layout/layout3.phtml, line: 120
 msgid "Search Customers"
 msgstr ""
 #
@@ -17846,8 +17938,8 @@ msgstr ""
 # File: module/Application/view/application/promos/index.phtml, line: 44
 # File: module/Application/view/layout/layout.phtml, line: 159
 # File: module/Application/view/layout/layout.phtml, line: 217
-# File: module/Application/view/layout/layout2.phtml, line: 60
-# File: module/Application/view/layout/layout3.phtml, line: 70
+# File: module/Application/view/layout/layout2.phtml, line: 62
+# File: module/Application/view/layout/layout3.phtml, line: 72
 msgid "Marketing"
 msgstr ""
 #
@@ -19020,7 +19112,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 15
 # File: module/Application/view/application/view-reservation/index3.phtml, line: 261
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 98
-# File: module/Application/view/layout/layout3.phtml, line: 56
+# File: module/Application/view/layout/layout3.phtml, line: 58
 msgid "Issue Ticket"
 msgstr ""
 #
@@ -19070,8 +19162,8 @@ msgstr ""
 #
 # File: module/Application/view/application/flights/routemap.phtml, line: 12
 # File: module/Application/view/layout/layout.phtml, line: 184
-# File: module/Application/view/layout/layout2.phtml, line: 59
-# File: module/Application/view/layout/layout3.phtml, line: 69
+# File: module/Application/view/layout/layout2.phtml, line: 61
+# File: module/Application/view/layout/layout3.phtml, line: 71
 msgid "Route Map"
 msgstr ""
 #
@@ -20023,20 +20115,20 @@ msgstr ""
 # File: module/Application/view/application/section/account3.phtml, line: 58
 # File: module/Application/view/application/section/account3.phtml, line: 60
 # File: module/Application/view/application/section/account3.phtml, line: 66
-# File: module/Application/view/layout/layout2.phtml, line: 103
-# File: module/Application/view/layout/layout2.phtml, line: 104
 # File: module/Application/view/layout/layout2.phtml, line: 105
 # File: module/Application/view/layout/layout2.phtml, line: 106
 # File: module/Application/view/layout/layout2.phtml, line: 107
 # File: module/Application/view/layout/layout2.phtml, line: 108
 # File: module/Application/view/layout/layout2.phtml, line: 109
-# File: module/Application/view/layout/layout3.phtml, line: 119
-# File: module/Application/view/layout/layout3.phtml, line: 120
+# File: module/Application/view/layout/layout2.phtml, line: 110
+# File: module/Application/view/layout/layout2.phtml, line: 111
 # File: module/Application/view/layout/layout3.phtml, line: 121
 # File: module/Application/view/layout/layout3.phtml, line: 122
 # File: module/Application/view/layout/layout3.phtml, line: 123
 # File: module/Application/view/layout/layout3.phtml, line: 124
 # File: module/Application/view/layout/layout3.phtml, line: 125
+# File: module/Application/view/layout/layout3.phtml, line: 126
+# File: module/Application/view/layout/layout3.phtml, line: 127
 msgid "Account"
 msgstr ""
 #
@@ -20091,8 +20183,8 @@ msgstr ""
 # File: module/Application/view/application/portfolio/index3.phtml, line: 88
 # File: module/Application/view/application/portfolio/index3.phtml, line: 98
 # File: module/Application/view/application/portfolio/index3.phtml, line: 108
-# File: module/Application/view/layout/layout2.phtml, line: 63
-# File: module/Application/view/layout/layout3.phtml, line: 73
+# File: module/Application/view/layout/layout2.phtml, line: 65
+# File: module/Application/view/layout/layout3.phtml, line: 75
 msgid "Flyers"
 msgstr ""
 #
@@ -20348,8 +20440,8 @@ msgstr ""
 # File: module/Application/view/application/index/index3.phtml, line: 82
 # File: module/Application/view/application/reports/index.phtml, line: 147
 # File: module/Application/view/layout/layout.phtml, line: 201
-# File: module/Application/view/layout/layout2.phtml, line: 57
-# File: module/Application/view/layout/layout3.phtml, line: 61
+# File: module/Application/view/layout/layout2.phtml, line: 59
+# File: module/Application/view/layout/layout3.phtml, line: 63
 msgid "Booking Funnel"
 msgstr ""
 #
@@ -21105,8 +21197,8 @@ msgstr ""
 # File: module/Application/view/application/index/login2.phtml, line: 44
 # File: module/Application/view/application/index/selltravel.strings.php, line: 323
 # File: module/Application/view/layout/layout.phtml, line: 154
-# File: module/Application/view/layout/layout2.phtml, line: 49
-# File: module/Application/view/layout/layout3.phtml, line: 67
+# File: module/Application/view/layout/layout2.phtml, line: 51
+# File: module/Application/view/layout/layout3.phtml, line: 69
 msgid "Group Trips"
 msgstr ""
 #
@@ -21740,10 +21832,10 @@ msgstr ""
 # File: module/Application/view/application/index/login2.phtml, line: 358
 # File: module/Application/view/layout/layout.phtml, line: 104
 # File: module/Application/view/layout/layout.phtml, line: 321
-# File: module/Application/view/layout/layout2.phtml, line: 68
-# File: module/Application/view/layout/layout2.phtml, line: 240
-# File: module/Application/view/layout/layout3.phtml, line: 80
-# File: module/Application/view/layout/layout3.phtml, line: 262
+# File: module/Application/view/layout/layout2.phtml, line: 70
+# File: module/Application/view/layout/layout2.phtml, line: 242
+# File: module/Application/view/layout/layout3.phtml, line: 82
+# File: module/Application/view/layout/layout3.phtml, line: 264
 msgid "Help"
 msgstr ""
 #
@@ -21775,8 +21867,8 @@ msgstr ""
 #
 # File: module/Application/view/application/help/index.phtml, line: 114
 # File: module/Application/view/layout/layout.phtml, line: 105
-# File: module/Application/view/layout/layout2.phtml, line: 225
-# File: module/Application/view/layout/layout3.phtml, line: 246
+# File: module/Application/view/layout/layout2.phtml, line: 227
+# File: module/Application/view/layout/layout3.phtml, line: 248
 msgid "Docs"
 msgstr ""
 #
@@ -23190,12 +23282,12 @@ msgstr ""
 # File: module/Application/view/application/index/userinfo.phtml, line: 37
 # File: module/Application/view/application/index/viewsecuritylog.phtml, line: 35
 # File: module/Application/view/layout/layout.phtml, line: 90
-# File: module/Application/view/layout/layout2.phtml, line: 103
-# File: module/Application/view/layout/layout2.phtml, line: 181
-# File: module/Application/view/layout/layout2.phtml, line: 219
-# File: module/Application/view/layout/layout3.phtml, line: 119
-# File: module/Application/view/layout/layout3.phtml, line: 202
-# File: module/Application/view/layout/layout3.phtml, line: 240
+# File: module/Application/view/layout/layout2.phtml, line: 105
+# File: module/Application/view/layout/layout2.phtml, line: 183
+# File: module/Application/view/layout/layout2.phtml, line: 221
+# File: module/Application/view/layout/layout3.phtml, line: 121
+# File: module/Application/view/layout/layout3.phtml, line: 204
+# File: module/Application/view/layout/layout3.phtml, line: 242
 msgid "User Info"
 msgstr ""
 #
@@ -23215,10 +23307,10 @@ msgstr ""
 # File: module/Application/view/application/index/userinfo.phtml, line: 38
 # File: module/Application/view/application/index/viewsecuritylog.phtml, line: 36
 # File: module/Application/view/layout/layout.phtml, line: 96
-# File: module/Application/view/layout/layout2.phtml, line: 106
-# File: module/Application/view/layout/layout2.phtml, line: 221
-# File: module/Application/view/layout/layout3.phtml, line: 122
-# File: module/Application/view/layout/layout3.phtml, line: 242
+# File: module/Application/view/layout/layout2.phtml, line: 108
+# File: module/Application/view/layout/layout2.phtml, line: 223
+# File: module/Application/view/layout/layout3.phtml, line: 124
+# File: module/Application/view/layout/layout3.phtml, line: 244
 msgid "Social Media"
 msgstr ""
 #
@@ -23241,10 +23333,10 @@ msgstr ""
 # File: module/Application/view/application/index/viewsecuritylog.phtml, line: 45
 # File: module/Application/view/application/view-reservation/vr-services.phtml, line: 149
 # File: module/Application/view/layout/layout.phtml, line: 93
-# File: module/Application/view/layout/layout2.phtml, line: 104
-# File: module/Application/view/layout/layout2.phtml, line: 220
-# File: module/Application/view/layout/layout3.phtml, line: 120
-# File: module/Application/view/layout/layout3.phtml, line: 241
+# File: module/Application/view/layout/layout2.phtml, line: 106
+# File: module/Application/view/layout/layout2.phtml, line: 222
+# File: module/Application/view/layout/layout3.phtml, line: 122
+# File: module/Application/view/layout/layout3.phtml, line: 243
 msgid "Billing"
 msgstr ""
 #
@@ -24318,8 +24410,8 @@ msgstr ""
 # File: module/Application/view/application/trips/list3.phtml, line: 34
 # File: module/Application/view/application/trips/quotes.phtml, line: 29
 # File: module/Application/view/layout/layout.phtml, line: 153
-# File: module/Application/view/layout/layout2.phtml, line: 48
-# File: module/Application/view/layout/layout3.phtml, line: 66
+# File: module/Application/view/layout/layout2.phtml, line: 50
+# File: module/Application/view/layout/layout3.phtml, line: 68
 msgid "Trip Builder"
 msgstr ""
 #
@@ -26108,15 +26200,15 @@ msgstr ""
 #
 # File: module/Application/view/application/index/presentation.old.phtml, line: 101
 # File: module/Application/view/layout/layout.phtml, line: 10
-# File: module/Application/view/layout/layout2.phtml, line: 122
-# File: module/Application/view/layout/layout3.phtml, line: 138
+# File: module/Application/view/layout/layout2.phtml, line: 124
+# File: module/Application/view/layout/layout3.phtml, line: 140
 msgid "The best online booking platform"
 msgstr ""
 #
 # File: module/Application/view/application/index/presentation.old.phtml, line: 101
 # File: module/Application/view/layout/layout.phtml, line: 10
-# File: module/Application/view/layout/layout2.phtml, line: 122
-# File: module/Application/view/layout/layout3.phtml, line: 138
+# File: module/Application/view/layout/layout2.phtml, line: 124
+# File: module/Application/view/layout/layout3.phtml, line: 140
 msgid "specialist in the tourism industry"
 msgstr ""
 #
@@ -28270,6 +28362,11 @@ msgid "Searching packages"
 msgstr ""
 #
 # File: module/Application/view/application/index/search3.phtml, line: 261
+# File: module/Application/view/application/daytrips.index.phtml, line: 23
+# File: module/Application/view/application/daytrips.listreservations.phtml, line: 12
+# File: module/Application/view/application/daytrips.searchreservations.phtml, line: 12
+# File: module/Application/view/layout/layout2.phtml, line: 44
+# File: module/Application/view/layout/layout3.phtml, line: 45
 msgid "Day Trips"
 msgstr ""
 #
@@ -29830,8 +29927,8 @@ msgstr ""
 #
 # File: module/Application/view/application/index/settings.phtml, line: 186
 # File: module/Application/view/application/index/selltravel.strings.php, line: 277
-# File: module/Application/view/layout/layout2.phtml, line: 51
-# File: module/Application/view/layout/layout3.phtml, line: 51
+# File: module/Application/view/layout/layout2.phtml, line: 53
+# File: module/Application/view/layout/layout3.phtml, line: 53
 msgid "Disney & Attraction Tickets"
 msgstr ""
 #
@@ -32016,8 +32113,8 @@ msgstr ""
 # File: module/Application/view/application/knowledge-base/v3.phtml, line: 217
 # File: module/Application/view/application/support/index.phtml, line: 97
 # File: module/Application/view/layout/layout.phtml, line: 322
-# File: module/Application/view/layout/layout2.phtml, line: 241
-# File: module/Application/view/layout/layout3.phtml, line: 263
+# File: module/Application/view/layout/layout2.phtml, line: 243
+# File: module/Application/view/layout/layout3.phtml, line: 265
 msgid "Knowledge Base"
 msgstr ""
 #
@@ -32079,10 +32176,10 @@ msgstr ""
 #
 # File: module/Application/view/application/knowledge-base/v3.phtml, line: 193
 # File: module/Application/view/layout/layout.phtml, line: 74
-# File: module/Application/view/layout/layout2.phtml, line: 199
-# File: module/Application/view/layout/layout2.phtml, line: 200
-# File: module/Application/view/layout/layout3.phtml, line: 220
-# File: module/Application/view/layout/layout3.phtml, line: 221
+# File: module/Application/view/layout/layout2.phtml, line: 201
+# File: module/Application/view/layout/layout2.phtml, line: 202
+# File: module/Application/view/layout/layout3.phtml, line: 222
+# File: module/Application/view/layout/layout3.phtml, line: 223
 msgid "Change language"
 msgstr ""
 #
@@ -33166,7 +33263,7 @@ msgstr ""
 # File: module/Application/view/application/messaging/inbox3.phtml, line: 185
 # File: module/Application/view/application/messaging/inbox3.phtml, line: 186
 # File: module/Application/view/application/messaging/index.phtml, line: 93
-# File: module/Application/view/layout/layout3.phtml, line: 65
+# File: module/Application/view/layout/layout3.phtml, line: 67
 msgid "Messaging"
 msgstr ""
 #
@@ -33282,7 +33379,7 @@ msgstr ""
 # File: module/Application/view/application/messaging/index.phtml, line: 108
 # File: module/Application/view/application/messaging/mine3.phtml, line: 60
 # File: module/Application/view/application/messaging/mine3.phtml, line: 61
-# File: module/Application/view/layout/layout3.phtml, line: 78
+# File: module/Application/view/layout/layout3.phtml, line: 80
 msgid "Messages"
 msgstr ""
 #
@@ -35293,8 +35390,8 @@ msgstr ""
 #
 # File: module/Application/view/application/quick-books/listcustomers.phtml, line: 16
 # File: module/Application/view/layout/layout.phtml, line: 175
-# File: module/Application/view/layout/layout2.phtml, line: 101
-# File: module/Application/view/layout/layout3.phtml, line: 117
+# File: module/Application/view/layout/layout2.phtml, line: 103
+# File: module/Application/view/layout/layout3.phtml, line: 119
 msgid "List Customers"
 msgstr ""
 #
@@ -36690,10 +36787,10 @@ msgstr ""
 #
 # File: module/Application/view/application/sender/index.phtml, line: 59
 # File: module/Application/view/layout/layout.phtml, line: 98
-# File: module/Application/view/layout/layout2.phtml, line: 108
-# File: module/Application/view/layout/layout2.phtml, line: 223
-# File: module/Application/view/layout/layout3.phtml, line: 124
-# File: module/Application/view/layout/layout3.phtml, line: 244
+# File: module/Application/view/layout/layout2.phtml, line: 110
+# File: module/Application/view/layout/layout2.phtml, line: 225
+# File: module/Application/view/layout/layout3.phtml, line: 126
+# File: module/Application/view/layout/layout3.phtml, line: 246
 msgid "Sender e-mail"
 msgstr ""
 #
@@ -39537,6 +39634,10 @@ msgstr ""
 msgid "Production bookings"
 msgstr ""
 #
+# File: module/Application/view/application/daytrips.searchreservations.phtml, line: 23
+msgid "Search Day Trips Reservation"
+msgstr ""
+#
 # File: module/Application/view/error/404.phtml, line: 52
 msgid "Error 404"
 msgstr ""
@@ -39584,20 +39685,20 @@ msgid "Try again"
 msgstr ""
 #
 # File: module/Application/view/layout/layout.phtml, line: 74
-# File: module/Application/view/layout/layout2.phtml, line: 199
-# File: module/Application/view/layout/layout3.phtml, line: 220
+# File: module/Application/view/layout/layout2.phtml, line: 201
+# File: module/Application/view/layout/layout3.phtml, line: 222
 msgid "If you want to change the language of the system interface, you can use the menu on the top right corner of the screen. You will see a list of available languages that you can choose from."
 msgstr ""
 #
 # File: module/Application/view/layout/layout.phtml, line: 85
-# File: module/Application/view/layout/layout2.phtml, line: 208
-# File: module/Application/view/layout/layout3.phtml, line: 229
+# File: module/Application/view/layout/layout2.phtml, line: 210
+# File: module/Application/view/layout/layout3.phtml, line: 231
 msgid "Profile and Setting"
 msgstr ""
 #
 # File: module/Application/view/layout/layout.phtml, line: 85
-# File: module/Application/view/layout/layout2.phtml, line: 208
-# File: module/Application/view/layout/layout3.phtml, line: 229
+# File: module/Application/view/layout/layout2.phtml, line: 210
+# File: module/Application/view/layout/layout3.phtml, line: 231
 msgid "In this section, you can update and customize various aspects of your agency's profile, such as social media, theme, logo, phone, details, and more. You can also update various aspects of your profile."
 msgstr ""
 #
@@ -39606,20 +39707,20 @@ msgid "ACCOUNT"
 msgstr ""
 #
 # File: module/Application/view/layout/layout.phtml, line: 111
-# File: module/Application/view/layout/layout2.phtml, line: 109
-# File: module/Application/view/layout/layout2.phtml, line: 229
-# File: module/Application/view/layout/layout3.phtml, line: 125
-# File: module/Application/view/layout/layout3.phtml, line: 250
+# File: module/Application/view/layout/layout2.phtml, line: 111
+# File: module/Application/view/layout/layout2.phtml, line: 231
+# File: module/Application/view/layout/layout3.phtml, line: 127
+# File: module/Application/view/layout/layout3.phtml, line: 252
 msgid "Logout"
 msgstr ""
 #
 # File: module/Application/view/layout/layout.phtml, line: 141
-# File: module/Application/view/layout/layout2.phtml, line: 156
-# File: module/Application/view/layout/layout2.phtml, line: 165
-# File: module/Application/view/layout/layout2.phtml, line: 189
-# File: module/Application/view/layout/layout3.phtml, line: 177
-# File: module/Application/view/layout/layout3.phtml, line: 186
-# File: module/Application/view/layout/layout3.phtml, line: 210
+# File: module/Application/view/layout/layout2.phtml, line: 158
+# File: module/Application/view/layout/layout2.phtml, line: 167
+# File: module/Application/view/layout/layout2.phtml, line: 191
+# File: module/Application/view/layout/layout3.phtml, line: 179
+# File: module/Application/view/layout/layout3.phtml, line: 188
+# File: module/Application/view/layout/layout3.phtml, line: 212
 msgid "Menus"
 msgstr ""
 #
@@ -39631,32 +39732,32 @@ msgstr ""
 msgid "NEW"
 msgstr ""
 #
-# File: module/Application/view/layout/layout2.phtml, line: 65
-# File: module/Application/view/layout/layout3.phtml, line: 75
+# File: module/Application/view/layout/layout2.phtml, line: 67
+# File: module/Application/view/layout/layout3.phtml, line: 77
 msgid "Learn"
 msgstr ""
 #
-# File: module/Application/view/layout/layout2.phtml, line: 156
-# File: module/Application/view/layout/layout3.phtml, line: 177
+# File: module/Application/view/layout/layout2.phtml, line: 158
+# File: module/Application/view/layout/layout3.phtml, line: 179
 msgid "Every area of your business is one click away: products to sell, reservations, customers, agents, marketing, reports and help. On a small screen open it with the menu button."
 msgstr ""
 #
-# File: module/Application/view/layout/layout2.phtml, line: 207
-# File: module/Application/view/layout/layout3.phtml, line: 228
+# File: module/Application/view/layout/layout2.phtml, line: 209
+# File: module/Application/view/layout/layout3.phtml, line: 230
 msgid "Light / dark mode"
 msgstr ""
 #
-# File: module/Application/view/layout/layout2.phtml, line: 252
-# File: module/Application/view/layout/layout3.phtml, line: 274
+# File: module/Application/view/layout/layout2.phtml, line: 254
+# File: module/Application/view/layout/layout3.phtml, line: 276
 msgid "Go to…"
 msgstr ""
 #
-# File: module/Application/view/layout/layout2.phtml, line: 256
-# File: module/Application/view/layout/layout3.phtml, line: 278
+# File: module/Application/view/layout/layout2.phtml, line: 258
+# File: module/Application/view/layout/layout3.phtml, line: 280
 msgid "Navigate"
 msgstr ""
 #
-# File: module/Application/view/layout/layout3.phtml, line: 63
+# File: module/Application/view/layout/layout3.phtml, line: 65
 msgid "API"
 msgstr ""
 #
