@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19 15:57-0500\n"
+"POT-Creation-Date: 2026-12-21 03:23-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -49,7 +49,7 @@ msgstr ""
 # File: module/Application/src/Controller/HotelsController.php, line: 7225
 # File: module/Application/src/Controller/HotelsController.php, line: 8018
 # File: module/Application/src/Controller/HotelsController.php, line: 8422
-# File: module/Application/src/Controller/IndexController.php, line: 17795
+# File: module/Application/src/Controller/IndexController.php, line: 17798
 # File: module/Application/src/Controller/InsurancesController.php, line: 409
 # File: module/Application/src/Controller/InsurancesController.php, line: 735
 # File: module/Application/src/Controller/MarketingController.php, line: 555
@@ -2478,19 +2478,19 @@ msgstr ""
 msgid "This is valid for 30 minutes only"
 msgstr ""
 #
-# File: module/Application/src/Controller/IndexController.php, line: 18531
+# File: module/Application/src/Controller/IndexController.php, line: 18534
 msgid "Your session expired. Please review the details and submit again."
 msgstr ""
 #
-# File: module/Application/src/Controller/IndexController.php, line: 18536
+# File: module/Application/src/Controller/IndexController.php, line: 18539
 msgid "The amount changed while you were on this page. Please review the new total and submit again."
 msgstr ""
 #
-# File: module/Application/src/Controller/IndexController.php, line: 18574
+# File: module/Application/src/Controller/IndexController.php, line: 18577
 msgid "The card could not be charged."
 msgstr ""
 #
-# File: module/Application/src/Controller/IndexController.php, line: 19911
+# File: module/Application/src/Controller/IndexController.php, line: 19914
 # File: module/Application/src/Controller/KnowledgeBaseController.php, line: 233
 # File: module/Application/src/Controller/KnowledgeBaseController.php, line: 508
 # File: module/Application/src/Shared/Sendemailv2.php, line: 3075
@@ -2510,7 +2510,7 @@ msgstr ""
 msgid "English"
 msgstr ""
 #
-# File: module/Application/src/Controller/IndexController.php, line: 19913
+# File: module/Application/src/Controller/IndexController.php, line: 19916
 # File: module/Application/src/Controller/KnowledgeBaseController.php, line: 224
 # File: module/Application/src/Controller/KnowledgeBaseController.php, line: 499
 # File: module/Application/src/Shared/Sendemailv2.php, line: 3078
@@ -2530,7 +2530,7 @@ msgstr ""
 msgid "Spanish"
 msgstr ""
 #
-# File: module/Application/src/Controller/IndexController.php, line: 19915
+# File: module/Application/src/Controller/IndexController.php, line: 19918
 # File: module/Application/src/Controller/KnowledgeBaseController.php, line: 215
 # File: module/Application/src/Controller/KnowledgeBaseController.php, line: 490
 # File: module/Application/src/Shared/Sendemailv2.php, line: 3084
@@ -2540,44 +2540,44 @@ msgstr ""
 msgid "Portuguese"
 msgstr ""
 #
-# File: module/Application/src/Controller/IndexController.php, line: 19917
+# File: module/Application/src/Controller/IndexController.php, line: 19920
 # File: module/Application/src/Controller/KnowledgeBaseController.php, line: 191
 # File: module/Application/src/Controller/KnowledgeBaseController.php, line: 466
 msgid "French"
 msgstr ""
 #
-# File: module/Application/src/Controller/IndexController.php, line: 19919
+# File: module/Application/src/Controller/IndexController.php, line: 19922
 # File: module/Application/src/Controller/KnowledgeBaseController.php, line: 203
 # File: module/Application/src/Controller/KnowledgeBaseController.php, line: 478
 # File: module/Application/src/Shared/Sendemailv2.php, line: 3081
 msgid "Italian"
 msgstr ""
 #
-# File: module/Application/src/Controller/IndexController.php, line: 19921
+# File: module/Application/src/Controller/IndexController.php, line: 19924
 msgid "Deutsch"
 msgstr ""
 #
-# File: module/Application/src/Controller/IndexController.php, line: 19923
+# File: module/Application/src/Controller/IndexController.php, line: 19926
 # File: module/Application/src/Controller/KnowledgeBaseController.php, line: 182
 # File: module/Application/src/Controller/KnowledgeBaseController.php, line: 457
 msgid "Armenian"
 msgstr ""
 #
-# File: module/Application/src/Controller/IndexController.php, line: 19925
+# File: module/Application/src/Controller/IndexController.php, line: 19928
 # File: module/Application/src/Controller/KnowledgeBaseController.php, line: 185
 # File: module/Application/src/Controller/KnowledgeBaseController.php, line: 460
 # File: module/Application/src/Shared/Sendemailv2.php, line: 3099
 msgid "Chinese"
 msgstr ""
 #
-# File: module/Application/src/Controller/IndexController.php, line: 19927
+# File: module/Application/src/Controller/IndexController.php, line: 19930
 # File: module/Application/src/Controller/KnowledgeBaseController.php, line: 206
 # File: module/Application/src/Controller/KnowledgeBaseController.php, line: 481
 # File: module/Application/src/Shared/Sendemailv2.php, line: 3090
 msgid "Japanese"
 msgstr ""
 #
-# File: module/Application/src/Controller/IndexController.php, line: 19929
+# File: module/Application/src/Controller/IndexController.php, line: 19932
 # File: module/Application/src/Controller/KnowledgeBaseController.php, line: 179
 # File: module/Application/src/Controller/KnowledgeBaseController.php, line: 454
 msgid "Arabic"
@@ -39764,6 +39764,14 @@ msgstr ""
 #
 # File: module/Application/view/layout/layout3.phtml, line: 65
 msgid "API"
+msgstr ""
+#
+# File: module/Application/view/layout/cvv-check.phtml, line: 21
+msgid "The security code for this card has 3 digits."
+msgstr ""
+#
+# File: module/Application/view/layout/cvv-check.phtml, line: 22
+msgid "The security code for this card has 4 digits."
 msgstr ""
 #
 # File: module/Application/view/partial/a3-resv-table.phtml, line: 66
