@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 07:10-0500\n"
+"POT-Creation-Date: 2026-12-21 08:54-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -204,6 +204,7 @@ msgstr ""
 # File: module/Application/view/application/agents/search.phtml, line: 85
 # File: module/Application/view/application/agents/searchagents.phtml, line: 49
 # File: module/Application/view/application/agents/searchagents.phtml, line: 97
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 91
 # File: module/Application/view/application/customers/bounces.phtml, line: 27
 # File: module/Application/view/application/customers/edit.phtml, line: 52
 # File: module/Application/view/application/customers/editsupport.phtml, line: 50
@@ -544,8 +545,8 @@ msgid "Best regards"
 msgstr ""
 #
 # File: module/Application/src/Controller/CMSController.php, line: 336
-# File: module/Application/src/Controller/CMSController.php, line: 2127
-# File: module/Application/src/Controller/CMSController.php, line: 2273
+# File: module/Application/src/Controller/CMSController.php, line: 2129
+# File: module/Application/src/Controller/CMSController.php, line: 2276
 msgid "Your session expired - nothing was saved, please make the change again."
 msgstr ""
 #
@@ -558,7 +559,7 @@ msgstr ""
 # File: module/Application/src/Controller/CMSController.php, line: 1926
 # File: module/Application/src/Controller/CMSController.php, line: 1964
 # File: module/Application/src/Controller/CMSController.php, line: 2098
-# File: module/Application/src/Controller/CMSController.php, line: 2227
+# File: module/Application/src/Controller/CMSController.php, line: 2230
 # File: module/Application/view/application/cms/campaignoffers.phtml, line: 568
 msgid "Something went wrong - nothing was changed."
 msgstr ""
@@ -617,8 +618,8 @@ msgstr ""
 # File: module/Application/view/application/cms/deletepage.phtml, line: 116
 # File: module/Application/view/application/cms/editpage.phtml, line: 30
 # File: module/Application/view/application/cms/editpage.phtml, line: 71
-# File: module/Application/view/application/cms/flightdeals.phtml, line: 113
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 77
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 114
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 106
 # File: module/Application/view/application/cms/new.phtml, line: 57
 # File: module/Application/view/application/communications/manage.phtml, line: 149
 # File: module/Application/view/application/communications/manage.phtml, line: 259
@@ -698,7 +699,7 @@ msgstr ""
 #
 # File: module/Application/src/Controller/CMSController.php, line: 1403
 # File: module/Application/src/Controller/CMSController.php, line: 2076
-# File: module/Application/src/Controller/CMSController.php, line: 2203
+# File: module/Application/src/Controller/CMSController.php, line: 2206
 msgid "Your session expired - please try again."
 msgstr ""
 #
@@ -767,38 +768,38 @@ msgstr ""
 msgid "Could not duplicate the promotion."
 msgstr ""
 #
-# File: module/Application/src/Controller/CMSController.php, line: 2136
+# File: module/Application/src/Controller/CMSController.php, line: 2138
 msgid "Saved. The airline page shows it right away."
 msgstr ""
 #
-# File: module/Application/src/Controller/CMSController.php, line: 2151
+# File: module/Application/src/Controller/CMSController.php, line: 2153
 msgid "Run sql/airline_promos.sql first."
-msgstr ""
-#
-# File: module/Application/src/Controller/CMSController.php, line: 2208
-#, php-format
-msgid "Banner #%d is active."
-msgstr ""
-#
-# File: module/Application/src/Controller/CMSController.php, line: 2208
-#, php-format
-msgid "Banner #%d is inactive."
 msgstr ""
 #
 # File: module/Application/src/Controller/CMSController.php, line: 2211
 #, php-format
-msgid "Banner #%d deleted."
+msgid "Banner #%d is active."
+msgstr ""
+#
+# File: module/Application/src/Controller/CMSController.php, line: 2211
+#, php-format
+msgid "Banner #%d is inactive."
 msgstr ""
 #
 # File: module/Application/src/Controller/CMSController.php, line: 2214
+#, php-format
+msgid "Banner #%d deleted."
+msgstr ""
+#
+# File: module/Application/src/Controller/CMSController.php, line: 2217
 msgid "Views reset to 0."
 msgstr ""
 #
-# File: module/Application/src/Controller/CMSController.php, line: 2219
+# File: module/Application/src/Controller/CMSController.php, line: 2222
 msgid "Copy created (inactive) - change it and switch it on."
 msgstr ""
 #
-# File: module/Application/src/Controller/CMSController.php, line: 2283
+# File: module/Application/src/Controller/CMSController.php, line: 2286
 msgid "Saved. The site uses it right away."
 msgstr ""
 #
@@ -1469,7 +1470,7 @@ msgstr ""
 # File: module/Application/view/application/group-tours/edit.phtml, line: 70
 # File: module/Application/view/application/group-tours/repeater.phtml, line: 14
 # File: module/Application/view/application/promos/edit.phtml, line: 74
-# File: module/Application/view/application/promos/flyer.phtml, line: 71
+# File: module/Application/view/application/promos/flyer.phtml, line: 72
 # File: module/Application/view/application/quick-books/addnewblog.phtml, line: 35
 # File: module/Application/view/application/quick-books/addnewtutorial.phtml, line: 41
 # File: module/Application/view/application/quick-books/blog.phtml, line: 44
@@ -1968,7 +1969,7 @@ msgstr ""
 # File: module/Application/view/application/cms/bundles.phtml, line: 141
 # File: module/Application/view/application/cms/bundlesedit.phtml, line: 201
 # File: module/Application/view/application/cms/campaignoffers.phtml, line: 476
-# File: module/Application/view/application/cms/flightdeals.phtml, line: 115
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 116
 # File: module/Application/view/application/hotels/promotions2.phtml, line: 197
 # File: module/Application/view/application/index/search3.phtml, line: 371
 # File: module/Application/view/application/index/search3.phtml, line: 409
@@ -4402,7 +4403,7 @@ msgstr ""
 # File: module/Application/view/application/cms/campaignoffers.phtml, line: 230
 # File: module/Application/view/application/cms/content.phtml, line: 130
 # File: module/Application/view/application/cms/flightdeals.phtml, line: 79
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 70
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 99
 # File: module/Application/view/application/communications/manage.phtml, line: 121
 # File: module/Application/view/application/communications/manage.phtml, line: 189
 # File: module/Application/view/application/escortedtours/specialtours.phtml, line: 150
@@ -4708,7 +4709,7 @@ msgstr ""
 #
 # File: module/Application/src/Templates/reservation_v2.phtml, line: 497
 # File: module/Application/src/Templates/reservation_v2.phtml, line: 710
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 48
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 65
 # File: module/Application/view/application/escortedtours/specialtours.phtml, line: 141
 # File: module/Application/view/application/escortedtours/specialtours3.phtml, line: 141
 # File: module/Application/view/application/flights/airblockavailability.phtml, line: 139
@@ -5134,7 +5135,7 @@ msgstr ""
 # File: module/Application/src/Templates/reservation_v2.phtml, line: 1279
 # File: module/Application/src/Templates/reservation_v2.phtml, line: 1322
 # File: module/Application/src/Templates/reservation_v2.phtml, line: 1523
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 52
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 69
 # File: module/Application/view/application/flights/blockavailability.phtml, line: 128
 # File: module/Application/view/application/flights/newairblockavailability.phtml, line: 125
 # File: module/Application/view/application/index/search.old.phtml, line: 919
@@ -5649,7 +5650,7 @@ msgid "Cruise Duration"
 msgstr ""
 #
 # File: module/Application/src/Templates/reservation_v2.phtml, line: 2644
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 69
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 98
 # File: module/Application/view/application/cruises/confirmedcruiseavailability.phtml, line: 37
 # File: module/Application/view/application/cruises/newconfirmedcruiseavailability.phtml, line: 40
 # File: module/Application/view/application/group-tours/edit.phtml, line: 114
@@ -6165,7 +6166,7 @@ msgstr ""
 # File: module/Application/view/application/product/listreservations3.phtml, line: 44
 # File: module/Application/view/application/product/searchreservations3.phtml, line: 34
 # File: module/Application/view/application/promos/edit.phtml, line: 61
-# File: module/Application/view/application/promos/flyer.phtml, line: 56
+# File: module/Application/view/application/promos/flyer.phtml, line: 57
 # File: module/Application/view/application/promos/flyers.phtml, line: 32
 # File: module/Application/view/application/promos/flyersend.phtml, line: 54
 # File: module/Application/view/application/promos/index.phtml, line: 44
@@ -8740,7 +8741,7 @@ msgstr ""
 # File: module/Application/view/application/cars/searchreservations.phtml, line: 42
 # File: module/Application/view/application/cms/banners.phtml, line: 104
 # File: module/Application/view/application/cms/content.phtml, line: 155
-# File: module/Application/view/application/cms/flightdeals.phtml, line: 109
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 110
 # File: module/Application/view/application/cruises/searchreservations.phtml, line: 42
 # File: module/Application/view/application/customers/blocklist.phtml, line: 64
 # File: module/Application/view/application/customers/emails.phtml, line: 63
@@ -9877,8 +9878,8 @@ msgstr ""
 # File: module/Application/view/application/cms/banners.phtml, line: 160
 # File: module/Application/view/application/cms/bundles.phtml, line: 160
 # File: module/Application/view/application/cms/bundlesedit.phtml, line: 77
-# File: module/Application/view/application/cms/flightdeals.phtml, line: 95
-# File: module/Application/view/application/cms/flightdeals.phtml, line: 120
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 96
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 121
 # File: module/Application/view/application/communications/manage.phtml, line: 151
 # File: module/Application/view/application/communications/manage.phtml, line: 287
 # File: module/Application/view/application/cruises/confirmedcruiseavailability.phtml, line: 56
@@ -12549,7 +12550,7 @@ msgid "Empty = automatic (4 weeks out, inside the travel window)"
 msgstr ""
 #
 # File: module/Application/view/application/cms/airlinepage.phtml, line: 53
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 49
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 66
 # File: module/Application/view/application/flights/airblockavailability.phtml, line: 141
 # File: module/Application/view/application/flights/listfarealerts.phtml, line: 35
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 379
@@ -12730,7 +12731,7 @@ msgstr ""
 # File: module/Application/view/application/cms/featureddestinations.phtml, line: 11
 # File: module/Application/view/application/cms/featuredhotels.phtml, line: 11
 # File: module/Application/view/application/cms/flightdeals.phtml, line: 46
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 32
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 49
 # File: module/Application/view/application/cms/index.phtml, line: 23
 # File: module/Application/view/application/cms/loginoffers.phtml, line: 99
 # File: module/Application/view/application/cms/new.phtml, line: 11
@@ -12789,7 +12790,7 @@ msgstr ""
 # File: module/Application/view/application/cms/airlinepage.phtml, line: 299
 # File: module/Application/view/application/cms/banner.phtml, line: 105
 # File: module/Application/view/application/cms/banner.phtml, line: 188
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 81
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 110
 # File: module/Application/view/application/cms/populardestinations3.phtml, line: 111
 # File: module/Application/view/application/cms/populardestinations3.phtml, line: 162
 # File: module/Application/view/application/communications/manage.phtml, line: 266
@@ -12802,7 +12803,7 @@ msgstr ""
 # File: module/Application/view/application/index/selltravel.phtml, line: 620
 # File: module/Application/view/application/index/selltravel.strings.php, line: 438
 # File: module/Application/view/application/promos/edit.phtml, line: 100
-# File: module/Application/view/application/promos/flyer.phtml, line: 102
+# File: module/Application/view/application/promos/flyer.phtml, line: 106
 # File: module/Application/view/application/view-reservation/vr-modals-a.phtml, line: 223
 # File: module/Application/view/application/view-reservation/vr-payoptions.phtml, line: 41
 # File: module/Application/view/application/catalogs/edit.phtml, line: 100
@@ -12894,7 +12895,7 @@ msgstr ""
 # File: module/Application/view/application/portfolio/edit.phtml, line: 62
 # File: module/Application/view/application/portfolio/new.phtml, line: 74
 # File: module/Application/view/application/portfolio/new.phtml, line: 75
-# File: module/Application/view/application/promos/flyer.phtml, line: 72
+# File: module/Application/view/application/promos/flyer.phtml, line: 73
 # File: module/Application/view/application/quick-books/addnewblog.phtml, line: 131
 # File: module/Application/view/application/quick-books/addnewfaq.phtml, line: 39
 # File: module/Application/view/application/quick-books/addnewtutorial.phtml, line: 57
@@ -13066,7 +13067,7 @@ msgstr ""
 # File: module/Application/view/application/portfolio/index.phtml, line: 346
 # File: module/Application/view/application/portfolio/index3.phtml, line: 136
 # File: module/Application/view/application/portfolio/index3.phtml, line: 171
-# File: module/Application/view/application/promos/flyer.phtml, line: 59
+# File: module/Application/view/application/promos/flyer.phtml, line: 60
 # File: module/Application/view/application/promos/flyers.phtml, line: 57
 # File: module/Application/view/application/promos/flyersend.phtml, line: 57
 # File: module/Application/view/application/promos/index.phtml, line: 88
@@ -13193,7 +13194,7 @@ msgid "Create the first one"
 msgstr ""
 #
 # File: module/Application/view/application/cms/airlinepages.phtml, line: 135
-# File: module/Application/view/application/cms/flightdeals.phtml, line: 91
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 92
 # File: module/Application/view/application/cms/loginoffers.phtml, line: 37
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 509
 # File: module/Application/view/application/index/changeplan.phtml, line: 244
@@ -13783,7 +13784,7 @@ msgid "Voucher"
 msgstr ""
 #
 # File: module/Application/view/application/cms/bundles.phtml, line: 142
-# File: module/Application/view/application/cms/flightdeals.phtml, line: 115
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 116
 msgid "Any airline"
 msgstr ""
 #
@@ -13968,17 +13969,17 @@ msgid "Residency"
 msgstr ""
 #
 # File: module/Application/view/application/cms/bundlesedit.phtml, line: 109
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 44
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 61
 msgid "From (airport)"
 msgstr ""
 #
 # File: module/Application/view/application/cms/bundlesedit.phtml, line: 110
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 45
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 62
 msgid "To (airport)"
 msgstr ""
 #
 # File: module/Application/view/application/cms/bundlesedit.phtml, line: 111
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 70
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 99
 # File: module/Application/view/application/trips/edit.phtml, line: 252
 msgid "A = any airline"
 msgstr ""
@@ -14005,7 +14006,7 @@ msgstr ""
 #
 # File: module/Application/view/application/cms/bundlesedit.phtml, line: 117
 # File: module/Application/view/application/cms/content.phtml, line: 132
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 76
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 105
 # File: module/Application/view/application/flights/routemap.phtml, line: 90
 msgid "Nonstop only"
 msgstr ""
@@ -14042,7 +14043,7 @@ msgstr ""
 # File: module/Application/view/application/cms/bundlesedit.phtml, line: 129
 # File: module/Application/view/application/cms/campaignoffers.phtml, line: 242
 # File: module/Application/view/application/cms/deletepage.phtml, line: 145
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 82
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 111
 # File: module/Application/view/application/cms/sendpage.phtml, line: 164
 # File: module/Application/view/application/communications/manage.phtml, line: 265
 # File: module/Application/view/application/cruises/newconfirmedcruise.phtml, line: 48
@@ -14173,7 +14174,7 @@ msgstr ""
 # File: module/Application/view/application/marketing/flyer.phtml, line: 594
 # File: module/Application/view/application/marketing/new.phtml, line: 152
 # File: module/Application/view/application/promos/edit.phtml, line: 75
-# File: module/Application/view/application/promos/flyer.phtml, line: 74
+# File: module/Application/view/application/promos/flyer.phtml, line: 75
 msgid "Text"
 msgstr ""
 #
@@ -14444,7 +14445,7 @@ msgid "Return (empty = one way)"
 msgstr ""
 #
 # File: module/Application/view/application/cms/content.phtml, line: 135
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 57
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 83
 msgid "One way"
 msgstr ""
 #
@@ -14959,7 +14960,7 @@ msgstr ""
 #
 # File: module/Application/view/application/cms/flightdeals.phtml, line: 46
 # File: module/Application/view/application/cms/flightdeals.phtml, line: 47
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 32
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 49
 # File: module/Application/view/application/hotels/index.phtml, line: 196
 # File: module/Application/view/application/hotels/index3.phtml, line: 178
 # File: module/Application/view/application/hotels/promotions2.phtml, line: 122
@@ -15014,7 +15015,7 @@ msgid "No deals match. Add one by hand, or add a robot route."
 msgstr ""
 #
 # File: module/Application/view/application/cms/flightdeals.phtml, line: 79
-# File: module/Application/view/application/cms/flightdeals.phtml, line: 109
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 110
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 543
 # File: module/Application/view/application/funnel/index.phtml, line: 192
 # File: module/Application/view/application/funnel/index3.phtml, line: 185
@@ -15025,7 +15026,7 @@ msgid "Route"
 msgstr ""
 #
 # File: module/Application/view/application/cms/flightdeals.phtml, line: 79
-# File: module/Application/view/application/cms/flightdeals.phtml, line: 109
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 110
 # File: module/Application/view/application/packages/newpackage.phtml, line: 153
 msgid "Sale"
 msgstr ""
@@ -15047,8 +15048,8 @@ msgid "one way"
 msgstr ""
 #
 # File: module/Application/view/application/cms/flightdeals.phtml, line: 86
-# File: module/Application/view/application/cms/flightdeals.phtml, line: 115
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 58
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 116
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 84
 # File: module/Application/view/application/flights/routemap.phtml, line: 320
 # File: module/Application/view/application/hotels/promotions.phtml, line: 117
 # File: module/Application/view/application/hotels/promotions2.phtml, line: 198
@@ -15074,126 +15075,145 @@ msgstr ""
 msgid "Robot"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdeals.phtml, line: 94
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 91
+msgid "Can be picked in Marketing > Offer flyers"
+msgstr ""
+#
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 95
 msgid "Turn off"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdeals.phtml, line: 94
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 95
 msgid "Turn on"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdeals.phtml, line: 96
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 97
 msgid "Delete this flight deal? Every agent stops seeing it."
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdeals.phtml, line: 107
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 108
 msgid "No robot routes yet. Add one (or several at once: one origin to many destinations) and the robot prices them."
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdeals.phtml, line: 109
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 110
 msgid "Last run"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdeals.phtml, line: 113
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 114
 msgid "Paused"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdeals.phtml, line: 113
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 114
 # File: module/Application/view/application/marketing/flyers.phtml, line: 42
 # File: module/Application/view/application/messaging/inbox3.phtml, line: 23
 msgid "Queued"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdeals.phtml, line: 114
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 115
 msgid "ends"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdeals.phtml, line: 115
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 116
 msgid "dates from"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdeals.phtml, line: 115
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 116
 msgid "every"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdeals.phtml, line: 115
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 116
 msgid "Any stops"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdeals.phtml, line: 115
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 116
 msgid "refresh"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdeals.phtml, line: 116
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 117
 msgid "Not run yet"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdeals.phtml, line: 118
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 119
 msgid "Searching... this can take a few minutes"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdeals.phtml, line: 118
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 119
 msgid "Run now"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdeals.phtml, line: 119
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 120
 msgid "Queue"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdeals.phtml, line: 121
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 122
 msgid "Delete this robot route?"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdeals.phtml, line: 121
+# File: module/Application/view/application/cms/flightdeals.phtml, line: 122
 msgid "Also delete the deal it published? (Cancel keeps the deal as a manual one)"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 12
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 17
 msgid "Pick a hotel promotion campaign so the deal shows with it on Promotions."
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 14
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 19
 msgid "Not a current hotel promotion campaign - this deal only shows under \"All campaigns\"."
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 34
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 51
 msgid "A deal entered by hand stays as it is - the robot never overwrites it."
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 34
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 51
 msgid "The robot tries each departure date: a stored fare from the last 24 hours if there is one, otherwise a live search. The cheapest becomes this route's deal."
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 43
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 63
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 60
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 92
 msgid "Sale (campaign key)"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 46
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 60
+msgid "Not needed when Offer flyers (email) is ticked. If the deal is also Live, it shows under \"All campaigns\"."
+msgstr ""
+#
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 63
 msgid "From city"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 46
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 63
 msgid "Empty = from the airports table"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 47
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 64
 msgid "To city"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 50
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 65
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 66
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 70
+# File: module/Application/view/application/portfolio/datefield.phtml, line: 47
+msgid "Choose a date"
+msgstr ""
+#
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 67
 msgid "Airline (code)"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 51
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 68
 msgid "Fare (USD)"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 53
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 70
 msgid "Show until"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 54
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 70
+msgid "Until the end of that day"
+msgstr ""
+#
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 71
 # File: module/Application/view/application/cms/populardestinations3.phtml, line: 146
 # File: module/Application/view/application/flights/addcampaign.phtml, line: 29
 # File: module/Application/view/application/flights/campaing.phtml, line: 28
@@ -15243,63 +15263,102 @@ msgstr ""
 msgid "Image"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 54
-msgid "Empty = /airports/{to}.jpg"
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 77
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 125
+# File: module/Application/view/application/flights/addcampaign.phtml, line: 29
+# File: module/Application/view/application/flights/campaing.phtml, line: 30
+# File: module/Application/view/application/hotels/editroom.phtml, line: 86
+# File: module/Application/view/application/hotels/editroom.phtml, line: 90
+# File: module/Application/view/application/hotels/editroom.phtml, line: 94
+# File: module/Application/view/application/hotels/editroom.phtml, line: 98
+# File: module/Application/view/application/hotels/editroom.phtml, line: 102
+# File: module/Application/view/application/hotels/editroom.phtml, line: 106
+# File: module/Application/view/application/hotels/editroom.phtml, line: 110
+# File: module/Application/view/application/hotels/editroom.phtml, line: 114
+# File: module/Application/view/application/hotels/newimage.phtml, line: 33
+# File: module/Application/view/application/hotels/newroom.phtml, line: 81
+# File: module/Application/view/application/hotels/newroom.phtml, line: 85
+# File: module/Application/view/application/hotels/newroom.phtml, line: 89
+# File: module/Application/view/application/hotels/newroom.phtml, line: 93
+# File: module/Application/view/application/hotels/newroom.phtml, line: 97
+# File: module/Application/view/application/hotels/newroom.phtml, line: 101
+# File: module/Application/view/application/hotels/newroom.phtml, line: 105
+# File: module/Application/view/application/hotels/newroom.phtml, line: 109
+# File: module/Application/view/application/packages/editimage.phtml, line: 56
+# File: module/Application/view/application/packages/newimage.phtml, line: 49
+msgid "Upload image"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 59
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 80
+msgid "Empty = /airports/{to}.jpg. JPG, PNG or WebP, 8 MB max; wider than 1200px is scaled down."
+msgstr ""
+#
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 85
 msgid "Live (agents see it)"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 64
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 87
+msgid "Offer flyers (email)"
+msgstr ""
+#
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 89
+msgid "Offer flyers (email): the deal can be picked in Marketing > Offer flyers until its Show until date. Live off + Offer flyers on = email only, agents don't see it under Promotions. Image: /airports/xxx.jpg or a full https:// URL."
+msgstr ""
+#
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 93
 msgid "From (airports)"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 64
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 93
 msgid "Several allowed: MIA FLL JFK"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 65
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 94
 msgid "To (airports)"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 65
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 94
 msgid "Several allowed: CUN PUJ MBJ - one route each"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 66
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 95
 msgid "First departure (days ahead)"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 67
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 96
 msgid "Departure dates to try"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 67
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 96
 msgid "Each date without a fresh stored fare is one live search"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 68
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 97
 msgid "Days between dates"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 71
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 100
 msgid "Max fare (USD)"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 71
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 100
 msgid "Above it, no deal is published. Empty = no limit"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 72
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 101
 msgid "Refresh every (hours)"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 73
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 102
 msgid "End date"
 msgstr ""
 #
-# File: module/Application/view/application/cms/flightdealsform.phtml, line: 73
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 102
+# File: module/Application/view/application/promos/edit.phtml, line: 77
+msgid "No end date"
+msgstr ""
+#
+# File: module/Application/view/application/cms/flightdealsform.phtml, line: 102
 msgid "The deal shows until then; empty = until its departure date"
 msgstr ""
 #
@@ -15479,7 +15538,7 @@ msgstr ""
 # File: module/Application/view/application/marketing/flyer.phtml, line: 71
 # File: module/Application/view/application/marketing/flyers.phtml, line: 68
 # File: module/Application/view/application/messaging/mine3.phtml, line: 71
-# File: module/Application/view/application/promos/flyer.phtml, line: 59
+# File: module/Application/view/application/promos/flyer.phtml, line: 60
 # File: module/Application/view/application/promos/flyers.phtml, line: 58
 # File: module/Application/view/application/promos/flyersend.phtml, line: 54
 # File: module/Application/view/application/promos/flyersend.phtml, line: 97
@@ -15909,6 +15968,7 @@ msgstr ""
 # File: module/Application/view/application/index/index3.phtml, line: 251
 # File: module/Application/view/application/packages/listpackages.phtml, line: 149
 # File: module/Application/view/application/packages/newpackageai.phtml, line: 215
+# File: module/Application/view/application/promos/flyer.phtml, line: 99
 # File: module/Application/view/layout/layout2.phtml, line: 55
 # File: module/Application/view/layout/layout3.phtml, line: 55
 # File: module/Application/view/partial/communications.phtml, line: 479
@@ -15919,7 +15979,7 @@ msgstr ""
 # File: module/Application/view/application/giftcards/edit.phtml, line: 191
 # File: module/Application/view/application/index/setup.phtml, line: 170
 # File: module/Application/view/application/promos/edit.phtml, line: 100
-# File: module/Application/view/application/promos/flyer.phtml, line: 104
+# File: module/Application/view/application/promos/flyer.phtml, line: 108
 # File: module/Application/view/application/section/formwrap3.phtml, line: 35
 # File: module/Application/view/application/catalogs/edit.phtml, line: 212
 # File: module/Application/view/application/catalogs/edit.phtml, line: 276
@@ -18439,30 +18499,6 @@ msgstr ""
 # File: module/Application/view/application/flights/addcampaign.phtml, line: 20
 # File: module/Application/view/application/flights/airblocks.phtml, line: 57
 msgid "Add New Campaign"
-msgstr ""
-#
-# File: module/Application/view/application/flights/addcampaign.phtml, line: 29
-# File: module/Application/view/application/flights/campaing.phtml, line: 30
-# File: module/Application/view/application/hotels/editroom.phtml, line: 86
-# File: module/Application/view/application/hotels/editroom.phtml, line: 90
-# File: module/Application/view/application/hotels/editroom.phtml, line: 94
-# File: module/Application/view/application/hotels/editroom.phtml, line: 98
-# File: module/Application/view/application/hotels/editroom.phtml, line: 102
-# File: module/Application/view/application/hotels/editroom.phtml, line: 106
-# File: module/Application/view/application/hotels/editroom.phtml, line: 110
-# File: module/Application/view/application/hotels/editroom.phtml, line: 114
-# File: module/Application/view/application/hotels/newimage.phtml, line: 33
-# File: module/Application/view/application/hotels/newroom.phtml, line: 81
-# File: module/Application/view/application/hotels/newroom.phtml, line: 85
-# File: module/Application/view/application/hotels/newroom.phtml, line: 89
-# File: module/Application/view/application/hotels/newroom.phtml, line: 93
-# File: module/Application/view/application/hotels/newroom.phtml, line: 97
-# File: module/Application/view/application/hotels/newroom.phtml, line: 101
-# File: module/Application/view/application/hotels/newroom.phtml, line: 105
-# File: module/Application/view/application/hotels/newroom.phtml, line: 109
-# File: module/Application/view/application/packages/editimage.phtml, line: 56
-# File: module/Application/view/application/packages/newimage.phtml, line: 49
-msgid "Upload image"
 msgstr ""
 #
 # File: module/Application/view/application/flights/airblock.phtml, line: 17
@@ -21124,7 +21160,7 @@ msgid "No gift cards match."
 msgstr ""
 #
 # File: module/Application/view/application/giftcards/index.phtml, line: 80
-# File: module/Application/view/application/promos/flyer.phtml, line: 77
+# File: module/Application/view/application/promos/flyer.phtml, line: 78
 # File: module/Application/view/application/promos/flyers.phtml, line: 47
 msgid "Gift card"
 msgstr ""
@@ -25172,7 +25208,7 @@ msgstr ""
 # File: module/Application/view/application/index/login2.phtml, line: 273
 # File: module/Application/view/application/index/login2.phtml, line: 275
 # File: module/Application/view/application/marketing/edit.phtml, line: 82
-# File: module/Application/view/application/promos/flyer.phtml, line: 86
+# File: module/Application/view/application/promos/flyer.phtml, line: 87
 # File: module/Application/view/application/promos/flyers.phtml, line: 47
 msgid "Offers"
 msgstr ""
@@ -31531,7 +31567,7 @@ msgid "Easy to quote and compare"
 msgstr ""
 #
 # File: module/Application/view/application/index/selltravel.strings.php, line: 291
-# File: module/Application/view/application/promos/flyer.phtml, line: 92
+# File: module/Application/view/application/promos/flyer.phtml, line: 93
 msgid "Escorted tours"
 msgstr ""
 #
@@ -34361,10 +34397,6 @@ msgstr ""
 msgid "We could not save your acceptance. Please try again."
 msgstr ""
 #
-# File: module/Application/view/application/portfolio/datefield.phtml, line: 47
-msgid "Choose a date"
-msgstr ""
-#
 # File: module/Application/view/application/portfolio/edit.phtml, line: 35
 msgid "Select Category"
 msgstr ""
@@ -34694,10 +34726,6 @@ msgid "Shown in the popup and in the email to customers."
 msgstr ""
 #
 # File: module/Application/view/application/promos/edit.phtml, line: 77
-msgid "No end date"
-msgstr ""
-#
-# File: module/Application/view/application/promos/edit.phtml, line: 77
 msgid "Last day it is shown. Empty = no end."
 msgstr ""
 #
@@ -34744,7 +34772,7 @@ msgid "Gift card (the discount)"
 msgstr ""
 #
 # File: module/Application/view/application/promos/edit.phtml, line: 91
-# File: module/Application/view/application/promos/flyer.phtml, line: 80
+# File: module/Application/view/application/promos/flyer.phtml, line: 81
 msgid "No gift card"
 msgstr ""
 #
@@ -34792,7 +34820,7 @@ msgstr ""
 msgid "Delete promotion"
 msgstr ""
 #
-# File: module/Application/view/application/promos/flyer.phtml, line: 56
+# File: module/Application/view/application/promos/flyer.phtml, line: 57
 # File: module/Application/view/application/promos/flyers.phtml, line: 32
 # File: module/Application/view/application/promos/flyers.phtml, line: 33
 # File: module/Application/view/application/promos/flyersend.phtml, line: 54
@@ -34800,53 +34828,65 @@ msgstr ""
 msgid "Offer flyers"
 msgstr ""
 #
-# File: module/Application/view/application/promos/flyer.phtml, line: 56
 # File: module/Application/view/application/promos/flyer.phtml, line: 57
+# File: module/Application/view/application/promos/flyer.phtml, line: 58
 # File: module/Application/view/application/promos/flyers.phtml, line: 36
 msgid "New offer flyer"
 msgstr ""
 #
-# File: module/Application/view/application/promos/flyer.phtml, line: 58
+# File: module/Application/view/application/promos/flyer.phtml, line: 59
 msgid "Up to 8 offers, one gift card. Each agency gets it with its own logo, links to its own website and its own code."
 msgstr ""
 #
-# File: module/Application/view/application/promos/flyer.phtml, line: 69
+# File: module/Application/view/application/promos/flyer.phtml, line: 70
 msgid "The flyer"
 msgstr ""
 #
-# File: module/Application/view/application/promos/flyer.phtml, line: 73
+# File: module/Application/view/application/promos/flyer.phtml, line: 74
 msgid "Email subject"
 msgstr ""
 #
-# File: module/Application/view/application/promos/flyer.phtml, line: 73
+# File: module/Application/view/application/promos/flyer.phtml, line: 74
 msgid "Empty = the title"
 msgstr ""
 #
-# File: module/Application/view/application/promos/flyer.phtml, line: 74
+# File: module/Application/view/application/promos/flyer.phtml, line: 75
 msgid "A short message above the offers."
 msgstr ""
 #
-# File: module/Application/view/application/promos/flyer.phtml, line: 79
+# File: module/Application/view/application/promos/flyer.phtml, line: 80
 msgid "Default gift card (each offer can use its own - login promotions bring theirs)"
 msgstr ""
 #
-# File: module/Application/view/application/promos/flyer.phtml, line: 83
+# File: module/Application/view/application/promos/flyer.phtml, line: 84
 msgid "One code per agency (a one-use copy of the gift card, only valid on that agency's website) - you see which agencies used it"
 msgstr ""
 #
-# File: module/Application/view/application/promos/flyer.phtml, line: 86
+# File: module/Application/view/application/promos/flyer.phtml, line: 87
 msgid "Up to 8 offers."
 msgstr ""
 #
-# File: module/Application/view/application/promos/flyer.phtml, line: 92
+# File: module/Application/view/application/promos/flyer.phtml, line: 93
 msgid "Tour name, code (ST27002CI, 50-S) or id"
 msgstr ""
 #
-# File: module/Application/view/application/promos/flyer.phtml, line: 95
+# File: module/Application/view/application/promos/flyer.phtml, line: 96
 msgid "Login promotions"
 msgstr ""
 #
-# File: module/Application/view/application/promos/flyer.phtml, line: 103
+# File: module/Application/view/application/promos/flyer.phtml, line: 99
+msgid "Flight deals"
+msgstr ""
+#
+# File: module/Application/view/application/promos/flyer.phtml, line: 99
+msgid "tagged Offer flyers (email) in CMS > Flight Deals"
+msgstr ""
+#
+# File: module/Application/view/application/promos/flyer.phtml, line: 101
+msgid "Flights go out without a gift card: the airline charges the ticket."
+msgstr ""
+#
+# File: module/Application/view/application/promos/flyer.phtml, line: 107
 msgid "Save and choose who gets it"
 msgstr ""
 #
