@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-28 03:52-0500\n"
+"POT-Creation-Date: 2026-12-28 11:31-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -3320,21 +3320,21 @@ msgstr ""
 msgid "All Airlines"
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 5479
+# File: module/Application/src/Controller/FlightsController.php, line: 5531
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 523
 msgid "Not ticketed"
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 5480
+# File: module/Application/src/Controller/FlightsController.php, line: 5532
 msgid "Queued for ticketing"
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 5481
+# File: module/Application/src/Controller/FlightsController.php, line: 5533
 msgid "Ticketing in progress"
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 5482
-# File: module/Application/src/Controller/FlightsController.php, line: 5483
+# File: module/Application/src/Controller/FlightsController.php, line: 5534
+# File: module/Application/src/Controller/FlightsController.php, line: 5535
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 244
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 313
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 512
@@ -3343,240 +3343,240 @@ msgstr ""
 msgid "Ticketed"
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 5484
+# File: module/Application/src/Controller/FlightsController.php, line: 5536
 msgid "Ticketing failed - will retry"
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 5485
+# File: module/Application/src/Controller/FlightsController.php, line: 5537
 msgid "Ticketing failed - action needed"
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 5486
+# File: module/Application/src/Controller/FlightsController.php, line: 5538
 msgid "Ticketing needs attention"
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 5707
-# File: module/Application/src/Controller/FlightsController.php, line: 5873
-# File: module/Application/src/Controller/FlightsController.php, line: 6269
+# File: module/Application/src/Controller/FlightsController.php, line: 5759
+# File: module/Application/src/Controller/FlightsController.php, line: 5925
+# File: module/Application/src/Controller/FlightsController.php, line: 6323
 msgid "The middleware URL is not configured (settings.middleware)."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 5740
+# File: module/Application/src/Controller/FlightsController.php, line: 5792
 msgid "The middleware did not return an import answer"
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 5747
-# File: module/Application/src/Controller/FlightsController.php, line: 5897
-# File: module/Application/src/Controller/FlightsController.php, line: 6519
+# File: module/Application/src/Controller/FlightsController.php, line: 5799
+# File: module/Application/src/Controller/FlightsController.php, line: 5949
+# File: module/Application/src/Controller/FlightsController.php, line: 6586
 msgid "The middleware did not respond."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 5778
+# File: module/Application/src/Controller/FlightsController.php, line: 5830
 msgid "That reservation has no air segment to ticket."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 5814
-# File: module/Application/src/Controller/FlightsController.php, line: 5836
+# File: module/Application/src/Controller/FlightsController.php, line: 5866
+# File: module/Application/src/Controller/FlightsController.php, line: 5888
 msgid "The contract could not be refreshed. Please try again."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 5833
+# File: module/Application/src/Controller/FlightsController.php, line: 5885
 msgid "Contract refreshed."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 5895
-# File: module/Application/src/Controller/FlightsController.php, line: 6511
+# File: module/Application/src/Controller/FlightsController.php, line: 5947
+# File: module/Application/src/Controller/FlightsController.php, line: 6578
 msgid "The middleware rejected the request."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6025
+# File: module/Application/src/Controller/FlightsController.php, line: 6079
 msgid "Enter the Mexican passport or national ID number (at least 5 letters / digits) - required to exempt the UK tax."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6252
+# File: module/Application/src/Controller/FlightsController.php, line: 6306
 #, php-format
 msgid "The fee was updated to %s. Check the new total and issue the ticket - nothing was charged and nothing was sent to the airline."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6255
+# File: module/Application/src/Controller/FlightsController.php, line: 6309
 msgid "Ticketing is disabled for your account. Nothing was charged and nothing was sent to the airline - please contact your agency."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6259
+# File: module/Application/src/Controller/FlightsController.php, line: 6313
 msgid "This reservation is already ticketed."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6262
+# File: module/Application/src/Controller/FlightsController.php, line: 6316
 msgid "The order no longer exists at the airline / GDS (cancelled or purged) - nothing was sent."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6265
+# File: module/Application/src/Controller/FlightsController.php, line: 6319
 msgid "The airline reports this booking as already ticketed - the ticket numbers were recorded, nothing was charged."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6284
+# File: module/Application/src/Controller/FlightsController.php, line: 6338
 msgid "The agency credit limit could not be verified (service unavailable), so ticketing on the agency account (CASH) is disabled right now. Issue with a credit card or try again later."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6284
+# File: module/Application/src/Controller/FlightsController.php, line: 6338
 msgid "Ticketing on the agency account (CASH) is not available for this booking - the credit limit does not cover it. Issue with a credit card."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6300
+# File: module/Application/src/Controller/FlightsController.php, line: 6367
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1755
 msgid "Enter the name as printed on the card."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6302
+# File: module/Application/src/Controller/FlightsController.php, line: 6369
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1771
 msgid "The name on the card cannot contain numbers."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6305
+# File: module/Application/src/Controller/FlightsController.php, line: 6372
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1756
 msgid "The card number must be between 13 and 19 digits."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6307
+# File: module/Application/src/Controller/FlightsController.php, line: 6374
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1757
 msgid "That card number is not valid - check for a typo."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6310
+# File: module/Application/src/Controller/FlightsController.php, line: 6377
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1758
 msgid "The expiry month must be between 01 and 12."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6313
+# File: module/Application/src/Controller/FlightsController.php, line: 6380
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1759
 msgid "Check the expiry year."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6315
+# File: module/Application/src/Controller/FlightsController.php, line: 6382
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1760
 msgid "That card has expired."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6318
+# File: module/Application/src/Controller/FlightsController.php, line: 6385
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1761
 msgid "The security code is 3 or 4 digits."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6321
+# File: module/Application/src/Controller/FlightsController.php, line: 6388
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1763
 # File: module/Application/view/application/index/changeplan.phtml, line: 185
 msgid "Enter the billing address."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6324
+# File: module/Application/src/Controller/FlightsController.php, line: 6391
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1764
 # File: module/Application/view/application/index/changeplan.phtml, line: 200
 msgid "Enter the billing city."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6330
+# File: module/Application/src/Controller/FlightsController.php, line: 6397
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1776
 msgid "Choose the billing country."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6332
+# File: module/Application/src/Controller/FlightsController.php, line: 6399
 msgid "Choose the billing country from the list."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6338
+# File: module/Application/src/Controller/FlightsController.php, line: 6405
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1777
 msgid "Choose the billing state."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6338
+# File: module/Application/src/Controller/FlightsController.php, line: 6405
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1778
 msgid "Choose the billing province."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6342
+# File: module/Application/src/Controller/FlightsController.php, line: 6409
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1765
 msgid "Enter the billing ZIP or postcode."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6344
+# File: module/Application/src/Controller/FlightsController.php, line: 6411
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1779
 msgid "A US ZIP code is 5 digits (or ZIP+4)."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6344
+# File: module/Application/src/Controller/FlightsController.php, line: 6411
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1780
 msgid "A Canadian postal code looks like A1A 1A1."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6344
+# File: module/Application/src/Controller/FlightsController.php, line: 6411
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1782
 msgid "Check the ZIP or postcode."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6347
+# File: module/Application/src/Controller/FlightsController.php, line: 6414
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1768
 msgid "Enter the billing e-mail."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6349
+# File: module/Application/src/Controller/FlightsController.php, line: 6416
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1767
 msgid "That e-mail address is not valid."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6352
+# File: module/Application/src/Controller/FlightsController.php, line: 6419
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1769
 msgid "Enter the billing phone."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6354
+# File: module/Application/src/Controller/FlightsController.php, line: 6421
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1770
 msgid "Enter a phone number with at least 7 digits."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6368
+# File: module/Application/src/Controller/FlightsController.php, line: 6435
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1775
 msgid "Only Visa, Mastercard, American Express and Discover cards are accepted."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6373
+# File: module/Application/src/Controller/FlightsController.php, line: 6440
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1762
 msgid "American Express cards have a 4-digit security code."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6375
+# File: module/Application/src/Controller/FlightsController.php, line: 6442
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 1774
 msgid "The security code on this card is 3 digits."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6380
+# File: module/Application/src/Controller/FlightsController.php, line: 6447
 msgid "Nothing was sent to the airline - please correct the payment details below and try again."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6383
+# File: module/Application/src/Controller/FlightsController.php, line: 6450
 msgid "Nothing was sent to the airline - enter the Mexican passport or national ID number of every passenger ticked \"Exempt UK\"."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6485
+# File: module/Application/src/Controller/FlightsController.php, line: 6552
 msgid "This reservation was already ticketed - nothing was charged."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6485
+# File: module/Application/src/Controller/FlightsController.php, line: 6552
 msgid "Tickets issued."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6488
+# File: module/Application/src/Controller/FlightsController.php, line: 6555
 msgid "Warning"
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6542
+# File: module/Application/src/Controller/FlightsController.php, line: 6609
 msgid "Tickets issued. The airline answered late, after the connection timed out - check the ticket numbers below."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6692
+# File: module/Application/src/Controller/FlightsController.php, line: 6759
 msgid "The passenger data was saved."
 msgstr ""
 #
-# File: module/Application/src/Controller/FlightsController.php, line: 6692
+# File: module/Application/src/Controller/FlightsController.php, line: 6759
 msgid "You can issue the ticket now."
 msgstr ""
 #
