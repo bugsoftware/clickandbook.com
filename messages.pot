@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-29 08:51-0500\n"
+"POT-Creation-Date: 2026-12-30 10:11-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -143,7 +143,7 @@ msgid "Created"
 msgstr ""
 #
 # File: module/Application/src/Controller/AgentsController.php, line: 3701
-# File: module/Application/src/Controller/ViewReservationController.php, line: 4599
+# File: module/Application/src/Controller/ViewReservationController.php, line: 4628
 # File: module/Application/view/application/agents/edit.phtml, line: 23
 # File: module/Application/view/application/agents/list.phtml, line: 31
 # File: module/Application/view/application/agents/new.phtml, line: 20
@@ -899,8 +899,8 @@ msgstr ""
 # File: module/Application/src/Controller/IndexController.php, line: 3199
 # File: module/Application/src/Controller/IndexController.php, line: 3202
 # File: module/Application/src/Controller/IndexController.php, line: 3632
-# File: module/Application/src/Controller/ViewReservationController.php, line: 4647
-# File: module/Application/src/Controller/ViewReservationController.php, line: 4708
+# File: module/Application/src/Controller/ViewReservationController.php, line: 4676
+# File: module/Application/src/Controller/ViewReservationController.php, line: 4737
 # File: module/Application/view/application/funnel/index.phtml, line: 171
 # File: module/Application/view/application/funnel/index3.phtml, line: 164
 # File: module/Application/view/application/hotels/listhotels.phtml, line: 58
@@ -919,8 +919,8 @@ msgstr ""
 # File: module/Application/src/Controller/PackagesController.php, line: 3590
 # File: module/Application/src/Controller/FlightsController.php, line: 1148
 # File: module/Application/src/Controller/ReservationsController.php, line: 1544
-# File: module/Application/src/Controller/ViewReservationController.php, line: 4636
-# File: module/Application/src/Controller/ViewReservationController.php, line: 4697
+# File: module/Application/src/Controller/ViewReservationController.php, line: 4665
+# File: module/Application/src/Controller/ViewReservationController.php, line: 4726
 # File: module/Application/view/application/cms/editpage.phtml, line: 85
 # File: module/Application/view/application/cms/editpage.phtml, line: 91
 # File: module/Application/view/application/cms/new.phtml, line: 71
@@ -1246,7 +1246,7 @@ msgid "Quote"
 msgstr ""
 #
 # File: module/Application/src/Controller/CustomersController.php, line: 4173
-# File: module/Application/src/Controller/ViewReservationController.php, line: 4599
+# File: module/Application/src/Controller/ViewReservationController.php, line: 4628
 # File: module/Application/src/Shared/CustomerTransfer.php, line: 698
 # File: module/Application/view/application/activities/listreservations.phtml, line: 33
 # File: module/Application/view/application/activities/searchreservations.phtml, line: 61
@@ -3621,7 +3621,7 @@ msgid "The PNR %s was not imported from %s: %s The reservation was created witho
 msgstr ""
 #
 # File: module/Application/src/Controller/ReservationsController.php, line: 1564
-# File: module/Application/src/Controller/ViewReservationController.php, line: 4669
+# File: module/Application/src/Controller/ViewReservationController.php, line: 4698
 # File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 661
 msgid "Credit Card"
 msgstr ""
@@ -3688,20 +3688,20 @@ msgstr ""
 msgid "Payment Link for Your Reservation - Action Required"
 msgstr ""
 #
-# File: module/Application/src/Controller/ViewReservationController.php, line: 4488
+# File: module/Application/src/Controller/ViewReservationController.php, line: 4517
 msgid "All Departments"
 msgstr ""
 #
-# File: module/Application/src/Controller/ViewReservationController.php, line: 4507
-# File: module/Application/src/Controller/ViewReservationController.php, line: 4526
+# File: module/Application/src/Controller/ViewReservationController.php, line: 4536
+# File: module/Application/src/Controller/ViewReservationController.php, line: 4555
 msgid "Direct Booking"
 msgstr ""
 #
-# File: module/Application/src/Controller/ViewReservationController.php, line: 4551
+# File: module/Application/src/Controller/ViewReservationController.php, line: 4580
 msgid "All Companies/Markets"
 msgstr ""
 #
-# File: module/Application/src/Controller/ViewReservationController.php, line: 4600
+# File: module/Application/src/Controller/ViewReservationController.php, line: 4629
 # File: module/Application/view/application/activities/listreservations.phtml, line: 92
 # File: module/Application/view/application/cars/listreservations.phtml, line: 90
 # File: module/Application/view/application/cruises/listreservations.phtml, line: 90
@@ -3730,7 +3730,7 @@ msgstr ""
 msgid "Unknown Status"
 msgstr ""
 #
-# File: module/Application/src/Controller/ViewReservationController.php, line: 4601
+# File: module/Application/src/Controller/ViewReservationController.php, line: 4630
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 262
 # File: module/Application/view/application/index/index.phtml, line: 1298
 # File: module/Application/view/application/index/index2.phtml, line: 446
@@ -3747,7 +3747,7 @@ msgstr ""
 msgid "Yes"
 msgstr ""
 #
-# File: module/Application/src/Controller/ViewReservationController.php, line: 4601
+# File: module/Application/src/Controller/ViewReservationController.php, line: 4630
 # File: module/Application/view/application/flights/issueticketbeta.phtml, line: 264
 # File: module/Application/view/application/index/index.phtml, line: 1297
 # File: module/Application/view/application/index/index2.phtml, line: 445
@@ -3764,36 +3764,36 @@ msgstr ""
 msgid "No"
 msgstr ""
 #
-# File: module/Application/src/Controller/ViewReservationController.php, line: 4666
+# File: module/Application/src/Controller/ViewReservationController.php, line: 4695
 # File: module/Application/view/application/reservations/newreservation.phtml, line: 118
 # File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 656
 msgid "Cash"
 msgstr ""
 #
-# File: module/Application/src/Controller/ViewReservationController.php, line: 4672
+# File: module/Application/src/Controller/ViewReservationController.php, line: 4701
 msgid "Wire Transfer"
 msgstr ""
 #
-# File: module/Application/src/Controller/ViewReservationController.php, line: 4675
+# File: module/Application/src/Controller/ViewReservationController.php, line: 4704
 msgid "Unknown Payment Type"
 msgstr ""
 #
-# File: module/Application/src/Controller/ViewReservationController.php, line: 4682
+# File: module/Application/src/Controller/ViewReservationController.php, line: 4711
 # File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 619
 msgid "Total Payment"
 msgstr ""
 #
-# File: module/Application/src/Controller/ViewReservationController.php, line: 4685
+# File: module/Application/src/Controller/ViewReservationController.php, line: 4714
 # File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 628
 msgid "1st Payment"
 msgstr ""
 #
-# File: module/Application/src/Controller/ViewReservationController.php, line: 4688
+# File: module/Application/src/Controller/ViewReservationController.php, line: 4717
 # File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 635
 msgid "2nd Payment"
 msgstr ""
 #
-# File: module/Application/src/Controller/ViewReservationController.php, line: 4691
+# File: module/Application/src/Controller/ViewReservationController.php, line: 4720
 # File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 642
 msgid "3rd Payment"
 msgstr ""
@@ -4495,7 +4495,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 44
 # File: module/Application/view/application/view-reservation/vr-modals-a.phtml, line: 126
 # File: module/Application/view/application/view-reservation/index3.phtml, line: 160
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 280
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 293
 msgid "Itinerary"
 msgstr ""
 #
@@ -7575,7 +7575,7 @@ msgstr ""
 # File: module/Application/view/application/view-reservation/status.phtml, line: 13
 # File: module/Application/view/application/view-reservation/status.phtml, line: 16
 # File: module/Application/view/application/view-reservation/vr-tabs.phtml, line: 6
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 318
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 331
 # File: module/Application/view/application/view-reservation/index.phtml, line: 112
 # File: module/Application/view/application/daytrips.listreservations.phtml, line: 24
 # File: module/Application/view/application/daytrips.listreservations.phtml, line: 36
@@ -12265,7 +12265,7 @@ msgstr ""
 # File: module/Application/view/application/tutorials/tutorial.phtml, line: 524
 # File: module/Application/view/application/view/index.phtml, line: 1068
 # File: module/Application/view/application/view-reservation/vr-tabs.phtml, line: 25
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 334
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 347
 # File: module/Application/view/layout/layout.phtml, line: 99
 # File: module/Application/view/layout/layout3.phtml, line: 127
 # File: module/Application/view/layout/layout3.phtml, line: 249
@@ -12882,7 +12882,7 @@ msgstr ""
 # File: module/Application/view/application/promos/edit.phtml, line: 100
 # File: module/Application/view/application/promos/flyer.phtml, line: 106
 # File: module/Application/view/application/view-reservation/vr-modals-a.phtml, line: 223
-# File: module/Application/view/application/view-reservation/vr-payoptions.phtml, line: 41
+# File: module/Application/view/application/view-reservation/vr-payoptions.phtml, line: 47
 # File: module/Application/view/application/catalogs/edit.phtml, line: 100
 # File: module/Application/view/application/catalogs/edit.phtml, line: 214
 # File: module/Application/view/application/catalogs/edit.phtml, line: 278
@@ -13851,7 +13851,7 @@ msgstr ""
 # File: module/Application/view/application/cms/bundles.phtml, line: 135
 # File: module/Application/view/application/hotels/index3.phtml, line: 135
 # File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 32
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 274
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 287
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 406
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 547
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 684
@@ -14113,7 +14113,7 @@ msgstr ""
 #
 # File: module/Application/view/application/cms/bundlesedit.phtml, line: 127
 # File: module/Application/view/application/group-tours/departures.phtml, line: 87
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 306
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 319
 # File: module/Application/view/application/catalogs/edit.phtml, line: 318
 # File: module/Application/view/application/api/index3.phtml, line: 110
 # File: module/Application/view/application/api/index3.phtml, line: 111
@@ -16142,7 +16142,7 @@ msgid "Reads"
 msgstr ""
 #
 # File: module/Application/view/application/communications/manage.phtml, line: 128
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 259
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 272
 msgid "Actions"
 msgstr ""
 #
@@ -19263,7 +19263,7 @@ msgstr ""
 # File: module/Application/view/application/flights/issueticket.phtml, line: 12
 # File: module/Application/view/application/flights/issueticket.phtml, line: 18
 # File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 15
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 272
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 285
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 98
 # File: module/Application/view/layout/layout3.phtml, line: 58
 msgid "Issue Ticket"
@@ -19471,8 +19471,8 @@ msgstr ""
 # File: module/Application/view/application/index/myterms.phtml, line: 74
 # File: module/Application/view/application/reservations/newreservation.phtml, line: 613
 # File: module/Application/view/application/view-reservation/vr-paylink.phtml, line: 21
-# File: module/Application/view/application/view-reservation/vr-payoptions.phtml, line: 23
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 303
+# File: module/Application/view/application/view-reservation/vr-payoptions.phtml, line: 25
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 316
 # File: module/Application/view/application/view-reservation/vr-items.phtml, line: 1383
 msgid "Payment"
 msgstr ""
@@ -25635,7 +25635,7 @@ msgstr ""
 # File: module/Application/view/application/index/order.phtml, line: 424
 # File: module/Application/view/application/index/updatecreditcard.phtml, line: 70
 # File: module/Application/view/application/view-reservation/vr-tabs.phtml, line: 11
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 328
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 341
 msgid "Billing Information"
 msgstr ""
 #
@@ -34672,7 +34672,7 @@ msgstr ""
 # File: module/Application/view/application/portfolio/index.phtml, line: 352
 # File: module/Application/view/application/portfolio/index3.phtml, line: 179
 # File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 46
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 282
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 295
 msgid "View Itinerary"
 msgstr ""
 #
@@ -38242,7 +38242,7 @@ msgstr ""
 #
 # File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 10
 # File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 868
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 288
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 301
 msgid "Cancel Reservation"
 msgstr ""
 #
@@ -38266,7 +38266,7 @@ msgstr ""
 #
 # File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 18
 # File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 596
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 273
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 286
 msgid "Add Payment / Settlement"
 msgstr ""
 #
@@ -38289,39 +38289,39 @@ msgid "By Whatsapp"
 msgstr ""
 #
 # File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 34
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 276
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 289
 msgid "View Voucher"
 msgstr ""
 #
 # File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 35
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 277
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 290
 msgid "Send Voucher by Email"
 msgstr ""
 #
 # File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 39
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 278
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 291
 msgid "Download Voucher (PDF)"
 msgstr ""
 #
 # File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 47
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 283
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 296
 msgid "Send Itinerary by Email"
 msgstr ""
 #
 # File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 51
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 284
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 297
 msgid "Download Itinerary (PDF)"
 msgstr ""
 #
 # File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 58
 # File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 738
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 286
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 299
 msgid "Send Payment Link"
 msgstr ""
 #
 # File: module/Application/view/application/view-reservation/vr-actions.phtml, line: 68
 # File: module/Application/view/application/view-reservation/vr-tail.phtml, line: 780
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 287
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 300
 msgid "Send Terms & Conditions"
 msgstr ""
 #
@@ -38673,12 +38673,12 @@ msgid "Stored encrypted; only the last 4 digits are shown."
 msgstr ""
 #
 # File: module/Application/view/application/view-reservation/vr-paylink.phtml, line: 23
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 305
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 318
 msgid "Use the secure payment link below to settle your booking. Once payment is completed, your reservation will be settled."
 msgstr ""
 #
 # File: module/Application/view/application/view-reservation/vr-paylink.phtml, line: 30
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 308
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 321
 msgid "Pay Now"
 msgstr ""
 #
@@ -38810,12 +38810,12 @@ msgid "Invoice was created on a computer and is valid without the signature and 
 msgstr ""
 #
 # File: module/Application/view/application/view-reservation/vr-tabs.phtml, line: 8
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 325
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 338
 msgid "Credit Card Information"
 msgstr ""
 #
 # File: module/Application/view/application/view-reservation/vr-tabs.phtml, line: 17
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 322
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 335
 msgid "Payment History"
 msgstr ""
 #
@@ -38986,27 +38986,31 @@ msgstr ""
 msgid "Complete the information below to send itinerary"
 msgstr ""
 #
-# File: module/Application/view/application/view-reservation/vr-payoptions.phtml, line: 24
+# File: module/Application/view/application/view-reservation/vr-payoptions.phtml, line: 26
 msgid "Payment collection"
 msgstr ""
 #
-# File: module/Application/view/application/view-reservation/vr-payoptions.phtml, line: 31
+# File: module/Application/view/application/view-reservation/vr-payoptions.phtml, line: 33
 msgid "Keep the payment link open after ticketing"
 msgstr ""
 #
-# File: module/Application/view/application/view-reservation/vr-payoptions.phtml, line: 33
+# File: module/Application/view/application/view-reservation/vr-payoptions.phtml, line: 35
 msgid "Turn on when the airline tickets are already issued but we still collect the payment from the customer (for example, a PNR imported to collect payment). When off, the payment link closes once the tickets are issued, because the airline charges the customer's card."
 msgstr ""
 #
-# File: module/Application/view/application/view-reservation/vr-payoptions.phtml, line: 36
+# File: module/Application/view/application/view-reservation/vr-payoptions.phtml, line: 38
 msgid "Charge the full amount"
 msgstr ""
 #
-# File: module/Application/view/application/view-reservation/vr-payoptions.phtml, line: 38
+# File: module/Application/view/application/view-reservation/vr-payoptions.phtml, line: 40
 msgid "The payment link charges the reservation total, including flights, insurance and cruises. When off, flights, insurance and cruises are paid to the airline, insurer or cruise line and are not charged through the payment link."
 msgstr ""
 #
-# File: module/Application/view/application/view-reservation/vr-payoptions.phtml, line: 39
+# File: module/Application/view/application/view-reservation/vr-payoptions.phtml, line: 42
+msgid "The cruise line already charged the customer's card for this cruise and will charge the balance too, so this option must stay off."
+msgstr ""
+#
+# File: module/Application/view/application/view-reservation/vr-payoptions.phtml, line: 44
 msgid "The payment link will stay open but will not charge the flights. To collect the ticket amount, also turn on Charge the full amount."
 msgstr ""
 #
@@ -39129,11 +39133,11 @@ msgstr ""
 msgid "Sent to Finance when the invoice is issued"
 msgstr ""
 #
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 304
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 317
 msgid "Secure payment link"
 msgstr ""
 #
-# File: module/Application/view/application/view-reservation/index3.phtml, line: 331
+# File: module/Application/view/application/view-reservation/index3.phtml, line: 344
 msgid "Rewards"
 msgstr ""
 #
